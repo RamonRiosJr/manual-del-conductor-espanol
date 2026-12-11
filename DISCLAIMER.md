@@ -26,4 +26,4 @@ This repository and the **Manual del Conductor en Español** study platform (ope
 
 ---
 
-**Operado por / Operated by:** **Coqui Cloud Dev Co.** · Developed by **Ramon Rios Jr.** ([RamonRios.net](https://ramonrios.net)) · `info@ramonrios.net` · `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
+**Operado por / Operated by:** **Coqui Cloud Dev Co.** · Developed by **Ramon Rios Jr.** ([RamonRios.net](https://ramonrios.net)) · `info@ramonrios.net` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)

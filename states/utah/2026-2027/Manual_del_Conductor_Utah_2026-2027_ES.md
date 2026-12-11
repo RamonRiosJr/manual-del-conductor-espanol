@@ -2,7 +2,7 @@
 
 > **Aviso Legal:** Traducción comunitaria no oficial, independiente y gratuita del *Utah Driver Handbook 2026–2027* (`dld.utah.gov`). Sin afiliación con el Estado de Utah, DPS, DLD ni AAMVA. En caso de discrepancia, prevalece la versión oficial en inglés y el Código de Utah. Prohibida su venta. Consultas o solicitudes de retiro por derechos de autor: `info@ramonrios.net`.
 >
-> **Traducido por:** Ramon Rios Jr. · [RamonRios.net](https://ramonrios.net) · `info@ramonrios.net` · Tel: `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
+> **Traducido por:** Ramon Rios Jr. · [RamonRios.net](https://ramonrios.net) · `info@ramonrios.net` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
 
 ---
 
@@ -21,7 +21,7 @@ Traducido al español por **Ramon Rios Jr.** ([RamonRios.net](https://ramonrios.
 
 Este documento es una traducción comunitaria no oficial, independiente y gratuita del *Utah Driver Handbook 2026–2027*, preparada sin fines de lucro únicamente con fines educativos. No está afiliada, patrocinada ni respaldada por el Estado de Utah, el Departamento de Seguridad Pública (DPS), la División de Licencias de Conducir (DLD) ni AAMVA. En caso de discrepancia, siempre prevalecen la versión oficial en inglés (`dld.utah.gov`) y el Código de Utah. Prohibida su venta. Solicitudes de derechos de autor o retiro inmediato: `info@ramonrios.net`.
 
-**Traducido y preparado por:** Ramon Rios Jr. · Arquitecto de Sistemas Empresariales y Colaborador Comunitario · Web: [RamonRios.net](https://ramonrios.net) | Correo: `info@ramonrios.net` | Tel: `385-630-3100` | GitHub: [github.com/RamonRiosJr](https://github.com/RamonRiosJr) | LinkedIn: [linkedin.com/in/ramon-rios-a8ba3035](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
+**Traducido y preparado por:** Ramon Rios Jr. · Arquitecto de Sistemas Empresariales y Colaborador Comunitario · Web: [RamonRios.net](https://ramonrios.net) | Correo: `info@ramonrios.net` | GitHub: [github.com/RamonRiosJr](https://github.com/RamonRiosJr) | LinkedIn: [linkedin.com/in/ramon-rios-a8ba3035](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
 
 ---
 
