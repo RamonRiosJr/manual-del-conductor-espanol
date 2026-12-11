@@ -1,0 +1,16 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+
+# Python / Node local artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Keep original English source PDF out of public repo
+Driver-Handbook-2026.pdf
