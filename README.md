@@ -5,9 +5,9 @@
 # Manual del Conductor en Español (EE. UU.)
 ### *Driver Handbook in Spanish — Free U.S. DMV / DLD Study Hub (Utah 2026–2027 Live)*
 
-[![Utah 2026-2027](https://img.shields.io/badge/Utah-2026--2027%20Disponible-1d4ed8?style=for-the-badge)](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf)
+[![Utah 2026-2027](https://img.shields.io/badge/Utah-2026--2027%20Disponible-1d4ed8?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/)
 [![115 Páginas 1-a-1](https://img.shields.io/badge/P%C3%A1ginas-115%20(1--a--1)-0f766e?style=for-the-badge)](#tabla-de-contenido-completa--utah-20262027)
-[![Examen Interactivo](https://img.shields.io/badge/Examen%20de%20Pr%C3%A1ctica-Interactivo%20Web-b45309?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/#quiz)
+[![Examen Interactivo](https://img.shields.io/badge/Examen%20de%20Pr%C3%A1ctica-Interactivo%20Web-b45309?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/#quiz)
 [![Descargas Release](https://img.shields.io/github/downloads/RamonRiosJr/manual-del-conductor-espanol/total?style=for-the-badge&label=Descargas&color=2563eb)](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest)
 [![Licencia CC BY-NC-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC--SA%204.0-475569?style=for-the-badge)](./LICENSE)
 
@@ -16,9 +16,9 @@ Guías gratuitas, exactas **página por página (1-a-1)** y con señales viales 
 
 ---
 
-### Descarga Directa, Examen Interactivo y Lectura en Línea
+### Descarga Directa, Mapa Interactivo y Lectura en Línea
 
-[**Página Web Interactiva + Examen de Práctica (GitHub Pages)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/) &nbsp;|&nbsp; [**Descargar PDF Utah 2026–2027 (3.8 MB)**](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Leer Utah en Línea (Markdown)**](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) &nbsp;|&nbsp; [**Solicitar Otro Estado**](../../issues/new?template=request-state.md)
+[**Mapa Interactivo (50 Estados + PR + Territorios)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/) &nbsp;|&nbsp; [**Subpágina Utah 2026–2027 + Examen**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Subpágina Puerto Rico (DTOP/CESCO)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) &nbsp;|&nbsp; [**Descargar PDF Utah (3.8 MB)**](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md)
 
 </div>
 
@@ -119,7 +119,7 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
   6. **Algoritmo Anti-Trampas:** descartar opciones agresivas, elegir conducción defensiva y detectar modificadores (`NO`, `EXCEPTO`, `MENOR DE 21`).
 - **Metodología en 4 Fases (Recuerdo Activo + Técnica Feynman):** Mapa visual primero → 3 bloques con anclaje bilingüe `1-a-1` → explicación en voz alta sin ver el texto → simulador de 13 preguntas.
 
-👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Usar la Versión Interactiva en la Web**](https://ramonriosjr.github.io/manual-del-conductor-espanol/#metodologia)
+👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Usar la Versión Interactiva en la Web**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/#metodologia)
 
 ---
 

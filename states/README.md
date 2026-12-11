@@ -16,7 +16,8 @@ states/
 
 | Estado / State | Edición | Estado / Status | Archivos |
 | --- | --- | --- | --- |
-| **Utah (DLD)** | 2026–2027 | Disponible (115 págs. 1-a-1) | [PDF](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Utah (DLD)** | 2026–2027 | Disponible (115 págs. 1-a-1) | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Puerto Rico (DTOP/CESCO)** | Próximamente | Estándares MUTCD / Español | [Subpágina Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Solicitar](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Puerto+Rico) |
 | **Colorado (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Colorado) |
 | **Nevada (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Nevada) |
 | **Idaho (ITD)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Idaho) |
