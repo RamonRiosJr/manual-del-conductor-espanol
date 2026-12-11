@@ -10,6 +10,8 @@ DOCS_DIR = os.path.join(REPO_DIR, "docs")
 DATA_DIR = os.path.join(DOCS_DIR, "data")
 BASE_URL = "https://ramonriosjr.github.io/manual-del-conductor-espanol"
 REPO_URL = "https://github.com/RamonRiosJr/manual-del-conductor-espanol"
+BMC_URL = "https://buymeacoffee.com/ramonriosjr"
+GA4_ID = "G-CQ7K8LD3PY"
 
 ALBERS_URL = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-albers-10m.json"
 GEO_URL = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json"
@@ -56,6 +58,28 @@ CALLOUT_ANCHORS = {
 }
 
 
+def ga4_head_html():
+    snippet = """  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=__GA4_ID__"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '__GA4_ID__', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>"""
+    return snippet.replace("__GA4_ID__", GA4_ID)
+
+
 def footer_html(prefix="./"):
     return f"""  <footer>
     <div class="container">
@@ -64,6 +88,7 @@ def footer_html(prefix="./"):
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="{BMC_URL}" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="{prefix}">Mapa EE. UU. y PR (56)</a> ·
           <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·
@@ -439,6 +464,8 @@ def build_national_map_html():
   }, ensure_ascii=False)}
   </script>
 
+{ga4_head_html()}
+
   <style>
     :root {{
       --bg: #071426;
@@ -707,6 +734,8 @@ def build_national_map_html():
           <a href="./ohio/">Ohio</a>
           <a href="./colorado/">Colorado</a>
           <a href="./puerto-rico/">Puerto Rico</a>
+          <a href="#comunidad">Comunidad</a>
+          <a href="{BMC_URL}" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Apoyar</a>
         </div>
       </div>
     </div>
@@ -825,11 +854,15 @@ def build_national_map_html():
             Dedicado a mi amigo <em>handyman</em> <strong>Samuel</strong>, quien me inspiró a crear esta idea. Aunque solo me pidió que le tradujera el libro de Utah, quise hacer esas <strong>115 páginas</strong> verdaderamente accesibles, claras y fáciles de entender — y de ahí nació esta plataforma gratuita para toda nuestra comunidad en Estados Unidos, Puerto Rico y los territorios.
           </div>
           <div class="cta-row" style="margin: 0;">
+            <a class="btn" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #071426; border-color: #fde68a; font-weight: 800;" href="{BMC_URL}" target="_blank" rel="noopener">☕ Invítame un Café (Apoyo Voluntario)</a>
             <a class="btn btn-primary" href="https://ramonrios.net/contactus" target="_blank" rel="noopener">Suscribirme a Nuevos Estados y Blogs</a>
             <a class="btn btn-secondary" href="https://ramonrios.net/blog" target="_blank" rel="noopener">Leer Blog en RamonRios.net</a>
             <a class="btn btn-secondary" href="https://ramonrios.net/showcase" target="_blank" rel="noopener">Ver Proyectos en Vivo</a>
             <a class="btn btn-secondary" href="{REPO_URL}/subscription" target="_blank" rel="noopener">Seguir Releases en GitHub</a>
           </div>
+          <p style="margin: 12px 0 0; font-size: 0.83rem; color: #cbd5e1;">
+            <strong>100% Gratis Siempre:</strong> El acceso a los simuladores, flashcards y guías nunca tendrá costo ni anuncios. Las contribuciones voluntarias en Buy Me a Coffee apoyan el hosting, herramientas abiertas y nuevas auditorías (jamás la venta de manuales oficiales).
+          </p>
         </div>
       </div>
     </section>
@@ -1001,6 +1034,7 @@ def build_subpages():
   <script type="application/ld+json">
   {json.dumps(ld_graph, ensure_ascii=False)}
   </script>
+{ga4_head_html()}
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>
@@ -1018,6 +1052,8 @@ def build_subpages():
           <a href="../ohio/">OH</a>
           <a href="../colorado/">CO</a>
           <a href="../puerto-rico/">PR</a>
+          <a href="../#comunidad">Comunidad</a>
+          <a href="{BMC_URL}" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Apoyar</a>
         </div>
         <select id="jurSwitcher" class="jur-select" aria-label="Cambiar estado o territorio"></select>
       </div>
@@ -1060,8 +1096,8 @@ def build_legal_pages():
                 <p>Las señales, simuladores, resúmenes numéricos y glosarios tienen únicamente fines de estudio. En caso de discrepancia, error o cambio legislativo reciente, <strong>siempre prevalecen los estatutos estatales/territoriales vigentes y el manual oficial publicado en el portal <code>.gov</code> de la agencia correspondiente</strong>. Este sitio no constituye asesoría legal.</p>
               </article>
               <article class="card">
-                <h3>3. Uso Gratuito y Prohibición de Venta</h3>
-                <p>El acceso a los simuladores, flashcards y guías originales es 100% gratuito bajo licencia Creative Commons <strong>CC BY-NC-SA 4.0</strong>. Queda prohibida la venta, reventa comercial, o suplantación de identidad gubernamental utilizando este material.</p>
+                <h3>3. Uso Gratuito, Prohibición de Venta y Apoyo Voluntario</h3>
+                <p>El acceso a los simuladores, flashcards y guías originales es 100% gratuito bajo licencia Creative Commons <strong>CC BY-NC-SA 4.0</strong>. Queda prohibida la venta, reventa comercial o suplantación gubernamental utilizando este material. Las propinas o aportes opcionales mediante <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">Buy Me a Coffee</a> son estrictamente voluntarios para sostener la infraestructura abierta y nunca condicionan ni restringen el acceso.</p>
               </article>
               <article class="card">
                 <h3>4. Limitación de Responsabilidad y Ley Aplicable</h3>
@@ -1080,7 +1116,7 @@ def build_legal_pages():
             <div class="card-grid">
               <article class="card">
                 <h3>1. Cero Venta de Datos y Almacenamiento Local</h3>
-                <p>Esta plataforma estática <strong>no exige registro, no vende datos personales y no utiliza rastreadores publicitarios</strong>. Tu progreso de flashcards y mejores puntuaciones del simulador se guardan únicamente en el almacenamiento local (<code>localStorage</code>) de tu propio navegador.</p>
+                <p>Esta plataforma estática <strong>no exige registro, no vende datos personales y no utiliza rastreadores publicitarios ni perfilado comercial</strong>. Tu progreso de flashcards y mejores puntuaciones del simulador se guardan únicamente en el almacenamiento local (<code>localStorage</code>) de tu propio navegador.</p>
               </article>
               <article class="card">
                 <h3>2. Derechos de Privacidad (CPA / CCPA / Estatales)</h3>
@@ -1091,8 +1127,8 @@ def build_legal_pages():
                 <p>Si en algún momento te suscribes voluntariamente a alertas SMS de nuevos estados en <code>ramonrios.net</code>, pueden aplicar tarifas de mensajes y datos según tu operador. Responde <code>STOP</code> para cancelar o <code>HELP</code> para ayuda. <strong>Garantía estricta de no compartición:</strong> los números móviles y el consentimiento SMS jamás se venden ni comparten con terceros ni afiliados con fines promocionales.</p>
               </article>
               <article class="card">
-                <h3>4. Menores (COPPA) y Terceros</h3>
-                <p>El sitio está alojado en GitHub Pages y enlaza a portales oficiales <code>.gov</code> y <code>ramonrios.net</code>, cada uno sujeto a sus políticas técnicas de servidor. No recopilamos deliberadamente información personal de menores de 13 años conforme a COPPA.</p>
+                <h3>4. Analítica Anonimizada, Apoyo Voluntario y Menores (COPPA)</h3>
+                <p>Usamos métricas agregadas y anonimizadas mediante <strong>Google Analytics 4</strong> (<code>G-CQ7K8LD3PY</code> con <code>anonymize_ip: true</code>) únicamente para medir qué estados requieren auditoría prioritaria y uso de botones externos (<code>.gov</code> y Buy Me a Coffee). Si decides apoyar voluntariamente en <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">buymeacoffee.com/ramonriosjr</a>, esa transacción ocurre externamente bajo la privacidad y cumplimiento PCI-DSS de dicha plataforma; este sitio jamás recopila ni almacena tarjetas de pago. No recopilamos deliberadamente datos de menores de 13 años conforme a COPPA.</p>
               </article>
             </div>
             """
@@ -1118,8 +1154,8 @@ def build_legal_pages():
                 <p>Si detectas un cambio legislativo en algún estado o eres representante de una agencia o titular de derechos solicitando actualización o retiro inmediato, contáctanos en <a href="mailto:info@ramonrios.net">info@ramonrios.net</a> o mediante GitHub Issues.</p>
               </article>
               <article class="card">
-                <h3>4. Sin Garantía de Examen ni Pagos</h3>
-                <p>Todas las herramientas de estudio en línea son gratuitas. No procesamos pagos ni emitimos licencias ni certificados oficiales de escuelas de manejo.</p>
+                <h3>4. Sin Garantía de Examen ni Cobros por Acceso</h3>
+                <p>Todas las herramientas de estudio en línea son 100% gratuitas y jamás emitimos licencias ni certificados oficiales de escuelas de manejo. Las contribuciones externas vía <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">Buy Me a Coffee</a> son aportes voluntarios al creador para mantener el proyecto abierto.</p>
               </article>
             </div>
             """
@@ -1170,6 +1206,7 @@ def build_legal_pages():
   <meta name="twitter:title" content="{html.escape(title)}" />
   <meta name="twitter:description" content="{html.escape(desc)}" />
   <meta name="twitter:image" content="{BASE_URL}/social-preview.png" />
+{ga4_head_html()}
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>

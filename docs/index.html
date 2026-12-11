@@ -32,6 +32,25 @@
   {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Manual del Conductor en Español (Plataforma Nacional de Estudio)", "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/", "inLanguage": ["es", "en"], "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Ramon Rios Jr.", "url": "https://ramonrios.net", "email": "info@ramonrios.net", "sameAs": ["https://ramonrios.net", "https://ramonrios.net/blog", "https://github.com/RamonRiosJr", "https://www.linkedin.com/in/ramon-rios-a8ba3035/"]}, "publisher": {"@type": "Organization", "name": "Coqui Cloud Dev Co.", "url": "https://ramonrios.net"}}, {"@type": "CollectionPage", "name": "Mapa Interactivo y Simulador de Manejo en Español (56 Jurisdicciones)", "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/", "dateModified": "2026-12-10", "description": "Directorio interactivo con 32 flashcards MUTCD, 100 preguntas de simulador, glosario bilingüe y enlaces oficiales .gov para los 50 estados, D.C., Puerto Rico y territorios."}, {"@type": "Dataset", "name": "Base Estructurada y Chunks RAG de Reglas Viales y Señales MUTCD en Español (56 Jurisdicciones)", "description": "Dataset JSON abierto y gratuito con metadatos de las 56 jurisdicciones de EE. UU., 32 señales FHWA MUTCD, 44 términos bilingües y 73 chunks RAG compactos.", "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/manifest.json", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "isAccessibleForFree": true, "dateModified": "2026-12-10", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/jurisdictions.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/rag_chunks.json"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es esta una plataforma oficial de algún DMV, DLD o BMV?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es un recurso educativo comunitario gratuito e independiente operado por Coqui Cloud Dev Co. y Ramon Rios Jr. (RamonRios.net). En caso de discrepancia siempre prevalecen el manual oficial .gov y los estatutos locales."}}, {"@type": "Question", "name": "¿Qué estados ya están auditados 1-a-1 y cómo funcionan los demás?", "acceptedAnswer": {"@type": "Answer", "text": "Utah (UT), Ohio (OH) y Colorado (CO) están auditados 1-a-1 con bancos estatales propios. Las otras 53 jurisdicciones ya están activas con 32 flashcards MUTCD, 36 preguntas federales MUTCD/AAMVA y enlace directo a su portal oficial .gov."}}, {"@type": "Question", "name": "¿La plataforma tiene algún costo o requiere registro?", "acceptedAnswer": {"@type": "Answer", "text": "Es 100% gratuita, sin anuncios y sin registro. El progreso de flashcards y puntajes se guarda localmente en tu navegador."}}]}]}
   </script>
 
+  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQ7K8LD3PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CQ7K8LD3PY', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>
+
   <style>
     :root {
       --bg: #071426;
@@ -300,6 +319,8 @@
           <a href="./ohio/">Ohio</a>
           <a href="./colorado/">Colorado</a>
           <a href="./puerto-rico/">Puerto Rico</a>
+          <a href="#comunidad">Comunidad</a>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Apoyar</a>
         </div>
       </div>
     </div>
@@ -418,11 +439,15 @@
             Dedicado a mi amigo <em>handyman</em> <strong>Samuel</strong>, quien me inspiró a crear esta idea. Aunque solo me pidió que le tradujera el libro de Utah, quise hacer esas <strong>115 páginas</strong> verdaderamente accesibles, claras y fáciles de entender — y de ahí nació esta plataforma gratuita para toda nuestra comunidad en Estados Unidos, Puerto Rico y los territorios.
           </div>
           <div class="cta-row" style="margin: 0;">
+            <a class="btn" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #071426; border-color: #fde68a; font-weight: 800;" href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">☕ Invítame un Café (Apoyo Voluntario)</a>
             <a class="btn btn-primary" href="https://ramonrios.net/contactus" target="_blank" rel="noopener">Suscribirme a Nuevos Estados y Blogs</a>
             <a class="btn btn-secondary" href="https://ramonrios.net/blog" target="_blank" rel="noopener">Leer Blog en RamonRios.net</a>
             <a class="btn btn-secondary" href="https://ramonrios.net/showcase" target="_blank" rel="noopener">Ver Proyectos en Vivo</a>
             <a class="btn btn-secondary" href="https://github.com/RamonRiosJr/manual-del-conductor-espanol/subscription" target="_blank" rel="noopener">Seguir Releases en GitHub</a>
           </div>
+          <p style="margin: 12px 0 0; font-size: 0.83rem; color: #cbd5e1;">
+            <strong>100% Gratis Siempre:</strong> El acceso a los simuladores, flashcards y guías nunca tendrá costo ni anuncios. Las contribuciones voluntarias en Buy Me a Coffee apoyan el hosting, herramientas abiertas y nuevas auditorías (jamás la venta de manuales oficiales).
+          </p>
         </div>
       </div>
     </section>
@@ -445,6 +470,7 @@
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="./">Mapa EE. UU. y PR (56)</a> ·
           <a href="https://github.com/RamonRiosJr/manual-del-conductor-espanol" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·

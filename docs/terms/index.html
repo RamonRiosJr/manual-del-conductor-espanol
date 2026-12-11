@@ -19,6 +19,24 @@
   <meta name="twitter:title" content="Términos de Servicio / Terms of Service" />
   <meta name="twitter:description" content="Terms of Service governing the Manual del Conductor en Español educational study platform operated by Coqui Cloud Dev Co. and RamonRios.net." />
   <meta name="twitter:image" content="https://ramonriosjr.github.io/manual-del-conductor-espanol/social-preview.png" />
+  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQ7K8LD3PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CQ7K8LD3PY', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>
@@ -52,8 +70,8 @@
                 <p>Las señales, simuladores, resúmenes numéricos y glosarios tienen únicamente fines de estudio. En caso de discrepancia, error o cambio legislativo reciente, <strong>siempre prevalecen los estatutos estatales/territoriales vigentes y el manual oficial publicado en el portal <code>.gov</code> de la agencia correspondiente</strong>. Este sitio no constituye asesoría legal.</p>
               </article>
               <article class="card">
-                <h3>3. Uso Gratuito y Prohibición de Venta</h3>
-                <p>El acceso a los simuladores, flashcards y guías originales es 100% gratuito bajo licencia Creative Commons <strong>CC BY-NC-SA 4.0</strong>. Queda prohibida la venta, reventa comercial, o suplantación de identidad gubernamental utilizando este material.</p>
+                <h3>3. Uso Gratuito, Prohibición de Venta y Apoyo Voluntario</h3>
+                <p>El acceso a los simuladores, flashcards y guías originales es 100% gratuito bajo licencia Creative Commons <strong>CC BY-NC-SA 4.0</strong>. Queda prohibida la venta, reventa comercial o suplantación gubernamental utilizando este material. Las propinas o aportes opcionales mediante <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">Buy Me a Coffee</a> son estrictamente voluntarios para sostener la infraestructura abierta y nunca condicionan ni restringen el acceso.</p>
               </article>
               <article class="card">
                 <h3>4. Limitación de Responsabilidad y Ley Aplicable</h3>
@@ -70,6 +88,7 @@
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="../">Mapa EE. UU. y PR (56)</a> ·
           <a href="https://github.com/RamonRiosJr/manual-del-conductor-espanol" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·

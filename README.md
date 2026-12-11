@@ -142,6 +142,7 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
 
 Este proyecto comunitario nace como parte del trabajo abierto de **Ramon Rios Jr.** — arquitecto de sistemas y líder tecnológico latino radicado en Utah — para acercar la tecnología, la inteligencia artificial y herramientas prácticas gratuitas a nuestra comunidad hispanohablante.
 
+- **☕ Apoya Mis Proyectos Gratuitos y Open Source (Apoyo Voluntario):** [buymeacoffee.com/ramonriosjr](https://buymeacoffee.com/ramonriosjr)
 - **Suscríbete o Contáctame (Nuevos Estados, Manuales y Blogs):** [ramonrios.net/contactus](https://ramonrios.net/contactus) *(también puedes hacer clic en **Watch → Custom → Releases** en este repositorio para recibir aviso automático por correo cuando publiquemos otro estado)*
 - **Explora el Blog Técnico y Comunitario:** [ramonrios.net/blog](https://ramonrios.net/blog)
 - **Proyectos y Demos en Vivo:** [ramonrios.net/showcase](https://ramonrios.net/showcase)

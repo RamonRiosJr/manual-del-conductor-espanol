@@ -19,6 +19,24 @@
   <meta name="twitter:title" content="Políticas Editoriales, de Auditoría y Derechos de Autor" />
   <meta name="twitter:description" content="Editorial Audit Policy, .gov source verification workflow, non-redistribution of copyrighted state/AAMVA manuals, and takedown policy." />
   <meta name="twitter:image" content="https://ramonriosjr.github.io/manual-del-conductor-espanol/social-preview.png" />
+  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQ7K8LD3PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CQ7K8LD3PY', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>
@@ -56,8 +74,8 @@
                 <p>Si detectas un cambio legislativo en algún estado o eres representante de una agencia o titular de derechos solicitando actualización o retiro inmediato, contáctanos en <a href="mailto:info@ramonrios.net">info@ramonrios.net</a> o mediante GitHub Issues.</p>
               </article>
               <article class="card">
-                <h3>4. Sin Garantía de Examen ni Pagos</h3>
-                <p>Todas las herramientas de estudio en línea son gratuitas. No procesamos pagos ni emitimos licencias ni certificados oficiales de escuelas de manejo.</p>
+                <h3>4. Sin Garantía de Examen ni Cobros por Acceso</h3>
+                <p>Todas las herramientas de estudio en línea son 100% gratuitas y jamás emitimos licencias ni certificados oficiales de escuelas de manejo. Las contribuciones externas vía <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">Buy Me a Coffee</a> son aportes voluntarios al creador para mantener el proyecto abierto.</p>
               </article>
             </div>
             
@@ -70,6 +88,7 @@
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="../">Mapa EE. UU. y PR (56)</a> ·
           <a href="https://github.com/RamonRiosJr/manual-del-conductor-espanol" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·

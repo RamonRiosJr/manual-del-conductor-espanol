@@ -28,6 +28,24 @@
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Simulador de Examen y Flashcards — Virginia Occidental (WV)", "description": "Estudia para Virginia Occidental (WV — West Virginia Division of Motor Vehicles (DMV)) con 32 flashcards 3D de señales MUTCD (EN↔ES), simulador de 36 preguntas federales, glosario de 44 términos y enlace oficial .gov. Gratis.", "educationalUse": "Practice Test & Flashcards", "inLanguage": "es", "isAccessibleForFree": true, "dateModified": "2026-12-10", "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/virginia-occidental/", "author": {"@type": "Person", "name": "Ramon Rios Jr.", "url": "https://ramonrios.net"}, "publisher": {"@type": "Organization", "name": "Coqui Cloud Dev Co.", "url": "https://ramonrios.net"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio (56 Jurisdicciones)", "item": "https://ramonriosjr.github.io/manual-del-conductor-espanol/"}, {"@type": "ListItem", "position": 2, "name": "Virginia Occidental (WV)", "item": "https://ramonriosjr.github.io/manual-del-conductor-espanol/virginia-occidental/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la agencia oficial de licencias de conducir en Virginia Occidental (WV)?", "acceptedAnswer": {"@type": "Answer", "text": "La agencia oficial es West Virginia Division of Motor Vehicles (DMV) (https://transportation.wv.gov/dmv/). Esta plataforma es un recurso educativo comunitario no oficial; siempre prevalecen el manual oficial vigente y las leyes estatales."}}, {"@type": "Question", "name": "¿Cuál es el estado de auditoría actual de Virginia Occidental en esta plataforma?", "acceptedAnswer": {"@type": "Answer", "text": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Virginia Occidental."}}]}]}
   </script>
+  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQ7K8LD3PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CQ7K8LD3PY', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>
@@ -45,6 +63,8 @@
           <a href="../ohio/">OH</a>
           <a href="../colorado/">CO</a>
           <a href="../puerto-rico/">PR</a>
+          <a href="../#comunidad">Comunidad</a>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Apoyar</a>
         </div>
         <select id="jurSwitcher" class="jur-select" aria-label="Cambiar estado o territorio"></select>
       </div>
@@ -64,6 +84,7 @@
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="../">Mapa EE. UU. y PR (56)</a> ·
           <a href="https://github.com/RamonRiosJr/manual-del-conductor-espanol" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·

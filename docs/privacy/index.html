@@ -19,6 +19,24 @@
   <meta name="twitter:title" content="Política de Privacidad y Comunicaciones SMS / Privacy &amp; SMS Policy" />
   <meta name="twitter:description" content="Privacy Policy, Colorado Privacy Act (CPA) / CCPA rights, local browser storage disclosure, and TCPA/A2P 10DLC SMS compliance for Coqui Cloud Dev Co." />
   <meta name="twitter:image" content="https://ramonriosjr.github.io/manual-del-conductor-espanol/social-preview.png" />
+  <!-- Google Analytics 4 (Anonymized + Outbound Event Tracking) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQ7K8LD3PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CQ7K8LD3PY', { anonymize_ip: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.href || '';
+      if (href.indexOf('buymeacoffee.com') !== -1) {
+        gtag('event', 'buymeacoffee_click', { link_url: href, page_path: location.pathname });
+      } else if (href.indexOf('.gov') !== -1) {
+        gtag('event', 'official_gov_click', { link_url: href, page_path: location.pathname });
+      }
+    });
+  </script>
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>
@@ -45,7 +63,7 @@
             <div class="card-grid">
               <article class="card">
                 <h3>1. Cero Venta de Datos y Almacenamiento Local</h3>
-                <p>Esta plataforma estática <strong>no exige registro, no vende datos personales y no utiliza rastreadores publicitarios</strong>. Tu progreso de flashcards y mejores puntuaciones del simulador se guardan únicamente en el almacenamiento local (<code>localStorage</code>) de tu propio navegador.</p>
+                <p>Esta plataforma estática <strong>no exige registro, no vende datos personales y no utiliza rastreadores publicitarios ni perfilado comercial</strong>. Tu progreso de flashcards y mejores puntuaciones del simulador se guardan únicamente en el almacenamiento local (<code>localStorage</code>) de tu propio navegador.</p>
               </article>
               <article class="card">
                 <h3>2. Derechos de Privacidad (CPA / CCPA / Estatales)</h3>
@@ -56,8 +74,8 @@
                 <p>Si en algún momento te suscribes voluntariamente a alertas SMS de nuevos estados en <code>ramonrios.net</code>, pueden aplicar tarifas de mensajes y datos según tu operador. Responde <code>STOP</code> para cancelar o <code>HELP</code> para ayuda. <strong>Garantía estricta de no compartición:</strong> los números móviles y el consentimiento SMS jamás se venden ni comparten con terceros ni afiliados con fines promocionales.</p>
               </article>
               <article class="card">
-                <h3>4. Menores (COPPA) y Terceros</h3>
-                <p>El sitio está alojado en GitHub Pages y enlaza a portales oficiales <code>.gov</code> y <code>ramonrios.net</code>, cada uno sujeto a sus políticas técnicas de servidor. No recopilamos deliberadamente información personal de menores de 13 años conforme a COPPA.</p>
+                <h3>4. Analítica Anonimizada, Apoyo Voluntario y Menores (COPPA)</h3>
+                <p>Usamos métricas agregadas y anonimizadas mediante <strong>Google Analytics 4</strong> (<code>G-CQ7K8LD3PY</code> con <code>anonymize_ip: true</code>) únicamente para medir qué estados requieren auditoría prioritaria y uso de botones externos (<code>.gov</code> y Buy Me a Coffee). Si decides apoyar voluntariamente en <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener">buymeacoffee.com/ramonriosjr</a>, esa transacción ocurre externamente bajo la privacidad y cumplimiento PCI-DSS de dicha plataforma; este sitio jamás recopila ni almacena tarjetas de pago. No recopilamos deliberadamente datos de menores de 13 años conforme a COPPA.</p>
               </article>
             </div>
             
@@ -70,6 +88,7 @@
           <strong style="color: #f8fafc;">Ramon Rios Jr.</strong> · <a href="https://ramonrios.net" target="_blank" rel="noopener">RamonRios.net</a> · <a href="mailto:info@ramonrios.net">info@ramonrios.net</a>
         </div>
         <div>
+          <a href="https://buymeacoffee.com/ramonriosjr" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;">☕ Invítame un Café</a> ·
           <a href="../">Mapa EE. UU. y PR (56)</a> ·
           <a href="https://github.com/RamonRiosJr/manual-del-conductor-espanol" target="_blank" rel="noopener">GitHub Repo</a> ·
           <a href="https://ramonrios.net/blog" target="_blank" rel="noopener">Blog</a> ·
