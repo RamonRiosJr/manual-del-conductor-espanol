@@ -8,7 +8,7 @@ import urllib.request
 REPO_DIR = r"C:\Users\localadmin\OneDrive - Coqui Cloud\Documents\GitHub\manual-del-conductor-espanol"
 DOCS_DIR = os.path.join(REPO_DIR, "docs")
 DATA_DIR = os.path.join(DOCS_DIR, "data")
-BASE_URL = "https://ramonriosjr.github.io/manual-del-conductor-espanol"
+BASE_URL = "https://maneja.ramonrios.net"
 REPO_URL = "https://github.com/RamonRiosJr/manual-del-conductor-espanol"
 BMC_URL = "https://buymeacoffee.com/ramonriosjr"
 GA4_ID = "G-CQ7K8LD3PY"
@@ -1258,7 +1258,11 @@ def build_sitemap():
     xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
     with open(os.path.join(DOCS_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(xml)
-    print("Updated sitemap.xml")
+    with open(os.path.join(DOCS_DIR, "CNAME"), "w", encoding="utf-8") as f:
+        f.write("maneja.ramonrios.net\n")
+    with open(os.path.join(DOCS_DIR, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n")
+    print("Updated sitemap.xml, CNAME, and robots.txt")
 
 
 if __name__ == "__main__":

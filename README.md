@@ -5,9 +5,9 @@
 # Manual del Conductor en Español (EE. UU.)
 ### *Plataforma Gratuita de Estudio DMV / DLD / BMV — 56 Jurisdicciones Activas (UT, OH, CO Auditadas 1-a-1)*
 
-[![56 Jurisdicciones Activas](https://img.shields.io/badge/Jurisdicciones-56%2F56%20Activas-2563eb?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/)
-[![Auditadas 1-a-1](https://img.shields.io/badge/Auditadas%201--a--1-UT%20%C2%B7%20OH%20%C2%B7%20CO-059669?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/)
-[![Flashcards + Simulador](https://img.shields.io/badge/Flashcards%2032%20%2B%20Simulador-100%20Preguntas-b45309?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/)
+[![56 Jurisdicciones Activas](https://img.shields.io/badge/Jurisdicciones-56%2F56%20Activas-2563eb?style=for-the-badge)](https://maneja.ramonrios.net/)
+[![Auditadas 1-a-1](https://img.shields.io/badge/Auditadas%201--a--1-UT%20%C2%B7%20OH%20%C2%B7%20CO-059669?style=for-the-badge)](https://maneja.ramonrios.net/colorado/)
+[![Flashcards + Simulador](https://img.shields.io/badge/Flashcards%2032%20%2B%20Simulador-100%20Preguntas-b45309?style=for-the-badge)](https://maneja.ramonrios.net/)
 [![Descargas Release](https://img.shields.io/github/downloads/RamonRiosJr/manual-del-conductor-espanol/total?style=for-the-badge&label=Descargas&color=2563eb)](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest)
 [![Licencia CC BY-NC-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC--SA%204.0-475569?style=for-the-badge)](./LICENSE)
 
@@ -18,7 +18,7 @@ Todas las **56 jurisdicciones** incluyen **32 flashcards 3D de señales MUTCD (E
 
 ### Descarga Directa, Mapa Interactivo y Lectura en Línea
 
-[**Mapa Interactivo (56 Jurisdicciones)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/) &nbsp;|&nbsp; [**Utah (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Ohio (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) &nbsp;|&nbsp; [**Colorado (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) &nbsp;|&nbsp; [**Puerto Rico (MUTCD)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md)
+[**Mapa Interactivo (56 Jurisdicciones)**](https://maneja.ramonrios.net/) &nbsp;|&nbsp; [**Utah (Auditado)**](https://maneja.ramonrios.net/utah/) &nbsp;|&nbsp; [**Ohio (Auditado)**](https://maneja.ramonrios.net/ohio/) &nbsp;|&nbsp; [**Colorado (Auditado)**](https://maneja.ramonrios.net/colorado/) &nbsp;|&nbsp; [**Puerto Rico (MUTCD)**](https://maneja.ramonrios.net/puerto-rico/) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md)
 
 </div>
 
@@ -30,10 +30,10 @@ Organizado bajo [`states/`](./states/README.md) (`states/<estado>/<edición>/`) 
 
 | Estado / State | Edición / Verificación | Disponibilidad en Plataforma | Enlaces |
 | --- | --- | --- | --- |
-| **Utah (DLD)** | 2026–2027 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 UT + 36 MUTCD` + Flashcards) | [Simulador Utah](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
-| **Ohio (BMV)** | HSY 7607 10/24 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 OH + 36 MUTCD` + Flashcards) | [Simulador Ohio](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF Repo](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
-| **Colorado (DMV)** | DR 2337SP Ene 2025 (`2026-12-10`) | **✅ Auditado 1-a-1** (`24 CO + 36 MUTCD` + Flashcards) | [Simulador Colorado](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) · [Portal Oficial DMV](https://dmv.colorado.gov) |
-| **Puerto Rico + 52 Jurisdicciones** | Estándares MUTCD / AAMVA | **⏳ Activas (36 MUTCD + 32 Flashcards)** · Auditoría 1-a-1 en cola | [Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Mapa Completo (56)](https://ramonriosjr.github.io/manual-del-conductor-espanol/#directorio) · [Priorizar Auditoría](../../issues/new?template=request-state.md) |
+| **Utah (DLD)** | 2026–2027 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 UT + 36 MUTCD` + Flashcards) | [Simulador Utah](https://maneja.ramonrios.net/utah/) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Ohio (BMV)** | HSY 7607 10/24 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 OH + 36 MUTCD` + Flashcards) | [Simulador Ohio](https://maneja.ramonrios.net/ohio/) · [PDF Repo](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
+| **Colorado (DMV)** | DR 2337SP Ene 2025 (`2026-12-10`) | **✅ Auditado 1-a-1** (`24 CO + 36 MUTCD` + Flashcards) | [Simulador Colorado](https://maneja.ramonrios.net/colorado/) · [Portal Oficial DMV](https://dmv.colorado.gov) |
+| **Puerto Rico + 52 Jurisdicciones** | Estándares MUTCD / AAMVA | **⏳ Activas (36 MUTCD + 32 Flashcards)** · Auditoría 1-a-1 en cola | [Puerto Rico](https://maneja.ramonrios.net/puerto-rico/) · [Mapa Completo (56)](https://maneja.ramonrios.net/#directorio) · [Priorizar Auditoría](../../issues/new?template=request-state.md) |
 
 ---
 
@@ -117,7 +117,7 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
   6. **Algoritmo Anti-Trampas:** descartar opciones agresivas, elegir conducción defensiva y detectar modificadores (`NO`, `EXCEPTO`, `MENOR DE 21`).
 - **Metodología en 4 Fases (Recuerdo Activo + Técnica Feynman):** Mapa visual primero → bloques con anclaje bilingüe `EN ↔ ES` → explicación en voz alta sin ver el texto → práctica activa con **32 flashcards 3D de señales MUTCD** y **100 preguntas originales de simulador** (`36` MUTCD + `24` Colorado + `20` Ohio + `20` Utah).
 
-👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Abrir Simulador y Flashcards de Utah**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Colorado**](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) &nbsp;|&nbsp; [**Ohio**](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/)
+👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Abrir Simulador y Flashcards de Utah**](https://maneja.ramonrios.net/utah/) &nbsp;|&nbsp; [**Colorado**](https://maneja.ramonrios.net/colorado/) &nbsp;|&nbsp; [**Ohio**](https://maneja.ramonrios.net/ohio/)
 
 ---
 
@@ -158,7 +158,7 @@ Este proyecto comunitario nace como parte del trabajo abierto de **Ramon Rios Jr
 ## Aviso Legal y Derechos de Autor
 
 > **Aviso:** Plataforma educativa comunitaria no oficial, independiente y gratuita sin fines de lucro operada por **Coqui Cloud Dev Co.** y **Ramon Rios Jr.** (`RamonRios.net`). Sin afiliación con ningún gobierno estatal, territorial ni federal (DMV, DLD, BMV, DPS, DOT, DTOP/CESCO ni AAMVA). En caso de discrepancia siempre prevalecen los estatutos vigentes y el manual oficial `.gov` de cada jurisdicción. **Prohibida su venta.**  
-> Consulte [`DISCLAIMER.md`](./DISCLAIMER.md), [Términos](https://ramonriosjr.github.io/manual-del-conductor-espanol/terms/), [Privacidad](https://ramonriosjr.github.io/manual-del-conductor-espanol/privacy/), [Políticas Editoriales](https://ramonriosjr.github.io/manual-del-conductor-espanol/service-policies/) y [Accesibilidad](https://ramonriosjr.github.io/manual-del-conductor-espanol/accessibility/). Consultas o retiro inmediato: `info@ramonrios.net`.
+> Consulte [`DISCLAIMER.md`](./DISCLAIMER.md), [Términos](https://maneja.ramonrios.net/terms/), [Privacidad](https://maneja.ramonrios.net/privacy/), [Políticas Editoriales](https://maneja.ramonrios.net/service-policies/) y [Accesibilidad](https://maneja.ramonrios.net/accessibility/). Consultas o retiro inmediato: `info@ramonrios.net`.
 
 ---
 

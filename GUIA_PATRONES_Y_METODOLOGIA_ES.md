@@ -186,7 +186,7 @@ En lugar de leer las 115 páginas de corrido como una novela (lo que produce fat
 - Si no puedes explicarlo con tus propias palabras, vuelve solo a esa página exacta.
 
 ### Fase 4: Simulación Real y Día de la Cita en la DLD
-1. Resuelve nuestro [**Simulador Interactivo de 13 Preguntas**](https://ramonriosjr.github.io/manual-del-conductor-espanol/#quiz) hasta lograr **`13 / 13`**.
+1. Resuelve nuestro [**Simulador Interactivo de Utah (`20` preguntas estatales + `36` MUTCD)**](https://maneja.ramonrios.net/utah/) hasta dominar el banco sin errores.
 2. Practica también en el sitio oficial [`dld.utah.gov`](https://dld.utah.gov) y ubica tu oficina en la **Página PDF 114** (26 oficinas de Utah).
 3. **Protocolo del día del examen:** Agenda cita en `dld.utah.gov` (las citas tienen prioridad frente a filas sin cita), llega con **30 minutos de margen** y lleva documentos originales vigentes (identidad, presencia legal/residencia según trámite y 2 comprobantes físicos de domicilio en Utah).
 

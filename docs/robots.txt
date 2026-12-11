@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramonriosjr.github.io/manual-del-conductor-espanol/sitemap.xml
+Sitemap: https://maneja.ramonrios.net/sitemap.xml

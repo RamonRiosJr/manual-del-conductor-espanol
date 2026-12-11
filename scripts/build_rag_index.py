@@ -4,7 +4,7 @@ import os
 
 REPO_DIR = r"C:\Users\localadmin\OneDrive - Coqui Cloud\Documents\GitHub\manual-del-conductor-espanol"
 DATA_DIR = os.path.join(REPO_DIR, "docs", "data")
-BASE_URL = "https://ramonriosjr.github.io/manual-del-conductor-espanol"
+BASE_URL = "https://maneja.ramonrios.net"
 
 
 def load_json(name):
