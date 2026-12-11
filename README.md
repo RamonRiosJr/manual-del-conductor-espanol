@@ -3,23 +3,22 @@
 <img src="assets/social-preview.png" alt="Manual del Conductor en Español (EE. UU.) — Utah Driver Handbook Spanish Edition" width="100%" />
 
 # Manual del Conductor en Español (EE. UU.)
-### *Driver Handbook in Spanish — Free U.S. DMV / DLD / BMV Study Hub (Utah & Ohio Live)*
+### *Plataforma Gratuita de Estudio DMV / DLD / BMV — 56 Jurisdicciones Activas (UT, OH, CO Auditadas 1-a-1)*
 
-[![Utah 2026-2027](https://img.shields.io/badge/Utah-2026--2027%20Disponible-1d4ed8?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/)
-[![Ohio 2024](https://img.shields.io/badge/Ohio-2024%20Disponible-059669?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/)
-[![115 Páginas 1-a-1](https://img.shields.io/badge/P%C3%A1ginas-115%20%2B%2055%20(1--a--1)-0f766e?style=for-the-badge)](#tabla-de-contenido-completa--utah-20262027)
-[![Examen Interactivo](https://img.shields.io/badge/Examen%20de%20Pr%C3%A1ctica-Interactivo%20Web-b45309?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/#quiz)
+[![56 Jurisdicciones Activas](https://img.shields.io/badge/Jurisdicciones-56%2F56%20Activas-2563eb?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/)
+[![Auditadas 1-a-1](https://img.shields.io/badge/Auditadas%201--a--1-UT%20%C2%B7%20OH%20%C2%B7%20CO-059669?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/)
+[![Flashcards + Simulador](https://img.shields.io/badge/Flashcards%2032%20%2B%20Simulador-100%20Preguntas-b45309?style=for-the-badge)](https://ramonriosjr.github.io/manual-del-conductor-espanol/)
 [![Descargas Release](https://img.shields.io/github/downloads/RamonRiosJr/manual-del-conductor-espanol/total?style=for-the-badge&label=Descargas&color=2563eb)](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest)
 [![Licencia CC BY-NC-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--NC--SA%204.0-475569?style=for-the-badge)](./LICENSE)
 
-**Repositorio comunitario multi-estado de manuales del conductor en español para Estados Unidos.**  
-Guías gratuitas, exactas **página por página (1-a-1)** y con señales viales originales para estudiar el **examen escrito del DMV / DLD**, **permiso de aprendizaje**, **licencia regular Clase D** y **Tarjeta de Privilegio de Conducir (DPC)**.
+**Plataforma comunitaria multi-estado gratuita y sin anuncios para preparar el examen escrito de manejo en español en todo Estados Unidos, D.C., Puerto Rico y territorios.**  
+Todas las **56 jurisdicciones** incluyen **32 flashcards 3D de señales MUTCD (EN↔ES)**, **simulador de examen con cronómetro**, **glosario bilingüe**, **estado transparente de auditoría** y enlaces directos a portales oficiales `.gov`, alimentados desde una base JSON estructurada (`docs/data/` + `73` bloques RAG de bajo consumo).
 
 ---
 
 ### Descarga Directa, Mapa Interactivo y Lectura en Línea
 
-[**Mapa Interactivo (50 Estados + PR + Territorios)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/) &nbsp;|&nbsp; [**Subpágina Utah 2026–2027 + Examen**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Subpágina Ohio 2024 + Examen**](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) &nbsp;|&nbsp; [**Subpágina Puerto Rico (DTOP/CESCO)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) &nbsp;|&nbsp; [**Descargar PDF Utah (3.8 MB)**](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) &nbsp;|&nbsp; [**Descargar PDF Ohio**](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md)
+[**Mapa Interactivo (56 Jurisdicciones)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/) &nbsp;|&nbsp; [**Utah (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Ohio (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) &nbsp;|&nbsp; [**Colorado (Auditado)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) &nbsp;|&nbsp; [**Puerto Rico (MUTCD)**](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) &nbsp;|&nbsp; [**Guía de Tips, Traducción y Patrones**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md)
 
 </div>
 
@@ -29,16 +28,12 @@ Guías gratuitas, exactas **página por página (1-a-1)** y con señales viales 
 
 Organizado bajo [`states/`](./states/README.md) (`states/<estado>/<edición>/`) para escalar a más estados sin fragmentar enlaces ni perder posicionamiento:
 
-| Estado / State | Edición | Disponibilidad | Descargas y Enlaces |
+| Estado / State | Edición / Verificación | Disponibilidad en Plataforma | Enlaces |
 | --- | --- | --- | --- |
-| **Utah (DLD)** | 2026–2027 | **Disponible (115 págs. 1-a-1)** | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF Release](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
-| **Ohio (BMV)** | 2024 (HSY 7607 10/24) | **Disponible (55 págs. 1-a-1)** | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF Repo](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
-| **Puerto Rico (DTOP/CESCO)** | Próximamente | Estándares MUTCD / Español | [Subpágina Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Solicitar Edición](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Puerto+Rico) |
-| **Colorado (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Colorado) |
-| **Nevada (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Nevada) |
-| **Idaho (ITD)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Idaho) |
-| **Arizona (ADOT)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Arizona) |
-| **Texas (DPS)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Texas) |
+| **Utah (DLD)** | 2026–2027 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 UT + 36 MUTCD` + Flashcards) | [Simulador Utah](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Ohio (BMV)** | HSY 7607 10/24 (`2026-12-10`) | **✅ Auditado 1-a-1** (`20 OH + 36 MUTCD` + Flashcards) | [Simulador Ohio](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF Repo](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
+| **Colorado (DMV)** | DR 2337SP Ene 2025 (`2026-12-10`) | **✅ Auditado 1-a-1** (`24 CO + 36 MUTCD` + Flashcards) | [Simulador Colorado](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) · [Portal Oficial DMV](https://dmv.colorado.gov) |
+| **Puerto Rico + 52 Jurisdicciones** | Estándares MUTCD / AAMVA | **⏳ Activas (36 MUTCD + 32 Flashcards)** · Auditoría 1-a-1 en cola | [Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Mapa Completo (56)](https://ramonriosjr.github.io/manual-del-conductor-espanol/#directorio) · [Priorizar Auditoría](../../issues/new?template=request-state.md) |
 
 ---
 

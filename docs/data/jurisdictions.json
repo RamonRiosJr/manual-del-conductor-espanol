@@ -1,0 +1,4400 @@
+[
+  {
+    "fips": "01",
+    "code": "AL",
+    "slug": "alabama",
+    "name_es": "Alabama",
+    "name_en": "Alabama",
+    "category": "state",
+    "agency": "Alabama Law Enforcement Agency (ALEA)",
+    "agency_url": "https://www.alea.gov/dps/driver-license",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Alabama Law Enforcement Agency (ALEA) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Alabama."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Alabama Law Enforcement Agency (ALEA))",
+        "url": "https://www.alea.gov/dps/driver-license",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares federales MUTCD y REAL ID. Límites de velocidad en mph."
+  },
+  {
+    "fips": "02",
+    "code": "AK",
+    "slug": "alaska",
+    "name_es": "Alaska",
+    "name_en": "Alaska",
+    "category": "state",
+    "agency": "Alaska Division of Motor Vehicles (DMV)",
+    "agency_url": "https://doa.alaska.gov/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Alaska Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Alaska."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Alaska Division of Motor Vehicles (DMV))",
+        "url": "https://doa.alaska.gov/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Incluye conducción en clima extremo invernal, nieve/hielo y estándares MUTCD."
+  },
+  {
+    "fips": "04",
+    "code": "AZ",
+    "slug": "arizona",
+    "name_es": "Arizona",
+    "name_en": "Arizona",
+    "category": "state",
+    "agency": "Arizona DOT Motor Vehicle Division (MVD)",
+    "agency_url": "https://azdot.gov/mvd",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Arizona DOT Motor Vehicle Division (MVD) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Arizona."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Arizona DOT Motor Vehicle Division (MVD))",
+        "url": "https://azdot.gov/mvd",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, alertas de inundaciones repentinas (monsoon) y REAL ID."
+  },
+  {
+    "fips": "05",
+    "code": "AR",
+    "slug": "arkansas",
+    "name_es": "Arkansas",
+    "name_en": "Arkansas",
+    "category": "state",
+    "agency": "Arkansas DFA Driver Services",
+    "agency_url": "https://www.dfa.arkansas.gov/driver-services/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Arkansas DFA Driver Services para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Arkansas."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Arkansas DFA Driver Services)",
+        "url": "https://www.dfa.arkansas.gov/driver-services/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, AAMVA y REAL ID."
+  },
+  {
+    "fips": "06",
+    "code": "CA",
+    "slug": "california",
+    "name_es": "California",
+    "name_en": "California",
+    "category": "state",
+    "agency": "California Department of Motor Vehicles (DMV)",
+    "agency_url": "https://www.dmv.ca.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de California Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de California."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (California Department of Motor Vehicles (DMV))",
+        "url": "https://www.dmv.ca.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, licencias AB 60 y REAL ID. Manual oficial también disponible en español en dmv.ca.gov."
+  },
+  {
+    "fips": "08",
+    "code": "CO",
+    "slug": "colorado",
+    "name_es": "Colorado",
+    "name_en": "Colorado",
+    "category": "state",
+    "agency": "Colorado Division of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.colorado.gov",
+    "audit_status": "audited",
+    "edition": "DR 2337SP Ene 2025 (Auditado)",
+    "last_verified": "2026-12-10",
+    "official_spanish_note": "Colorado DMV publica el Manual Oficial en español (DR 2337SP) en dmv.colorado.gov. Esta plataforma ofrece 24 preguntas verificadas de Colorado + 36 MUTCD, flashcards y glosario.",
+    "exam": {
+      "questions": 25,
+      "passing_pct": 80,
+      "note": "Examen escrito disponible en oficinas DMV y prueba de permiso en casa en línea para elegibles (ver dmv.colorado.gov)."
+    },
+    "question_bank": "questions_co.json",
+    "traps_es": [
+      "DWAI (0.05% BAC = 8 puntos) vs. DUI (0.08% BAC) y THC: inferencia permisible de DUI a 5 ng/ml de delta-9-THC; prohibido envase abierto de alcohol O marihuana.",
+      "Autobús escolar: parar ≥20 pies; en carreteras de 4 carriles SIN mediana paran AMBOS sentidos (a diferencia de Ohio).",
+      "Ley Safety Stop: ciclistas de 15+ años pueden tratar STOP como YIELD y luz roja como STOP si tienen paso despejado.",
+      "Ley Move Over: cambiar de carril o bajar al menos 20 mph por debajo del límite indicado; caminos angostos de montaña cede quien va cuesta abajo."
+    ],
+    "number_ladder": [
+      {
+        "group": "Alcohol (DWAI/DUI), Permisos y Plazos",
+        "items": [
+          {
+            "val": "0.05 / 0.08",
+            "desc": "DWAI 0.05% (8 pts) · DUI 0.08% · CDL 0.04% · <21 0.02% · THC 5 ng/ml"
+          },
+          {
+            "val": "12 m / 50 h",
+            "desc": "Menor <18: permiso 12 meses + 50h (10h noche) + 6h instructor (<16.5)"
+          },
+          {
+            "val": "30 días",
+            "desc": "Sacar licencia tras residencia o reportar cambio de dirección/nombre"
+          },
+          {
+            "val": "3 seg",
+            "desc": "Regla de seguimiento de 3 segundos en condiciones normales"
+          }
+        ]
+      },
+      {
+        "group": "Velocidades, Luces y Distancias",
+        "items": [
+          {
+            "val": "20 / 25 / 30",
+            "desc": "Montaña angosta (20), comercial (25), residencial (30 mph)"
+          },
+          {
+            "val": "40 / 55 / 65–75",
+            "desc": "Carretera montaña (40), interestatal urbana (55), rural (65–75 mph)"
+          },
+          {
+            "val": "100 / 200'",
+            "desc": "Direccional: 100 pies en ciudad · 200 pies en autopista 4 carriles (>40 mph)"
+          },
+          {
+            "val": "15 / 20 / 30 / 500",
+            "desc": "Hidrante (15'), bus escolar (20'), alto/semáforo (30'), bajar altas (500' frente / 200' atrás)"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial Colorado DMV (dmv.colorado.gov)",
+        "url": "https://dmv.colorado.gov",
+        "kind": "official"
+      },
+      {
+        "label": "Documentos y Educación Vial CO (dmv.colorado.gov/drivereducation)",
+        "url": "https://dmv.colorado.gov/drivereducation",
+        "kind": "official"
+      },
+      {
+        "label": "Leyes de Tracción I-70 (CDOT codot.gov)",
+        "url": "https://www.codot.gov/travel/winter-driving/tractionlaw",
+        "kind": "official"
+      }
+    ],
+    "note_es": "AUDITADO 1-A-1 (DR 2337SP Ene 2025): Reglas exactas de Colorado (DWAI 0.05% / DUI 0.08%, THC 5 ng/ml, Safety Stop, I-70 Tracción, 24 preguntas de Colorado + 36 MUTCD)."
+  },
+  {
+    "fips": "09",
+    "code": "CT",
+    "slug": "connecticut",
+    "name_es": "Connecticut",
+    "name_en": "Connecticut",
+    "category": "state",
+    "agency": "Connecticut Department of Motor Vehicles (DMV)",
+    "agency_url": "https://portal.ct.gov/dmv",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Connecticut Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Connecticut."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Connecticut Department of Motor Vehicles (DMV))",
+        "url": "https://portal.ct.gov/dmv",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "10",
+    "code": "DE",
+    "slug": "delaware",
+    "name_es": "Delaware",
+    "name_en": "Delaware",
+    "category": "state",
+    "agency": "Delaware Division of Motor Vehicles (DMV)",
+    "agency_url": "https://www.dmv.de.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Delaware Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Delaware."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Delaware Division of Motor Vehicles (DMV))",
+        "url": "https://www.dmv.de.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "12",
+    "code": "FL",
+    "slug": "florida",
+    "name_es": "Florida",
+    "name_en": "Florida",
+    "category": "state",
+    "agency": "Florida Highway Safety and Motor Vehicles (FLHSMV)",
+    "agency_url": "https://www.flhsmv.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Florida Highway Safety and Motor Vehicles (FLHSMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Florida."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Florida Highway Safety and Motor Vehicles (FLHSMV))",
+        "url": "https://www.flhsmv.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y leyes Move Over. Nota: verifica en flhsmv.gov las políticas vigentes de idioma de examen en Florida."
+  },
+  {
+    "fips": "13",
+    "code": "GA",
+    "slug": "georgia",
+    "name_es": "Georgia",
+    "name_en": "Georgia",
+    "category": "state",
+    "agency": "Georgia Department of Driver Services (DDS)",
+    "agency_url": "https://dds.georgia.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Georgia Department of Driver Services (DDS) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Georgia."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Georgia Department of Driver Services (DDS))",
+        "url": "https://dds.georgia.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "En Georgia el organismo de licencias es DDS (separado del registro vehicular)."
+  },
+  {
+    "fips": "15",
+    "code": "HI",
+    "slug": "hawai",
+    "name_es": "Hawái",
+    "name_en": "Hawaii",
+    "category": "state",
+    "agency": "Hawaii County Driver Licensing / HDOT",
+    "agency_url": "https://hidot.hawaii.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Hawaii County Driver Licensing / HDOT para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Hawái."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Hawaii County Driver Licensing / HDOT)",
+        "url": "https://hidot.hawaii.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares federales MUTCD y REAL ID; las licencias se tramitan a nivel de condado."
+  },
+  {
+    "fips": "16",
+    "code": "ID",
+    "slug": "idaho",
+    "name_es": "Idaho",
+    "name_en": "Idaho",
+    "category": "state",
+    "agency": "Idaho Transportation Department (ITD) DMV",
+    "agency_url": "https://itd.idaho.gov/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Idaho Transportation Department (ITD) DMV para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Idaho."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Idaho Transportation Department (ITD) DMV)",
+        "url": "https://itd.idaho.gov/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID (Star Card)."
+  },
+  {
+    "fips": "17",
+    "code": "IL",
+    "slug": "illinois",
+    "name_es": "Illinois",
+    "name_en": "Illinois",
+    "category": "state",
+    "agency": "Illinois Secretary of State — Driver Services",
+    "agency_url": "https://www.ilsos.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Illinois Secretary of State — Driver Services para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Illinois."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Illinois Secretary of State — Driver Services)",
+        "url": "https://www.ilsos.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Las licencias en Illinois las emite la Oficina del Secretario de Estado (SOS)."
+  },
+  {
+    "fips": "18",
+    "code": "IN",
+    "slug": "indiana",
+    "name_es": "Indiana",
+    "name_en": "Indiana",
+    "category": "state",
+    "agency": "Indiana Bureau of Motor Vehicles (BMV)",
+    "agency_url": "https://www.in.gov/bmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Indiana Bureau of Motor Vehicles (BMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Indiana."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Indiana Bureau of Motor Vehicles (BMV))",
+        "url": "https://www.in.gov/bmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "19",
+    "code": "IA",
+    "slug": "iowa",
+    "name_es": "Iowa",
+    "name_en": "Iowa",
+    "category": "state",
+    "agency": "Iowa DOT Motor Vehicle Division",
+    "agency_url": "https://iowadot.gov/mvd",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Iowa DOT Motor Vehicle Division para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Iowa."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Iowa DOT Motor Vehicle Division)",
+        "url": "https://iowadot.gov/mvd",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "20",
+    "code": "KS",
+    "slug": "kansas",
+    "name_es": "Kansas",
+    "name_en": "Kansas",
+    "category": "state",
+    "agency": "Kansas Department of Revenue — Division of Vehicles",
+    "agency_url": "https://www.ksrevenue.gov/dovindex.html",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Kansas Department of Revenue — Division of Vehicles para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Kansas."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Kansas Department of Revenue — Division of Vehicles)",
+        "url": "https://www.ksrevenue.gov/dovindex.html",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "21",
+    "code": "KY",
+    "slug": "kentucky",
+    "name_es": "Kentucky",
+    "name_en": "Kentucky",
+    "category": "state",
+    "agency": "Kentucky Transportation Cabinet — Drive.ky.gov",
+    "agency_url": "https://drive.ky.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Kentucky Transportation Cabinet — Drive.ky.gov para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Kentucky."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Kentucky Transportation Cabinet — Drive.ky.gov)",
+        "url": "https://drive.ky.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "22",
+    "code": "LA",
+    "slug": "luisiana",
+    "name_es": "Luisiana",
+    "name_en": "Louisiana",
+    "category": "state",
+    "agency": "Louisiana Office of Motor Vehicles (OMV)",
+    "agency_url": "https://www.expresslane.org",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Louisiana Office of Motor Vehicles (OMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Luisiana."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Louisiana Office of Motor Vehicles (OMV))",
+        "url": "https://www.expresslane.org",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "23",
+    "code": "ME",
+    "slug": "maine",
+    "name_es": "Maine",
+    "name_en": "Maine",
+    "category": "state",
+    "agency": "Maine Bureau of Motor Vehicles (BMV)",
+    "agency_url": "https://www.maine.gov/sos/bmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Maine Bureau of Motor Vehicles (BMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Maine."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Maine Bureau of Motor Vehicles (BMV))",
+        "url": "https://www.maine.gov/sos/bmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "24",
+    "code": "MD",
+    "slug": "maryland",
+    "name_es": "Maryland",
+    "name_en": "Maryland",
+    "category": "state",
+    "agency": "Maryland Motor Vehicle Administration (MVA)",
+    "agency_url": "https://mva.maryland.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Maryland Motor Vehicle Administration (MVA) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Maryland."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Maryland Motor Vehicle Administration (MVA))",
+        "url": "https://mva.maryland.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "25",
+    "code": "MA",
+    "slug": "massachusetts",
+    "name_es": "Massachusetts",
+    "name_en": "Massachusetts",
+    "category": "state",
+    "agency": "Massachusetts Registry of Motor Vehicles (RMV)",
+    "agency_url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Massachusetts Registry of Motor Vehicles (RMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Massachusetts."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Massachusetts Registry of Motor Vehicles (RMV))",
+        "url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Incluye reglas específicas de rotondas (rotaries) y estándares MUTCD."
+  },
+  {
+    "fips": "26",
+    "code": "MI",
+    "slug": "michigan",
+    "name_es": "Míchigan",
+    "name_en": "Michigan",
+    "category": "state",
+    "agency": "Michigan Secretary of State — Driver's License",
+    "agency_url": "https://www.michigan.gov/sos",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Michigan Secretary of State — Driver's License para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Míchigan."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Michigan Secretary of State — Driver's License)",
+        "url": "https://www.michigan.gov/sos",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "27",
+    "code": "MN",
+    "slug": "minnesota",
+    "name_es": "Minnesota",
+    "name_en": "Minnesota",
+    "category": "state",
+    "agency": "Minnesota Driver and Vehicle Services (DVS)",
+    "agency_url": "https://dps.mn.gov/divisions/dvs",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Minnesota Driver and Vehicle Services (DVS) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Minnesota."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Minnesota Driver and Vehicle Services (DVS))",
+        "url": "https://dps.mn.gov/divisions/dvs",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "28",
+    "code": "MS",
+    "slug": "misisipi",
+    "name_es": "Misisipi",
+    "name_en": "Mississippi",
+    "category": "state",
+    "agency": "Mississippi Department of Public Safety — Driver Service",
+    "agency_url": "https://www.driverservicebureau.dps.ms.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Mississippi Department of Public Safety — Driver Service para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Misisipi."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Mississippi Department of Public Safety — Driver Service)",
+        "url": "https://www.driverservicebureau.dps.ms.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "29",
+    "code": "MO",
+    "slug": "misuri",
+    "name_es": "Misuri",
+    "name_en": "Missouri",
+    "category": "state",
+    "agency": "Missouri Department of Revenue — Driver Licensing",
+    "agency_url": "https://dor.mo.gov/driver-license/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Missouri Department of Revenue — Driver Licensing para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Misuri."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Missouri Department of Revenue — Driver Licensing)",
+        "url": "https://dor.mo.gov/driver-license/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "30",
+    "code": "MT",
+    "slug": "montana",
+    "name_es": "Montana",
+    "name_en": "Montana",
+    "category": "state",
+    "agency": "Montana DOJ Motor Vehicle Division (MVD)",
+    "agency_url": "https://dojmt.gov/driving/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Montana DOJ Motor Vehicle Division (MVD) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Montana."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Montana DOJ Motor Vehicle Division (MVD))",
+        "url": "https://dojmt.gov/driving/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, conducción invernal y REAL ID."
+  },
+  {
+    "fips": "31",
+    "code": "NE",
+    "slug": "nebraska",
+    "name_es": "Nebraska",
+    "name_en": "Nebraska",
+    "category": "state",
+    "agency": "Nebraska Department of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.nebraska.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Nebraska Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nebraska."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Nebraska Department of Motor Vehicles (DMV))",
+        "url": "https://dmv.nebraska.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "32",
+    "code": "NV",
+    "slug": "nevada",
+    "name_es": "Nevada",
+    "name_en": "Nevada",
+    "category": "state",
+    "agency": "Nevada Department of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.nv.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Nevada Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nevada."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Nevada Department of Motor Vehicles (DMV))",
+        "url": "https://dmv.nv.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, tarjetas de autorización para conducir (DAC) y REAL ID."
+  },
+  {
+    "fips": "33",
+    "code": "NH",
+    "slug": "nuevo-hampshire",
+    "name_es": "Nuevo Hampshire",
+    "name_en": "New Hampshire",
+    "category": "state",
+    "agency": "New Hampshire Division of Motor Vehicles (DMV)",
+    "agency_url": "https://www.dmv.nh.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de New Hampshire Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nuevo Hampshire."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (New Hampshire Division of Motor Vehicles (DMV))",
+        "url": "https://www.dmv.nh.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "34",
+    "code": "NJ",
+    "slug": "nueva-jersey",
+    "name_es": "Nueva Jersey",
+    "name_en": "New Jersey",
+    "category": "state",
+    "agency": "New Jersey Motor Vehicle Commission (NJMVC)",
+    "agency_url": "https://www.nj.gov/mvc/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de New Jersey Motor Vehicle Commission (NJMVC) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nueva Jersey."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (New Jersey Motor Vehicle Commission (NJMVC))",
+        "url": "https://www.nj.gov/mvc/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, licencias estándar y REAL ID."
+  },
+  {
+    "fips": "35",
+    "code": "NM",
+    "slug": "nuevo-mexico",
+    "name_es": "Nuevo México",
+    "name_en": "New Mexico",
+    "category": "state",
+    "agency": "New Mexico Motor Vehicle Division (MVD)",
+    "agency_url": "https://www.mvd.newmexico.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de New Mexico Motor Vehicle Division (MVD) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nuevo México."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (New Mexico Motor Vehicle Division (MVD))",
+        "url": "https://www.mvd.newmexico.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "36",
+    "code": "NY",
+    "slug": "nueva-york",
+    "name_es": "Nueva York",
+    "name_en": "New York",
+    "category": "state",
+    "agency": "New York State Department of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.ny.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de New York State Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Nueva York."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (New York State Department of Motor Vehicles (DMV))",
+        "url": "https://dmv.ny.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, leyes Green Light y REAL ID."
+  },
+  {
+    "fips": "37",
+    "code": "NC",
+    "slug": "carolina-del-norte",
+    "name_es": "Carolina del Norte",
+    "name_en": "North Carolina",
+    "category": "state",
+    "agency": "North Carolina Division of Motor Vehicles (NCDMV)",
+    "agency_url": "https://www.ncdot.gov/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de North Carolina Division of Motor Vehicles (NCDMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Carolina del Norte."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (North Carolina Division of Motor Vehicles (NCDMV))",
+        "url": "https://www.ncdot.gov/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "38",
+    "code": "ND",
+    "slug": "dakota-del-norte",
+    "name_es": "Dakota del Norte",
+    "name_en": "North Dakota",
+    "category": "state",
+    "agency": "North Dakota DOT Driver License Division",
+    "agency_url": "https://www.dot.nd.gov/divisions/driverslicense/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de North Dakota DOT Driver License Division para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Dakota del Norte."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (North Dakota DOT Driver License Division)",
+        "url": "https://www.dot.nd.gov/divisions/driverslicense/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "39",
+    "code": "OH",
+    "slug": "ohio",
+    "name_es": "Ohio",
+    "name_en": "Ohio",
+    "category": "state",
+    "agency": "Ohio Bureau of Motor Vehicles (BMV)",
+    "agency_url": "https://www.bmv.ohio.gov",
+    "audit_status": "audited",
+    "edition": "HSY 7607 10/24 (Auditado)",
+    "last_verified": "2026-12-10",
+    "official_spanish_note": "Ohio BMV ofrece el manual oficial en español, inglés, somalí, letra grande y audio en bmv.ohio.gov; aquí practicas con 20 preguntas de Ohio + 36 MUTCD.",
+    "exam": {
+      "questions": 40,
+      "passing_pct": 75,
+      "note": "40 preguntas de opción múltiple (30 aciertos / 75% para aprobar). Disponible en español, inglés y 6 idiomas más."
+    },
+    "question_bank": "questions_oh.json",
+    "traps_es": [
+      "Distancia de seguimiento de 4 segundos (o 1 largo de auto por cada 10 mph), el doble que Utah.",
+      "TIPIC en 60 días: tras aprobar vista y conocimientos tienes 60 días para comprar tu permiso o empiezas de cero.",
+      "Limpiaparabrisas = Faros encendidos (OAC 4501-15-01): obligatorio al usar limpiaparabrisas por lluvia o nieve.",
+      "Reprobar examen práctico siendo adulto (18+) exige completar el Abbreviated Adult Driver Training Course antes del 2.º intento."
+    ],
+    "number_ladder": [
+      {
+        "group": "TIPIC, OVI y Maniobrabilidad",
+        "items": [
+          {
+            "val": "15 a. 6 m.",
+            "desc": "Edad mínima para examen de vista/conocimientos y TIPIC"
+          },
+          {
+            "val": "40 / 75%",
+            "desc": "Examen escrito (30 correctas) · 60 días para comprar TIPIC"
+          },
+          {
+            "val": "9 × 20 pies",
+            "desc": "Pista de maniobrabilidad con 5 conos (adelante y reversa)"
+          },
+          {
+            "val": "0.08 / 0.04 / 0.02",
+            "desc": "Límites OVI/BAC (general, CDL, <21 años OVUAC) · 12 pts/2 años"
+          }
+        ]
+      },
+      {
+        "group": "Velocidades y Distancias (ORC)",
+        "items": [
+          {
+            "val": "4 seg / 100'",
+            "desc": "4 seg seguimiento · 100 pies direccional · 3 pies ciclistas"
+          },
+          {
+            "val": "15 / 20 / 25",
+            "desc": "Callejón (15 mph), zona escolar (20 mph), calle municipal (25 mph)"
+          },
+          {
+            "val": "35 / 50 / 55 / 70",
+            "desc": "Rutas estatales (35/50), autopista municipal (55), rural (70 mph)"
+          },
+          {
+            "val": "10 / 15 / 20 / 1,000",
+            "desc": "Pies: hidrante y bus escolar (10), tren (15), cruce (20), faros (1,000)"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial Ohio BMV (bmv.ohio.gov)",
+        "url": "https://www.bmv.ohio.gov",
+        "kind": "official"
+      },
+      {
+        "label": "Agendar Prueba Práctica (ohiodrivingtest.com)",
+        "url": "https://www.ohiodrivingtest.com",
+        "kind": "official"
+      },
+      {
+        "label": "Edición Estudio 55 págs. PDF (Repo)",
+        "url": "https://github.com/RamonRiosJr/manual-del-conductor-espanol/raw/main/states/ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf",
+        "kind": "archive"
+      }
+    ],
+    "note_es": "AUDITADO 1-A-1 (HSY 7607 10/24): 40 preguntas (75%), TIPIC 60 días, maniobrabilidad 9×20 pies, OVI/OVUAC, escalera numérica y 20 preguntas de Ohio + 36 MUTCD."
+  },
+  {
+    "fips": "40",
+    "code": "OK",
+    "slug": "oklahoma",
+    "name_es": "Oklahoma",
+    "name_en": "Oklahoma",
+    "category": "state",
+    "agency": "Service Oklahoma (Driver License)",
+    "agency_url": "https://oklahoma.gov/service.html",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Service Oklahoma (Driver License) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Oklahoma."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Service Oklahoma (Driver License))",
+        "url": "https://oklahoma.gov/service.html",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "41",
+    "code": "OR",
+    "slug": "oregon",
+    "name_es": "Oregón",
+    "name_en": "Oregon",
+    "category": "state",
+    "agency": "Oregon Driver and Motor Vehicle Services (DMV)",
+    "agency_url": "https://www.oregon.gov/odot/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Oregon Driver and Motor Vehicle Services (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Oregón."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Oregon Driver and Motor Vehicle Services (DMV))",
+        "url": "https://www.oregon.gov/odot/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "42",
+    "code": "PA",
+    "slug": "pensilvania",
+    "name_es": "Pensilvania",
+    "name_en": "Pennsylvania",
+    "category": "state",
+    "agency": "Pennsylvania DOT Driver and Vehicle Services (PennDOT)",
+    "agency_url": "https://www.pa.gov/agencies/dmv.html",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Pennsylvania DOT Driver and Vehicle Services (PennDOT) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Pensilvania."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Pennsylvania DOT Driver and Vehicle Services (PennDOT))",
+        "url": "https://www.pa.gov/agencies/dmv.html",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "44",
+    "code": "RI",
+    "slug": "rhode-island",
+    "name_es": "Rhode Island",
+    "name_en": "Rhode Island",
+    "category": "state",
+    "agency": "Rhode Island Division of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.ri.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Rhode Island Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Rhode Island."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Rhode Island Division of Motor Vehicles (DMV))",
+        "url": "https://dmv.ri.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "45",
+    "code": "SC",
+    "slug": "carolina-del-sur",
+    "name_es": "Carolina del Sur",
+    "name_en": "South Carolina",
+    "category": "state",
+    "agency": "South Carolina Department of Motor Vehicles (SCDMV)",
+    "agency_url": "https://www.scdmvonline.com",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de South Carolina Department of Motor Vehicles (SCDMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Carolina del Sur."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (South Carolina Department of Motor Vehicles (SCDMV))",
+        "url": "https://www.scdmvonline.com",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "46",
+    "code": "SD",
+    "slug": "dakota-del-sur",
+    "name_es": "Dakota del Sur",
+    "name_en": "South Dakota",
+    "category": "state",
+    "agency": "South Dakota DPS Driver Licensing",
+    "agency_url": "https://dps.sd.gov/driver-licensing",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de South Dakota DPS Driver Licensing para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Dakota del Sur."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (South Dakota DPS Driver Licensing)",
+        "url": "https://dps.sd.gov/driver-licensing",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "47",
+    "code": "TN",
+    "slug": "tennessee",
+    "name_es": "Tennessee",
+    "name_en": "Tennessee",
+    "category": "state",
+    "agency": "Tennessee Department of Safety & Homeland Security",
+    "agency_url": "https://www.tn.gov/safety/driver-services.html",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Tennessee Department of Safety & Homeland Security para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Tennessee."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Tennessee Department of Safety & Homeland Security)",
+        "url": "https://www.tn.gov/safety/driver-services.html",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "48",
+    "code": "TX",
+    "slug": "texas",
+    "name_es": "Texas",
+    "name_en": "Texas",
+    "category": "state",
+    "agency": "Texas Department of Public Safety (DPS)",
+    "agency_url": "https://www.dps.texas.gov/section/driver-license",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Texas Department of Public Safety (DPS) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Texas."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Texas Department of Public Safety (DPS))",
+        "url": "https://www.dps.texas.gov/section/driver-license",
+        "kind": "official"
+      }
+    ],
+    "note_es": "En Texas las licencias las maneja DPS (separado de TxDMV para placas/títulos)."
+  },
+  {
+    "fips": "49",
+    "code": "UT",
+    "slug": "utah",
+    "name_es": "Utah",
+    "name_en": "Utah",
+    "category": "state",
+    "agency": "Utah Driver License Division (DLD)",
+    "agency_url": "https://dld.utah.gov",
+    "audit_status": "audited",
+    "edition": "Edición 2026–2027 (Auditado)",
+    "last_verified": "2026-12-10",
+    "official_spanish_note": "Utah DLD publica el manual en inglés en dld.utah.gov; aquí tienes nuestras guías originales, 20 preguntas de Utah + 36 MUTCD y referencia comunitaria.",
+    "exam": {
+      "questions": 50,
+      "passing_pct": 80,
+      "note": "Examen escrito DLD (25 o 50 preguntas según módulo, mínimo 80%). Disponible en español en oficinas DLD."
+    },
+    "question_bank": "questions_ut.json",
+    "traps_es": [
+      "Límite BAC de 0.05% para adultos 21+ (el más bajo de EE. UU.; 0.04% CDL y 0.00% medible para menores de 21).",
+      "Regla base de 2 segundos de seguimiento en condiciones ideales (aumentar en lluvia/nieve/camiones).",
+      "DLD vs. DMV: las licencias, permisos y DPC se tramitan en dld.utah.gov; placas y títulos en dmv.utah.gov.",
+      "Ley HB 128 (mayo 2026): ya no exige señalizar al circular dentro de una rotonda; HB 381 exige casco a menores de 21 en bicicletas eléctricas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Alcohol, Puntos y Plazos",
+        "items": [
+          {
+            "val": "0.05%",
+            "desc": "Límite general BAC en Utah (0.04% CDL · 0.00% medible <21)"
+          },
+          {
+            "val": "2 seg",
+            "desc": "Distancia mínima de seguimiento en condiciones ideales"
+          },
+          {
+            "val": "10 días",
+            "desc": "Notificar cambio de dirección Clase D (30 días CDL)"
+          },
+          {
+            "val": "70 / 200",
+            "desc": "Puntos en 3 años para audiencia (<21 años vs. 21+ años)"
+          }
+        ]
+      },
+      {
+        "group": "Velocidades y Estacionamiento",
+        "items": [
+          {
+            "val": "20 / 25",
+            "desc": "20 mph zona escolar · 25 mph áreas residenciales/comerciales"
+          },
+          {
+            "val": "55 / 65–80",
+            "desc": "55 mph carreteras principales · 65–80 mph interestatales rurales"
+          },
+          {
+            "val": "15 / 20 / 30 / 50",
+            "desc": "Pies mínimos al estacionar: hidrante (15), cruce (20), alto (30), rieles (50)"
+          },
+          {
+            "val": "300 / 500 / 1,000",
+            "desc": "Pies luces: bajar al seguir (300), de frente (500), visibilidad (1,000)"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial Utah DLD (dld.utah.gov)",
+        "url": "https://dld.utah.gov",
+        "kind": "official"
+      },
+      {
+        "label": "Guía Maestra de Patrones y Traducción (.md)",
+        "url": "https://github.com/RamonRiosJr/manual-del-conductor-espanol/blob/main/GUIA_PATRONES_Y_METODOLOGIA_ES.md",
+        "kind": "study"
+      },
+      {
+        "label": "Edición Estudio 115 págs. PDF (Repo)",
+        "url": "https://github.com/RamonRiosJr/manual-del-conductor-espanol/raw/main/states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf",
+        "kind": "archive"
+      }
+    ],
+    "note_es": "AUDITADO 1-A-1 (2026–2027): 0.05% BAC, 2 seg, DLD ≠ DMV, nuevas leyes HB 128/HB 381, escalera numérica y 20 preguntas de Utah + 36 MUTCD."
+  },
+  {
+    "fips": "50",
+    "code": "VT",
+    "slug": "vermont",
+    "name_es": "Vermont",
+    "name_en": "Vermont",
+    "category": "state",
+    "agency": "Vermont Department of Motor Vehicles (DMV)",
+    "agency_url": "https://dmv.vermont.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Vermont Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Vermont."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Vermont Department of Motor Vehicles (DMV))",
+        "url": "https://dmv.vermont.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "51",
+    "code": "VA",
+    "slug": "virginia",
+    "name_es": "Virginia",
+    "name_en": "Virginia",
+    "category": "state",
+    "agency": "Virginia Department of Motor Vehicles (DMV)",
+    "agency_url": "https://www.dmv.virginia.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Virginia Department of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Virginia."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Virginia Department of Motor Vehicles (DMV))",
+        "url": "https://www.dmv.virginia.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "53",
+    "code": "WA",
+    "slug": "washington",
+    "name_es": "Washington",
+    "name_en": "Washington",
+    "category": "state",
+    "agency": "Washington State Department of Licensing (DOL)",
+    "agency_url": "https://dol.wa.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Washington State Department of Licensing (DOL) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Washington."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Washington State Department of Licensing (DOL))",
+        "url": "https://dol.wa.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "En el estado de Washington el organismo oficial es DOL (Department of Licensing)."
+  },
+  {
+    "fips": "54",
+    "code": "WV",
+    "slug": "virginia-occidental",
+    "name_es": "Virginia Occidental",
+    "name_en": "West Virginia",
+    "category": "state",
+    "agency": "West Virginia Division of Motor Vehicles (DMV)",
+    "agency_url": "https://transportation.wv.gov/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de West Virginia Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Virginia Occidental."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (West Virginia Division of Motor Vehicles (DMV))",
+        "url": "https://transportation.wv.gov/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "55",
+    "code": "WI",
+    "slug": "wisconsin",
+    "name_es": "Wisconsin",
+    "name_en": "Wisconsin",
+    "category": "state",
+    "agency": "Wisconsin DOT Division of Motor Vehicles (DMV)",
+    "agency_url": "https://wisconsindot.gov/Pages/dmv/",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Wisconsin DOT Division of Motor Vehicles (DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Wisconsin."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Wisconsin DOT Division of Motor Vehicles (DMV))",
+        "url": "https://wisconsindot.gov/Pages/dmv/",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD y REAL ID."
+  },
+  {
+    "fips": "56",
+    "code": "WY",
+    "slug": "wyoming",
+    "name_es": "Wyoming",
+    "name_en": "Wyoming",
+    "category": "state",
+    "agency": "Wyoming DOT Driver Services",
+    "agency_url": "https://www.dot.state.wy.us/driverservices",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Wyoming DOT Driver Services para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Wyoming."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Wyoming DOT Driver Services)",
+        "url": "https://www.dot.state.wy.us/driverservices",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica estándares MUTCD, conducción con viento lateral/nieve y REAL ID."
+  },
+  {
+    "fips": "11",
+    "code": "DC",
+    "slug": "washington-dc",
+    "name_es": "Washington, D.C.",
+    "name_en": "District of Columbia",
+    "category": "district",
+    "agency": "DC Department of Motor Vehicles (DC DMV)",
+    "agency_url": "https://dmv.dc.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de DC Department of Motor Vehicles (DC DMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Washington, D.C.."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (DC Department of Motor Vehicles (DC DMV))",
+        "url": "https://dmv.dc.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Distrito federal: aplica estándares MUTCD, prioridad peatonal estricta y REAL ID."
+  },
+  {
+    "fips": "72",
+    "code": "PR",
+    "slug": "puerto-rico",
+    "name_es": "Puerto Rico",
+    "name_en": "Puerto Rico",
+    "category": "territory",
+    "agency": "DTOP / CESCO (Transportación y Obras Públicas)",
+    "agency_url": "https://cesco.pr.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de DTOP / CESCO (Transportación y Obras Públicas) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Puerto Rico."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (DTOP / CESCO (Transportación y Obras Públicas))",
+        "url": "https://cesco.pr.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Aplica formas/colores federales MUTCD y REAL ID, con leyendas en español (PARE, CEDA), límites en mph, postes kilométricos en km y vocabulario local (paseo = acotamiento/shoulder; encintado = bordillo/curb)."
+  },
+  {
+    "fips": "78",
+    "code": "VI",
+    "slug": "islas-virgenes",
+    "name_es": "Islas Vírgenes de EE. UU.",
+    "name_en": "U.S. Virgin Islands",
+    "category": "territory",
+    "agency": "USVI Bureau of Motor Vehicles (BMV)",
+    "agency_url": "https://bmv.vi.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de USVI Bureau of Motor Vehicles (BMV) para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Islas Vírgenes de EE. UU.."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (USVI Bureau of Motor Vehicles (BMV))",
+        "url": "https://bmv.vi.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Territorio de EE. UU. que aplica señales MUTCD, límites en mph y REAL ID, con la particularidad única en EE. UU. de conducir por el carril IZQUIERDO."
+  },
+  {
+    "fips": "66",
+    "code": "GU",
+    "slug": "guam",
+    "name_es": "Guam",
+    "name_en": "Guam",
+    "category": "territory",
+    "agency": "Guam Dept. of Revenue & Taxation — Motor Vehicle Div.",
+    "agency_url": "https://www.guamtax.com",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de Guam Dept. of Revenue & Taxation — Motor Vehicle Div. para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Guam."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (Guam Dept. of Revenue & Taxation — Motor Vehicle Div.)",
+        "url": "https://www.guamtax.com",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Territorio de EE. UU. bajo estándares MUTCD, conducción por la derecha, límites en mph y REAL ID."
+  },
+  {
+    "fips": "69",
+    "code": "MP",
+    "slug": "islas-marianas-del-norte",
+    "name_es": "Islas Marianas del Norte",
+    "name_en": "Northern Mariana Islands",
+    "category": "territory",
+    "agency": "CNMI DPS Bureau of Motor Vehicles",
+    "agency_url": "https://dps.gov.mp",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de CNMI DPS Bureau of Motor Vehicles para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Islas Marianas del Norte."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (CNMI DPS Bureau of Motor Vehicles)",
+        "url": "https://dps.gov.mp",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Estado Libre Asociado (CNMI) bajo estándares MUTCD, conducción por la derecha y REAL ID."
+  },
+  {
+    "fips": "60",
+    "code": "AS",
+    "slug": "samoa-americana",
+    "name_es": "Samoa Americana",
+    "name_en": "American Samoa",
+    "category": "territory",
+    "agency": "ASG Dept. of Public Safety — Office of Motor Vehicles",
+    "agency_url": "https://www.americansamoa.gov",
+    "audit_status": "pending_audit",
+    "edition": "Estándares Federales MUTCD / AAMVA (Auditoría estatal pendiente)",
+    "last_verified": null,
+    "official_spanish_note": "Consulta el portal oficial de ASG Dept. of Public Safety — Office of Motor Vehicles para descargar el manual estatal vigente (muchos estados ya ofrecen versión oficial en español en su .gov).",
+    "exam": {
+      "questions": 36,
+      "passing_pct": 80,
+      "note": "Simulador activo con 36 preguntas federales MUTCD/AAMVA y 32 flashcards de señales mientras completamos la auditoría 1-a-1 de Samoa Americana."
+    },
+    "question_bank": "questions_mutcd.json",
+    "traps_es": [
+      "Verifica siempre en el sitio oficial .gov los límites locales de BAC para menores de 21 años, edad mínima de permiso y puntaje exacto de aprobación de esta jurisdicción.",
+      "En todo EE. UU., Puerto Rico y territorios aplican las formas geométricas exclusivas del MUTCD (octágono = STOP, triángulo invertido = YIELD, círculo = ferrocarril, pentágono = escuela).",
+      "Línea amarilla separa tráfico en sentidos opuestos; línea blanca separa carriles en el mismo sentido; línea continua prohíbe rebasar.",
+      "Los letreros en la vía (y en muchos exámenes) mantienen las siglas en inglés: usa nuestras flashcards bilingües para dominar ambos idiomas."
+    ],
+    "number_ladder": [
+      {
+        "group": "Estándares Federales Comunes (MUTCD / AAMVA)",
+        "items": [
+          {
+            "val": "STOP / YIELD",
+            "desc": "Octágono rojo = Alto total · Triángulo invertido = Ceda el paso"
+          },
+          {
+            "val": "Amarillo / Blanco",
+            "desc": "Amarillo = sentidos opuestos · Blanco = misma dirección"
+          },
+          {
+            "val": "0.08% / 0.04%",
+            "desc": "Límite federal estándar DUI (0.08%, salvo Utah 0.05%) y CDL (0.04%)"
+          },
+          {
+            "val": "Move Over",
+            "desc": "Cambia de carril o baja la velocidad ante vehículos de emergencia con luces"
+          }
+        ]
+      },
+      {
+        "group": "Pendiente de Auditoría Estatal 1-a-1",
+        "items": [
+          {
+            "val": "Velocidades",
+            "desc": "Los límites sin letrero varían por estado (20–30 mph urbano, 55–80 mph autopista)"
+          },
+          {
+            "val": "Seguimiento",
+            "desc": "Varía según estado entre regla de 2, 3 o 4 segundos"
+          },
+          {
+            "val": "Autobús / Puntos",
+            "desc": "Reglas de carriles divididos y suspensión por puntos se validan estado por estado"
+          },
+          {
+            "val": "Fuente .gov",
+            "desc": "Consulta siempre el enlace oficial de la agencia arriba para reglas locales exactas"
+          }
+        ]
+      }
+    ],
+    "companion_links": [
+      {
+        "label": "Portal Oficial (ASG Dept. of Public Safety — Office of Motor Vehicles)",
+        "url": "https://www.americansamoa.gov",
+        "kind": "official"
+      }
+    ],
+    "note_es": "Territorio de EE. UU. que sigue señalización MUTCD y límites de velocidad en mph."
+  }
+]

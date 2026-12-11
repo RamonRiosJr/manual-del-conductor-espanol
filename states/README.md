@@ -16,14 +16,10 @@ states/
 
 | Estado / State | Edición | Estado / Status | Archivos |
 | --- | --- | --- | --- |
-| **Utah (DLD)** | 2026–2027 | Disponible (115 págs. 1-a-1) | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
-| **Ohio (BMV)** | 2024 (HSY 7607 10/24) | Disponible (55 págs. 1-a-1) | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
-| **Puerto Rico (DTOP/CESCO)** | Próximamente | Estándares MUTCD / Español | [Subpágina Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Solicitar](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Puerto+Rico) |
-| **Colorado (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Colorado) |
-| **Nevada (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Nevada) |
-| **Idaho (ITD)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Idaho) |
-| **Arizona (ADOT)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Arizona) |
-| **Texas (DPS)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Texas) |
+| **Utah (DLD)** | 2026–2027 | Auditado 1-a-1 (`20 UT + 36 MUTCD`) | [Simulador + Flashcards](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Ohio (BMV)** | 2024 (HSY 7607 10/24) | Auditado 1-a-1 (`20 OH + 36 MUTCD`) | [Simulador + Flashcards](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
+| **Colorado (DMV)** | DR 2337SP (Ene 2025) | Auditado 1-a-1 (`24 CO + 36 MUTCD`) | [Simulador + Flashcards](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) · [Portal Oficial DMV](https://dmv.colorado.gov) |
+| **Puerto Rico + 52 Jurisdicciones** | Base MUTCD / AAMVA | Activas (`36 MUTCD + 32 Flashcards`, auditoría en cola) | [Mapa 56 Jurisdicciones](https://ramonriosjr.github.io/manual-del-conductor-espanol/) · [Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) |
 
 ¿Necesitas el manual oficial de otro estado en español? Abre una solicitud aquí:  
 [**Solicitar Otro Estado / Request Another State**](../../issues/new?template=request-state.md)

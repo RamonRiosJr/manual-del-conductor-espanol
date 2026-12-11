@@ -1,0 +1,659 @@
+[
+  {
+    "id": "state-al-meta",
+    "jurisdiction": "AL",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.alea.gov/dps/driver-license",
+    "content_es": "Alabama (AL) — Agencia oficial: Alabama Law Enforcement Agency (ALEA) (https://www.alea.gov/dps/driver-license). Nota: Aplica estándares federales MUTCD y REAL ID. Límites de velocidad en mph. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ak-meta",
+    "jurisdiction": "AK",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://doa.alaska.gov/dmv/",
+    "content_es": "Alaska (AK) — Agencia oficial: Alaska Division of Motor Vehicles (DMV) (https://doa.alaska.gov/dmv/). Nota: Incluye conducción en clima extremo invernal, nieve/hielo y estándares MUTCD. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-az-meta",
+    "jurisdiction": "AZ",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://azdot.gov/mvd",
+    "content_es": "Arizona (AZ) — Agencia oficial: Arizona DOT Motor Vehicle Division (MVD) (https://azdot.gov/mvd). Nota: Aplica estándares MUTCD, alertas de inundaciones repentinas (monsoon) y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ar-meta",
+    "jurisdiction": "AR",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dfa.arkansas.gov/driver-services/",
+    "content_es": "Arkansas (AR) — Agencia oficial: Arkansas DFA Driver Services (https://www.dfa.arkansas.gov/driver-services/). Nota: Aplica estándares MUTCD, AAMVA y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ca-meta",
+    "jurisdiction": "CA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dmv.ca.gov",
+    "content_es": "California (CA) — Agencia oficial: California Department of Motor Vehicles (DMV) (https://www.dmv.ca.gov). Nota: Aplica estándares MUTCD, licencias AB 60 y REAL ID. Manual oficial también disponible en español en dmv.ca.gov. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-co-overview",
+    "jurisdiction": "CO",
+    "topic": "overview_exam_traps",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dmv.colorado.gov",
+    "content_es": "Colorado (CO) — Agencia: Colorado Division of Motor Vehicles (DMV) (https://dmv.colorado.gov). Edición: DR 2337SP Ene 2025 (Auditado). Examen: Examen escrito disponible en oficinas DMV y prueba de permiso en casa en línea para elegibles (ver dmv.colorado.gov). Trampas clave: DWAI (0.05% BAC = 8 puntos) vs. DUI (0.08% BAC) y THC: inferencia permisible de DUI a 5 ng/ml de delta-9-THC; prohibido envase abierto de alcohol O marihuana. | Autobús escolar: parar ≥20 pies; en carreteras de 4 carriles SIN mediana paran AMBOS sentidos (a diferencia de Ohio). | Ley Safety Stop: ciclistas de 15+ años pueden tratar STOP como YIELD y luz roja como STOP si tienen paso despejado. | Ley Move Over: cambiar de carril o bajar al menos 20 mph por debajo del límite indicado; caminos angostos de montaña cede quien va cuesta abajo."
+  },
+  {
+    "id": "state-co-ladder-1",
+    "jurisdiction": "CO",
+    "topic": "Alcohol (DWAI/DUI), Permisos y Plazos",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dmv.colorado.gov",
+    "content_es": "Colorado (CO) — Alcohol (DWAI/DUI), Permisos y Plazos: 0.05 / 0.08: DWAI 0.05% (8 pts) · DUI 0.08% · CDL 0.04% · <21 0.02% · THC 5 ng/ml; 12 m / 50 h: Menor <18: permiso 12 meses + 50h (10h noche) + 6h instructor (<16.5); 30 días: Sacar licencia tras residencia o reportar cambio de dirección/nombre; 3 seg: Regla de seguimiento de 3 segundos en condiciones normales"
+  },
+  {
+    "id": "state-co-ladder-2",
+    "jurisdiction": "CO",
+    "topic": "Velocidades, Luces y Distancias",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dmv.colorado.gov",
+    "content_es": "Colorado (CO) — Velocidades, Luces y Distancias: 20 / 25 / 30: Montaña angosta (20), comercial (25), residencial (30 mph); 40 / 55 / 65–75: Carretera montaña (40), interestatal urbana (55), rural (65–75 mph); 100 / 200': Direccional: 100 pies en ciudad · 200 pies en autopista 4 carriles (>40 mph); 15 / 20 / 30 / 500: Hidrante (15'), bus escolar (20'), alto/semáforo (30'), bajar altas (500' frente / 200' atrás)"
+  },
+  {
+    "id": "state-ct-meta",
+    "jurisdiction": "CT",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://portal.ct.gov/dmv",
+    "content_es": "Connecticut (CT) — Agencia oficial: Connecticut Department of Motor Vehicles (DMV) (https://portal.ct.gov/dmv). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-de-meta",
+    "jurisdiction": "DE",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dmv.de.gov",
+    "content_es": "Delaware (DE) — Agencia oficial: Delaware Division of Motor Vehicles (DMV) (https://www.dmv.de.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-fl-meta",
+    "jurisdiction": "FL",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.flhsmv.gov",
+    "content_es": "Florida (FL) — Agencia oficial: Florida Highway Safety and Motor Vehicles (FLHSMV) (https://www.flhsmv.gov). Nota: Aplica estándares MUTCD y leyes Move Over. Nota: verifica en flhsmv.gov las políticas vigentes de idioma de examen en Florida. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ga-meta",
+    "jurisdiction": "GA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dds.georgia.gov",
+    "content_es": "Georgia (GA) — Agencia oficial: Georgia Department of Driver Services (DDS) (https://dds.georgia.gov). Nota: En Georgia el organismo de licencias es DDS (separado del registro vehicular). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-hi-meta",
+    "jurisdiction": "HI",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://hidot.hawaii.gov",
+    "content_es": "Hawái (HI) — Agencia oficial: Hawaii County Driver Licensing / HDOT (https://hidot.hawaii.gov). Nota: Aplica estándares federales MUTCD y REAL ID; las licencias se tramitan a nivel de condado. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-id-meta",
+    "jurisdiction": "ID",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://itd.idaho.gov/dmv/",
+    "content_es": "Idaho (ID) — Agencia oficial: Idaho Transportation Department (ITD) DMV (https://itd.idaho.gov/dmv/). Nota: Aplica estándares MUTCD y REAL ID (Star Card). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-il-meta",
+    "jurisdiction": "IL",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.ilsos.gov",
+    "content_es": "Illinois (IL) — Agencia oficial: Illinois Secretary of State — Driver Services (https://www.ilsos.gov). Nota: Las licencias en Illinois las emite la Oficina del Secretario de Estado (SOS). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-in-meta",
+    "jurisdiction": "IN",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.in.gov/bmv/",
+    "content_es": "Indiana (IN) — Agencia oficial: Indiana Bureau of Motor Vehicles (BMV) (https://www.in.gov/bmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ia-meta",
+    "jurisdiction": "IA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://iowadot.gov/mvd",
+    "content_es": "Iowa (IA) — Agencia oficial: Iowa DOT Motor Vehicle Division (https://iowadot.gov/mvd). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ks-meta",
+    "jurisdiction": "KS",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.ksrevenue.gov/dovindex.html",
+    "content_es": "Kansas (KS) — Agencia oficial: Kansas Department of Revenue — Division of Vehicles (https://www.ksrevenue.gov/dovindex.html). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ky-meta",
+    "jurisdiction": "KY",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://drive.ky.gov",
+    "content_es": "Kentucky (KY) — Agencia oficial: Kentucky Transportation Cabinet — Drive.ky.gov (https://drive.ky.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-la-meta",
+    "jurisdiction": "LA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.expresslane.org",
+    "content_es": "Luisiana (LA) — Agencia oficial: Louisiana Office of Motor Vehicles (OMV) (https://www.expresslane.org). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-me-meta",
+    "jurisdiction": "ME",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.maine.gov/sos/bmv/",
+    "content_es": "Maine (ME) — Agencia oficial: Maine Bureau of Motor Vehicles (BMV) (https://www.maine.gov/sos/bmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-md-meta",
+    "jurisdiction": "MD",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://mva.maryland.gov",
+    "content_es": "Maryland (MD) — Agencia oficial: Maryland Motor Vehicle Administration (MVA) (https://mva.maryland.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ma-meta",
+    "jurisdiction": "MA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+    "content_es": "Massachusetts (MA) — Agencia oficial: Massachusetts Registry of Motor Vehicles (RMV) (https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles). Nota: Incluye reglas específicas de rotondas (rotaries) y estándares MUTCD. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-mi-meta",
+    "jurisdiction": "MI",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.michigan.gov/sos",
+    "content_es": "Míchigan (MI) — Agencia oficial: Michigan Secretary of State — Driver's License (https://www.michigan.gov/sos). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-mn-meta",
+    "jurisdiction": "MN",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dps.mn.gov/divisions/dvs",
+    "content_es": "Minnesota (MN) — Agencia oficial: Minnesota Driver and Vehicle Services (DVS) (https://dps.mn.gov/divisions/dvs). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ms-meta",
+    "jurisdiction": "MS",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.driverservicebureau.dps.ms.gov",
+    "content_es": "Misisipi (MS) — Agencia oficial: Mississippi Department of Public Safety — Driver Service (https://www.driverservicebureau.dps.ms.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-mo-meta",
+    "jurisdiction": "MO",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dor.mo.gov/driver-license/",
+    "content_es": "Misuri (MO) — Agencia oficial: Missouri Department of Revenue — Driver Licensing (https://dor.mo.gov/driver-license/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-mt-meta",
+    "jurisdiction": "MT",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dojmt.gov/driving/",
+    "content_es": "Montana (MT) — Agencia oficial: Montana DOJ Motor Vehicle Division (MVD) (https://dojmt.gov/driving/). Nota: Aplica estándares MUTCD, conducción invernal y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ne-meta",
+    "jurisdiction": "NE",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.nebraska.gov",
+    "content_es": "Nebraska (NE) — Agencia oficial: Nebraska Department of Motor Vehicles (DMV) (https://dmv.nebraska.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nv-meta",
+    "jurisdiction": "NV",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.nv.gov",
+    "content_es": "Nevada (NV) — Agencia oficial: Nevada Department of Motor Vehicles (DMV) (https://dmv.nv.gov). Nota: Aplica estándares MUTCD, tarjetas de autorización para conducir (DAC) y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nh-meta",
+    "jurisdiction": "NH",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dmv.nh.gov",
+    "content_es": "Nuevo Hampshire (NH) — Agencia oficial: New Hampshire Division of Motor Vehicles (DMV) (https://www.dmv.nh.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nj-meta",
+    "jurisdiction": "NJ",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.nj.gov/mvc/",
+    "content_es": "Nueva Jersey (NJ) — Agencia oficial: New Jersey Motor Vehicle Commission (NJMVC) (https://www.nj.gov/mvc/). Nota: Aplica estándares MUTCD, licencias estándar y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nm-meta",
+    "jurisdiction": "NM",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.mvd.newmexico.gov",
+    "content_es": "Nuevo México (NM) — Agencia oficial: New Mexico Motor Vehicle Division (MVD) (https://www.mvd.newmexico.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ny-meta",
+    "jurisdiction": "NY",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.ny.gov",
+    "content_es": "Nueva York (NY) — Agencia oficial: New York State Department of Motor Vehicles (DMV) (https://dmv.ny.gov). Nota: Aplica estándares MUTCD, leyes Green Light y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nc-meta",
+    "jurisdiction": "NC",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.ncdot.gov/dmv/",
+    "content_es": "Carolina del Norte (NC) — Agencia oficial: North Carolina Division of Motor Vehicles (NCDMV) (https://www.ncdot.gov/dmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-nd-meta",
+    "jurisdiction": "ND",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dot.nd.gov/divisions/driverslicense/",
+    "content_es": "Dakota del Norte (ND) — Agencia oficial: North Dakota DOT Driver License Division (https://www.dot.nd.gov/divisions/driverslicense/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-oh-overview",
+    "jurisdiction": "OH",
+    "topic": "overview_exam_traps",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://www.bmv.ohio.gov",
+    "content_es": "Ohio (OH) — Agencia: Ohio Bureau of Motor Vehicles (BMV) (https://www.bmv.ohio.gov). Edición: HSY 7607 10/24 (Auditado). Examen: 40 preguntas de opción múltiple (30 aciertos / 75% para aprobar). Disponible en español, inglés y 6 idiomas más. Trampas clave: Distancia de seguimiento de 4 segundos (o 1 largo de auto por cada 10 mph), el doble que Utah. | TIPIC en 60 días: tras aprobar vista y conocimientos tienes 60 días para comprar tu permiso o empiezas de cero. | Limpiaparabrisas = Faros encendidos (OAC 4501-15-01): obligatorio al usar limpiaparabrisas por lluvia o nieve. | Reprobar examen práctico siendo adulto (18+) exige completar el Abbreviated Adult Driver Training Course antes del 2.º intento."
+  },
+  {
+    "id": "state-oh-ladder-1",
+    "jurisdiction": "OH",
+    "topic": "TIPIC, OVI y Maniobrabilidad",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://www.bmv.ohio.gov",
+    "content_es": "Ohio (OH) — TIPIC, OVI y Maniobrabilidad: 15 a. 6 m.: Edad mínima para examen de vista/conocimientos y TIPIC; 40 / 75%: Examen escrito (30 correctas) · 60 días para comprar TIPIC; 9 × 20 pies: Pista de maniobrabilidad con 5 conos (adelante y reversa); 0.08 / 0.04 / 0.02: Límites OVI/BAC (general, CDL, <21 años OVUAC) · 12 pts/2 años"
+  },
+  {
+    "id": "state-oh-ladder-2",
+    "jurisdiction": "OH",
+    "topic": "Velocidades y Distancias (ORC)",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://www.bmv.ohio.gov",
+    "content_es": "Ohio (OH) — Velocidades y Distancias (ORC): 4 seg / 100': 4 seg seguimiento · 100 pies direccional · 3 pies ciclistas; 15 / 20 / 25: Callejón (15 mph), zona escolar (20 mph), calle municipal (25 mph); 35 / 50 / 55 / 70: Rutas estatales (35/50), autopista municipal (55), rural (70 mph); 10 / 15 / 20 / 1,000: Pies: hidrante y bus escolar (10), tren (15), cruce (20), faros (1,000)"
+  },
+  {
+    "id": "state-ok-meta",
+    "jurisdiction": "OK",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://oklahoma.gov/service.html",
+    "content_es": "Oklahoma (OK) — Agencia oficial: Service Oklahoma (Driver License) (https://oklahoma.gov/service.html). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-or-meta",
+    "jurisdiction": "OR",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.oregon.gov/odot/dmv/",
+    "content_es": "Oregón (OR) — Agencia oficial: Oregon Driver and Motor Vehicle Services (DMV) (https://www.oregon.gov/odot/dmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-pa-meta",
+    "jurisdiction": "PA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.pa.gov/agencies/dmv.html",
+    "content_es": "Pensilvania (PA) — Agencia oficial: Pennsylvania DOT Driver and Vehicle Services (PennDOT) (https://www.pa.gov/agencies/dmv.html). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ri-meta",
+    "jurisdiction": "RI",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.ri.gov",
+    "content_es": "Rhode Island (RI) — Agencia oficial: Rhode Island Division of Motor Vehicles (DMV) (https://dmv.ri.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-sc-meta",
+    "jurisdiction": "SC",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.scdmvonline.com",
+    "content_es": "Carolina del Sur (SC) — Agencia oficial: South Carolina Department of Motor Vehicles (SCDMV) (https://www.scdmvonline.com). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-sd-meta",
+    "jurisdiction": "SD",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dps.sd.gov/driver-licensing",
+    "content_es": "Dakota del Sur (SD) — Agencia oficial: South Dakota DPS Driver Licensing (https://dps.sd.gov/driver-licensing). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-tn-meta",
+    "jurisdiction": "TN",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.tn.gov/safety/driver-services.html",
+    "content_es": "Tennessee (TN) — Agencia oficial: Tennessee Department of Safety & Homeland Security (https://www.tn.gov/safety/driver-services.html). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-tx-meta",
+    "jurisdiction": "TX",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dps.texas.gov/section/driver-license",
+    "content_es": "Texas (TX) — Agencia oficial: Texas Department of Public Safety (DPS) (https://www.dps.texas.gov/section/driver-license). Nota: En Texas las licencias las maneja DPS (separado de TxDMV para placas/títulos). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-ut-overview",
+    "jurisdiction": "UT",
+    "topic": "overview_exam_traps",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dld.utah.gov",
+    "content_es": "Utah (UT) — Agencia: Utah Driver License Division (DLD) (https://dld.utah.gov). Edición: Edición 2026–2027 (Auditado). Examen: Examen escrito DLD (25 o 50 preguntas según módulo, mínimo 80%). Disponible en español en oficinas DLD. Trampas clave: Límite BAC de 0.05% para adultos 21+ (el más bajo de EE. UU.; 0.04% CDL y 0.00% medible para menores de 21). | Regla base de 2 segundos de seguimiento en condiciones ideales (aumentar en lluvia/nieve/camiones). | DLD vs. DMV: las licencias, permisos y DPC se tramitan en dld.utah.gov; placas y títulos en dmv.utah.gov. | Ley HB 128 (mayo 2026): ya no exige señalizar al circular dentro de una rotonda; HB 381 exige casco a menores de 21 en bicicletas eléctricas."
+  },
+  {
+    "id": "state-ut-ladder-1",
+    "jurisdiction": "UT",
+    "topic": "Alcohol, Puntos y Plazos",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dld.utah.gov",
+    "content_es": "Utah (UT) — Alcohol, Puntos y Plazos: 0.05%: Límite general BAC en Utah (0.04% CDL · 0.00% medible <21); 2 seg: Distancia mínima de seguimiento en condiciones ideales; 10 días: Notificar cambio de dirección Clase D (30 días CDL); 70 / 200: Puntos en 3 años para audiencia (<21 años vs. 21+ años)"
+  },
+  {
+    "id": "state-ut-ladder-2",
+    "jurisdiction": "UT",
+    "topic": "Velocidades y Estacionamiento",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://dld.utah.gov",
+    "content_es": "Utah (UT) — Velocidades y Estacionamiento: 20 / 25: 20 mph zona escolar · 25 mph áreas residenciales/comerciales; 55 / 65–80: 55 mph carreteras principales · 65–80 mph interestatales rurales; 15 / 20 / 30 / 50: Pies mínimos al estacionar: hidrante (15), cruce (20), alto (30), rieles (50); 300 / 500 / 1,000: Pies luces: bajar al seguir (300), de frente (500), visibilidad (1,000)"
+  },
+  {
+    "id": "state-vt-meta",
+    "jurisdiction": "VT",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.vermont.gov",
+    "content_es": "Vermont (VT) — Agencia oficial: Vermont Department of Motor Vehicles (DMV) (https://dmv.vermont.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-va-meta",
+    "jurisdiction": "VA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dmv.virginia.gov",
+    "content_es": "Virginia (VA) — Agencia oficial: Virginia Department of Motor Vehicles (DMV) (https://www.dmv.virginia.gov). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-wa-meta",
+    "jurisdiction": "WA",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dol.wa.gov",
+    "content_es": "Washington (WA) — Agencia oficial: Washington State Department of Licensing (DOL) (https://dol.wa.gov). Nota: En el estado de Washington el organismo oficial es DOL (Department of Licensing). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-wv-meta",
+    "jurisdiction": "WV",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://transportation.wv.gov/dmv/",
+    "content_es": "Virginia Occidental (WV) — Agencia oficial: West Virginia Division of Motor Vehicles (DMV) (https://transportation.wv.gov/dmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-wi-meta",
+    "jurisdiction": "WI",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://wisconsindot.gov/Pages/dmv/",
+    "content_es": "Wisconsin (WI) — Agencia oficial: Wisconsin DOT Division of Motor Vehicles (DMV) (https://wisconsindot.gov/Pages/dmv/). Nota: Aplica estándares MUTCD y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-wy-meta",
+    "jurisdiction": "WY",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.dot.state.wy.us/driverservices",
+    "content_es": "Wyoming (WY) — Agencia oficial: Wyoming DOT Driver Services (https://www.dot.state.wy.us/driverservices). Nota: Aplica estándares MUTCD, conducción con viento lateral/nieve y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-dc-meta",
+    "jurisdiction": "DC",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dmv.dc.gov",
+    "content_es": "Washington, D.C. (DC) — Agencia oficial: DC Department of Motor Vehicles (DC DMV) (https://dmv.dc.gov). Nota: Distrito federal: aplica estándares MUTCD, prioridad peatonal estricta y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-pr-meta",
+    "jurisdiction": "PR",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://cesco.pr.gov",
+    "content_es": "Puerto Rico (PR) — Agencia oficial: DTOP / CESCO (Transportación y Obras Públicas) (https://cesco.pr.gov). Nota: Aplica formas/colores federales MUTCD y REAL ID, con leyendas en español (PARE, CEDA), límites en mph, postes kilométricos en km y vocabulario local (paseo = acotamiento/shoulder; encintado = bordillo/curb). Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-vi-meta",
+    "jurisdiction": "VI",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://bmv.vi.gov",
+    "content_es": "Islas Vírgenes de EE. UU. (VI) — Agencia oficial: USVI Bureau of Motor Vehicles (BMV) (https://bmv.vi.gov). Nota: Territorio de EE. UU. que aplica señales MUTCD, límites en mph y REAL ID, con la particularidad única en EE. UU. de conducir por el carril IZQUIERDO. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-gu-meta",
+    "jurisdiction": "GU",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.guamtax.com",
+    "content_es": "Guam (GU) — Agencia oficial: Guam Dept. of Revenue & Taxation — Motor Vehicle Div. (https://www.guamtax.com). Nota: Territorio de EE. UU. bajo estándares MUTCD, conducción por la derecha, límites en mph y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-mp-meta",
+    "jurisdiction": "MP",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://dps.gov.mp",
+    "content_es": "Islas Marianas del Norte (MP) — Agencia oficial: CNMI DPS Bureau of Motor Vehicles (https://dps.gov.mp). Nota: Estado Libre Asociado (CNMI) bajo estándares MUTCD, conducción por la derecha y REAL ID. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "state-as-meta",
+    "jurisdiction": "AS",
+    "topic": "agency_mutcd_scope",
+    "audit_status": "pending_audit",
+    "last_verified": null,
+    "source_url": "https://www.americansamoa.gov",
+    "content_es": "Samoa Americana (AS) — Agencia oficial: ASG Dept. of Public Safety — Office of Motor Vehicles (https://www.americansamoa.gov). Nota: Territorio de EE. UU. que sigue señalización MUTCD y límites de velocidad en mph. Estado de auditoría: pendiente de auditoría estatal 1-a-1; aplica base federal MUTCD."
+  },
+  {
+    "id": "mutcd-signs-reglamentarias",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Reglamentarias",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "STOP (R1-1): ALTO / PARE Total — Detente por completo detrás de la línea de alto o cruce peatonal antes de entrar a la intersección. Solo avanza cuando el paso esté libre. [Octágono rojo con letras blancas (forma exclusiva única).] | YIELD (R1-2): CEDA EL PASO — Reduce la velocidad y prepárate para detenerte; cede el derecho de paso a cualquier vehículo o peatón en la vía o intersección. [Triángulo equilátero invertido (punta hacia abajo), borde rojo y centro blanco.] | DO NOT ENTER (R5-1): NO ENTRE (Sentido Contrario) — Prohibido entrar a esta calle, rampa de salida o carril porque el tránsito viene en sentido opuesto hacia ti. [Cuadrado blanco con círculo rojo y barra horizontal blanca.] | WRONG WAY (R5-1a): SENTIDO EQUIVOCADO — Estás circulando en sentido contrario al tráfico. Detente de inmediato de forma segura y da la vuelta cuando sea seguro. [Rectángulo horizontal rojo con borde y texto blancos.] | ONE WAY (R6-1): UN SOLO SENTIDO — Todo el tránsito en esta vía o calzada circula únicamente en la dirección indicada por la flecha. [Rectángulo blanco o negro horizontal/vertical con flecha grande.] | SPEED LIMIT 55 (R2-1): LÍMITE MÁXIMO DE VELOCIDAD — Indica la velocidad máxima legal (en millas por hora, mph) en condiciones ideales de clima y tráfico. [Rectángulo vertical blanco con borde y números negros.] | KEEP RIGHT (R4-7): MANTÉNGASE A LA DERECHA — Indica una mediana, isleta o división física adelante; debes pasar por el lado derecho de la obstrucción. [Rectángulo vertical blanco con símbolo negro de divisor y flecha curvada a la derecha.] | CENTER LANE ONLY (R3-9b): CARRIL CENTRAL SOLO GIRO IZQUIERDA — El carril central es exclusivo para vehículos que giran a la izquierda desde cualquiera de las dos direcciones. [Rectángulo vertical blanco con flechas negras bidireccionales de giro a la izquierda.]"
+  },
+  {
+    "id": "mutcd-signs-prohibición",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Prohibición",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "NO LEFT TURN (R3-2): PROHIBIDO GIRAR A LA IZQUIERDA — Está prohibido realizar un giro a la izquierda en esta intersección. [Cuadrado blanco con círculo rojo y barra diagonal sobre flecha a la izquierda.] | NO RIGHT TURN (R3-1): PROHIBIDO GIRAR A LA DERECHA — Prohibido girar a la derecha en la intersección (incluye no girar a la derecha en luz roja donde aplique). [Cuadrado blanco con círculo rojo y barra diagonal sobre flecha a la derecha.] | NO U-TURN (R3-4): PROHIBIDO DAR VUELTA EN U — Prohibido invertir la dirección mediante giro en U en esta intersección o abertura de mediana. [Cuadrado blanco con círculo rojo y barra diagonal sobre flecha en U.] | NO BICYCLES (R5-6): PROHIBIDAS LAS BICICLETAS — No se permite la circulación de bicicletas en este tramo (común en autopistas interestatales y túneles). [Cuadrado blanco con círculo rojo y barra diagonal sobre ícono de bicicleta.] | NO TRUCKS (R5-2): PROHIBIDOS LOS CAMIONES — Se prohíbe el acceso de camiones comerciales pesados en esta vía o puente. [Cuadrado blanco con círculo rojo y barra diagonal sobre silueta de camión.]"
+  },
+  {
+    "id": "mutcd-signs-advertencia",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Advertencia",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "NO PASSING ZONE (W14-3): ZONA DE NO REBASAR — Marca el inicio de una zona donde está prohibido adelantar por visibilidad reducida o línea amarilla continua. [Banderín triangular amarillo apuntando a la derecha (única señal con forma de banderín; siempre al lado izquierdo de la vía).] | CURVE AHEAD (W1-2): CURVA ADELANTE — Advierte una curva en la carretera adelante. Reduce la velocidad antes de entrar a la curva. [Rombo amarillo con borde e ícono negros.] | SHARP TURN (W1-1): VUELTA CERRADA A LA DERECHA — Advierte un giro muy cerrado (≤30 mph recomendado); reduce drásticamente la velocidad antes de llegar. [Rombo amarillo con flecha en ángulo de 90 grados.] | SLIPPERY WHEN WET (W8-5): PAVIMENTO RESBALADIZO CUANDO ESTÁ MOJADO — El asfalto pierde tracción fácilmente con lluvia, hielo o lodo. Reduce velocidad, aumenta distancia y evita frenazos. [Rombo amarillo con auto y marcas serpenteantes de derrape.] | MERGE (W4-1): INCORPORACIÓN DE TRÁFICO — Otro carril o rampa se une a tu vía adelante. Ajusta velocidad o cambia de carril si es seguro para facilitar la fusión. [Rombo amarillo con dos flechas convergiendo en una.] | DIVIDED HIGHWAY BEGINS (W6-1): INICIO DE CARRETERA DIVIDIDA — Adelante los sentidos opuestos quedan separados por una mediana o barrera física. Mantente a la derecha. [Rombo amarillo con isla divisoria en la parte inferior y dos flechas.] | TWO-WAY TRAFFIC (W6-3): TRÁNSITO EN DOS SENTIDOS — Termina el tramo de un solo sentido o dividido; adelante habrá tráfico viniendo de frente en el carril opuesto. [Rombo amarillo con una flecha hacia arriba y otra hacia abajo.] | ROUNDABOUT AHEAD (W2-6): GLORIETA / ROTONDA ADELANTE — Se aproxima una rotonda. Reduce velocidad, cede el paso al tráfico que ya circula dentro en sentido antihorario y usa el carril correcto. [Rombo amarillo con tres flechas formando un círculo en sentido contrario al reloj.] | STEEP GRADE / HILL (W7-1): PENDIENTE PRONUNCIADA ADELANTE — Bajada empinada adelante. Usa marchas bajas para controlar la velocidad sin recalentar los frenos. [Rombo amarillo con silueta de camión descendiendo por rampa inclinada.] | T-INTERSECTION (W2-4): INTERSECCIÓN EN «T» ADELANTE — La carretera por la que circulas termina adelante y debes girar a la izquierda o a la derecha cediendo paso a la vía transversal. [Rombo amarillo con letra T negra.] | DEER CROSSING (W11-3): CRUCE DE VENADOS / FAUNA — Zona de cruce frecuente de ciervos o alces, especialmente al amanecer y anochecer. Reduce velocidad y vigila los bordes. [Rombo amarillo con silueta de ciervo saltando.] | RAILROAD CROSSING (RR) (W10-1): CRUCE DE FERROCARRIL ADELANTE — Advierte con anticipación que hay vías de tren adelante. Baja velocidad, mira ambos lados y prepárate para detenerte si viene un tren. [Círculo amarillo con una X negra y letras R y R (forma circular exclusiva del MUTCD).]"
+  },
+  {
+    "id": "mutcd-signs-obra-vial",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Obra Vial",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "ROAD WORK AHEAD (W20-1): OBRA VIAL ADELANTE — Zona de construcción o mantenimiento adelante. Reduce la velocidad, obedece límites temporales y mantén distancia con trabajadores. [Rombo anaranjado con letras negras.] | FLAGGER AHEAD (W20-7): BANDERERO ADELANTE — Una persona con bandera o paleta STOP/SLOW dirige el tráfico en zona de obra. Sus indicaciones tienen prioridad sobre semáforos o señales. [Rombo anaranjado con silueta de trabajador sosteniendo bandera.]"
+  },
+  {
+    "id": "mutcd-signs-escolar-y-peatones",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Escolar y Peatones",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "SCHOOL ZONE / CROSSING (S1-1): ZONA ESCOLAR / CRUCE ESCOLAR — Indica proximidad de una escuela o cruce de estudiantes (con dos líneas debajo indica el cruce exacto). [Pentágono (5 lados tipo casa escolar) amarillo verdoso fluorescente o amarillo.] | PEDESTRIAN CROSSING (W11-2): CRUCE DE PEATONES — Advierte presencia o cruce de peatones. Cede siempre el paso a peatones dentro o entrando al cruce peatonal. [Rombo amarillo o amarillo verdoso fluorescente con peatón caminando.] | BICYCLE CROSSING (W11-1): CRUCE DE BICICLETAS — Advierte un cruce de ciclovía o zona frecuente de ciclistas compartiendo la vía. [Rombo amarillo o amarillo verdoso con silueta de bicicleta.]"
+  },
+  {
+    "id": "mutcd-signs-guía-y-rutas",
+    "jurisdiction": "ALL",
+    "topic": "Señales MUTCD: Guía y Rutas",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://mutcd.fhwa.dot.gov",
+    "content_es": "SLOW MOVING VEHICLE (SMV): VEHÍCULO DE MOVIMIENTO LENTO — Colocado en la parte trasera de tractores, maquinaria agrícola, equipos de obra o carruajes que viajan a 25 mph o menos. [Triángulo equilátero con punta hacia ARRIBA, centro naranja fluorescente y borde rojo reflectante.] | INTERSTATE ROUTE (M1-1): AUTOPISTA INTERESTATAL — Identifica una carretera del Sistema Interestatal de EE. UU. (pares suelen ir Este–Oeste; impares Norte–Sur). [Escudo azul con banda superior roja y números blancos.]"
+  },
+  {
+    "id": "glossary-batch-1",
+    "jurisdiction": "ALL",
+    "topic": "Glosario Bilingüe EN-ES",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+    "content_es": "Yield / Yield the Right-of-Way = Ceda el paso / Ceder el derecho de paso (ALL): No significa necesariamente frenar en seco si está vacío, pero sí detenerte si viene otro vehículo o peatón. | Shoulder = Acotamiento / Hombro / Paseo (PR) (ALL): Franja lateral de la carretera. Nunca rebases por el acotamiento aunque esté pavimentado. | Curb = Bordillo / Banqueta / Cuneta / Encintado (PR) (ALL): Al estacionar paralelo, queda a máximo 12 pulgadas del bordillo (18 pulg. en algunos estados). | Crosswalk = Cruce peatonal / Paso de peatones (ALL): Puede estar pintado con franjas blancas o no estar pintado en esquinas con aceras. Siempre tiene prioridad el peatón. | Stop Line / Limit Line = Línea de alto / Línea de parada (ALL): Línea blanca transversal antes del cruce peatonal: debes detenerte DETRÁS de ella, no encima. | Blind Spot = Punto ciego (ALL): Zona lateral trasera que no muestran los espejos; revisa girando la cabeza sobre el hombro antes de cambiar de carril. | Tailgating = Seguir demasiado cerca / Ir pegado al de adelante (ALL): Causa principal de choques por alcance. Usa la regla de 2, 3 o 4 segundos según tu estado y clima. | Hydroplaning = Hidroplaneo / Acuaplaneo (ALL): Las llantas flotan sobre agua estancada a >35 mph. Suelta el acelerador suavemente y no frenes de golpe. | Skid = Derrape / Patinazo (ALL): Suelta el freno/acelerador y gira el volante suavemente en la dirección en que patina la parte trasera del auto. | Merging = Incorporación / Fusión de carriles (ALL): Quien entra por una rampa de aceleración ajusta velocidad al flujo y cede paso al tráfico que ya está en la vía."
+  },
+  {
+    "id": "glossary-batch-2",
+    "jurisdiction": "ALL",
+    "topic": "Glosario Bilingüe EN-ES",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+    "content_es": "Zipper Merge = Fusión en cremallera / Cierre relámpago (ALL): En obras viales donde cierran un carril, ambos carriles avanzan hasta el punto de fusión y alternan uno a uno. | Two-Way Left Turn Only Lane = Carril central exclusivo para giro a la izquierda (ALL): Marcado con líneas amarillas continuas por fuera y discontinuas por dentro. Nunca para rebasar ni viajar. | Gore Area = Zona neutral / Área triangular pintada (ALL): Triángulo pintado que separa la rampa de salida de la autopista. Es ilegal cruzarlo o estacionarse encima. | Railroad Crossbuck = Señal en X de cruce ferroviario (ALL): Letrero blanco en forma de X («RAILROAD CROSSING»). Trátalo como señal de YIELD y párate si se aproxima un tren. | Four-Way Stop / All-Way Stop = Intersección de alto en las 4 direcciones (ALL): Avanza primero quien llegó primero; si llegan al mismo tiempo, cede al vehículo que está a tu DERECHA. | Uncontrolled Intersection = Intersección no controlada (sin señales ni semáforos) (ALL): Reduce velocidad, mira ambos lados y cede el paso al vehículo que ya entró o al que está a tu derecha. | Space Cushion = Colchón de espacio / Margen de seguridad (ALL): Espacio libre adelante, atrás y a los lados que te da tiempo para reaccionar ante emergencias. | High Beams / Low Beams = Luces altas / Luces bajas (de cruce) (ALL): En neblina, lluvia intensa o nieve usa siempre LUCES BAJAS; las altas reflejan el resplandor hacia tus ojos. | No-Zone = Zona prohibida (puntos ciegos de camiones) (ALL): Áreas grandes adelante, atrás y a los lados de tractocamiones donde el chofer no puede verte. Si no ves sus espejos, él no te ve. | Move Over Law = Ley de Hágase a un Lado / Cambie de Carril (ALL): Al acercarte a patrullas, bomberos, grúas o vehículos con luces destellantes, cámbiate de carril o reduce bastante la velocidad."
+  },
+  {
+    "id": "glossary-batch-3",
+    "jurisdiction": "ALL",
+    "topic": "Glosario Bilingüe EN-ES",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+    "content_es": "Anti-Lock Braking System (ABS) = Sistema de frenos antibloqueo (ABS) (ALL): En frenado de emergencia con ABS, presiona firme y continuo SIN bombear el pedal (sentirás vibración normal). | Defensive Driving = Conducción defensiva (ALL): Anticipar errores de otros conductores, revisar espejos cada pocos segundos y mantener una ruta de escape. | BAC (Blood Alcohol Concentration) = Concentración de alcohol en la sangre (ALL): 0.08% general en casi todo EE. UU. (0.05% en Utah; 0.04% CDL; 0.02% o 0.00% menores de 21 años). | Implied / Express Consent = Consentimiento implícito o expreso (ALL): Al conducir en vías públicas ya aceptaste pruebas químicas de alcohol/drogas; rechazarla suspende la licencia automáticamente. | Financial Responsibility / Liability Insurance = Responsabilidad financiera / Seguro de responsabilidad civil (ALL): Cobertura mínima obligatoria que paga daños y lesiones a terceros si causas un choque. | Right-Turn on Red = Giro a la derecha en luz roja (ALL): Permitido solo tras hacer ALTO total y ceder paso a peatones y tráfico, salvo que un letrero diga «NO TURN ON RED». | Roundabout / Traffic Circle = Glorieta / Rotonda (ALL): Entras girando a la derecha (sentido antihorario) y cedes paso al tráfico que ya está circulando dentro. | Turn Signal / Blinker = Luz direccional / Señal de giro (ALL): Enciéndela con anticipación (100 pies en ciudad; 200+ pies en autopista o 2–3 segundos antes) y apágala al terminar. | Flagger = Banderero / Señalero en zona de obra (ALL): Trabajador que regula el paso en zonas de construcción; sus señales tienen prioridad legal. | Downhill / Uphill Hill Parking = Estacionamiento en pendiente abajo / arriba (ALL): Solo giras las ruedas a la IZQUIERDA cuando estás cuesta ARRIBA CON bordillo; en los otros 3 casos giras a la DERECHA."
+  },
+  {
+    "id": "glossary-batch-4",
+    "jurisdiction": "ALL",
+    "topic": "Glosario Bilingüe EN-ES",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+    "content_es": "TIPIC (Temporary Instruction Permit ID Card) = Permiso de Instrucción Temporal con ID (Ohio) (OH): Tras aprobar vista y conocimientos en Ohio tienes 60 días para comprar tu TIPIC en un Deputy Registrar. | OVI / OVUAC = Operar Vehículo Bajo los Efectos (Ohio) (OH): En Ohio equivale a DUI: 0.08% general (OVI), 0.04% comercial, 0.02% menores de 21 años (OVUAC). | Deputy Registrar License Agency = Agencia Delegada del BMV (Ohio) (OH): Oficinas locales donde compras TIPIC, licencias y placas en Ohio (puedes apartar turno con Get In Line Online). | Maneuverability Skills Test = Prueba de Maniobrabilidad 9×20 pies (Ohio) (OH): Prueba práctica de Ohio entre 5 conos en pista de 9×20 pies: Paso 1 adelante y Paso 2 en reversa sin derribar conos. | Assured Clear Distance Ahead (ACDA) = Distancia Despejada Asegurada por Delante (Ohio) (OH): Norma ORC 4511.21: debes poder detenerte dentro de la distancia libre visible delante de tu vehículo. | DLD (Driver License Division) vs. DMV = División de Licencias vs. DMV (Utah) (UT): En Utah, la DLD (dld.utah.gov) emite licencias/DPC y exámenes; el DMV (dmv.utah.gov) solo placas y títulos. | DPC (Driving Privilege Card) = Tarjeta de Privilegio de Conducir (Utah) (UT): Permite manejar legalmente en Utah sin prueba de presencia legal, pero no sirve como ID federal (REAL ID) ni para abordar vuelos. | Flex Lane = Carril reversible / Carril flexible (Utah) (UT): Carril con señales luminosas arriba (X roja = cerrado; flecha verde = abierto) que cambia de sentido según la hora. | DWAI (Driving While Ability Impaired) = Conducir con Capacidad Disminuida (Colorado) (CO): Categoría específica de Colorado a partir de 0.05% BAC (8 puntos en primera condena), menor que DUI (0.08%). | Colorado Safety Stop = Alto Seguro para Ciclistas (Colorado) (CO): Ciclistas de 15+ años en Colorado pueden tratar señales de STOP como YIELD y luces rojas como STOP si ya tienen paso despejado."
+  },
+  {
+    "id": "glossary-batch-5",
+    "jurisdiction": "ALL",
+    "topic": "Glosario Bilingüe EN-ES",
+    "audit_status": "audited",
+    "last_verified": "2026-12-10",
+    "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+    "content_es": "Dutch Reach (Alcance Holandés) = Abrir la puerta con la mano opuesta (Colorado) (CO): Abrir la puerta del vehículo con la mano más cercana al centro del auto te obliga a girar y ver si viene un ciclista. | Lane Filtering (Filtrado de Carriles) = Filtrado entre carriles detenidos (Colorado) (CO): En Colorado, motocicletas de 2 ruedas pueden rebasar vehículos totalmente detenidos en el mismo carril a máximo 15 mph. | Traction Law / Chain Law = Ley de Tracción y Cadenas (Colorado) (CO): En corredores de montaña (ej. I-70) en alerta invernal exigen neumáticos M+S/invierno con labrado adecuado, AWD/4WD o cadenas. | Paseo / Encintado / DTOP-CESCO = Vocabulario vial de Puerto Rico (PR): En Puerto Rico: paseo = acotamiento (shoulder), encintado = bordillo (curb), PARE = STOP, CEDA = YIELD; señales en español y mph con hitos en km."
+  }
+]
