@@ -14,3 +14,7 @@ venv/
 
 # Keep original English source PDF out of public repo
 Driver-Handbook-2026.pdf
+
+# Raw English source PDFs (kept local, never published)
+_sources/
+

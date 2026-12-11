@@ -13,6 +13,23 @@ REPO_URL = "https://github.com/RamonRiosJr/manual-del-conductor-espanol"
 ALBERS_URL = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-albers-10m.json"
 GEO_URL = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json"
 
+# ("39", "OH", "ohio", ...) -> Ohio updated to live status below
+LIVE_STATES = {
+    "utah": {
+        "fips": "49",
+        "badge": "✅ Utah 2026–2027 (115 págs. + Examen)",
+        "map_status": "Disponible 115 págs. 1-a-1 + Examen",
+        "nav_label": "Utah 2026–2027 (Disponible)",
+    },
+    "ohio": {
+        "fips": "39",
+        "badge": "✅ Ohio 2024 (55 págs. + Examen)",
+        "map_status": "Disponible 55 págs. 1-a-1 + Examen",
+        "nav_label": "Ohio 2024 (Disponible)",
+    },
+}
+LIVE_FIPS = {v["fips"] for v in LIVE_STATES.values()}
+
 # (fips, usps, slug, name_es, name_en, category, agency, agency_url, note_es)
 JURISDICTIONS = [
     ("01", "AL", "alabama", "Alabama", "Alabama", "state", "Alabama Law Enforcement Agency (ALEA)", "https://www.alea.gov/dps/driver-license", "Aplica estándares federales MUTCD y REAL ID. Límites de velocidad en mph."),
@@ -49,7 +66,7 @@ JURISDICTIONS = [
     ("36", "NY", "nueva-york", "Nueva York", "New York", "state", "New York State Department of Motor Vehicles (DMV)", "https://dmv.ny.gov", "Aplica estándares MUTCD, leyes Green Light y REAL ID."),
     ("37", "NC", "carolina-del-norte", "Carolina del Norte", "North Carolina", "state", "North Carolina Division of Motor Vehicles (NCDMV)", "https://www.ncdot.gov/dmv/", "Aplica estándares MUTCD y REAL ID."),
     ("38", "ND", "dakota-del-norte", "Dakota del Norte", "North Dakota", "state", "North Dakota DOT Driver License Division", "https://www.dot.nd.gov/divisions/driverslicense/", "Aplica estándares MUTCD y REAL ID."),
-    ("39", "OH", "ohio", "Ohio", "Ohio", "state", "Ohio Bureau of Motor Vehicles (BMV)", "https://www.bmv.ohio.gov", "Aplica estándares MUTCD y REAL ID."),
+    ("39", "OH", "ohio", "Ohio", "Ohio", "state", "Ohio Bureau of Motor Vehicles (BMV)", "https://www.bmv.ohio.gov", "EDICIÓN COMPLETA DISPONIBLE (HSY 7607 10/24): 55 páginas 1-a-1, guía bilingüe (TIPIC/OVI), escalera numérica y examen interactivo de Ohio."),
     ("40", "OK", "oklahoma", "Oklahoma", "Oklahoma", "state", "Service Oklahoma (Driver License)", "https://oklahoma.gov/service.html", "Aplica estándares MUTCD y REAL ID."),
     ("41", "OR", "oregon", "Oregón", "Oregon", "state", "Oregon Driver and Motor Vehicle Services (DMV)", "https://www.oregon.gov/odot/dmv/", "Aplica estándares MUTCD y REAL ID."),
     ("42", "PA", "pensilvania", "Pensilvania", "Pennsylvania", "state", "Pennsylvania DOT Driver and Vehicle Services (PennDOT)", "https://www.pa.gov/agencies/dmv.html", "Aplica estándares MUTCD y REAL ID."),
@@ -264,7 +281,7 @@ def build_national_map_html():
 
     ordered_geoms = sorted(
         albers["objects"]["states"]["geometries"],
-        key=lambda g: (1 if g.get("id") == "49" else 0, g.get("id", ""))
+        key=lambda g: (1 if g.get("id") in LIVE_FIPS else 0, g.get("id", ""))
     )
 
     for geom in ordered_geoms:
@@ -277,9 +294,9 @@ def build_national_map_html():
         if not d:
             continue
 
-        is_live = (slug == "utah")
+        is_live = slug in LIVE_STATES
         cls = "map-state live" if is_live else "map-state"
-        status_label = "Disponible 115 págs. 1-a-1 + Examen" if is_live else "Guía MUTCD + Solicitar traducción"
+        status_label = LIVE_STATES[slug]["map_status"] if is_live else "Guía MUTCD + Solicitar traducción"
 
         state_paths_svg.append(
             f'<a href="./{slug}/" class="{cls}" '
@@ -339,13 +356,16 @@ def build_national_map_html():
 
     sorted_jurs = sorted(
         JURISDICTIONS,
-        key=lambda r: (0 if r[2] == "utah" else (1 if r[2] == "puerto-rico" else (2 if r[5] in ("territory", "district") else 3)), r[3])
+        key=lambda r: (
+            0 if r[2] == "utah" else (1 if r[2] == "ohio" else (2 if r[2] == "puerto-rico" else (3 if r[5] in ("territory", "district") else 4))),
+            r[3]
+        )
     )
     dir_cards = []
     for fips, usps, slug, name_es, name_en, cat, agency, agency_url, note_es in sorted_jurs:
-        is_live = (slug == "utah")
+        is_live = slug in LIVE_STATES
         cat_key = "live" if is_live else ("terr" if cat in ("territory", "district") else "state")
-        badge = "✅ Utah 2026–2027 (115 págs. + Examen)" if is_live else ("🏝️ Territorio / D.C. (MUTCD)" if cat in ("territory", "district") else "Guía MUTCD + Solicitar")
+        badge = LIVE_STATES[slug]["badge"] if is_live else ("🏝️ Territorio / D.C. (MUTCD)" if cat in ("territory", "district") else "Guía MUTCD + Solicitar")
         card_cls = "dir-card is-live" if is_live else "dir-card"
         tags = f"{name_es} {name_en} {usps} {slug} {agency} {cat}".lower()
         dir_cards.append(
@@ -418,6 +438,13 @@ def build_national_map_html():
             "name": "Manual del Conductor de Utah 2026–2027 en Español",
             "url": "{BASE_URL}/utah/",
             "numberOfPages": 115,
+            "isAccessibleForFree": true
+          }},
+          {{
+            "@type": "Book",
+            "name": "Manual del Conductor de Ohio 2024 en Español",
+            "url": "{BASE_URL}/ohio/",
+            "numberOfPages": 55,
             "isAccessibleForFree": true
           }}
         ]
@@ -786,6 +813,7 @@ def build_national_map_html():
         <a href="#territorios">Puerto Rico y Territorios</a>
         <a href="#directorio">Directorio (56)</a>
         <a href="./utah/">Utah 2026–2027 (Disponible)</a>
+        <a href="./ohio/">Ohio 2024 (Disponible)</a>
         <a href="#comunidad">Blog y Suscripción</a>
       </div>
     </div>
@@ -799,7 +827,8 @@ def build_national_map_html():
         Haz clic en cualquier estado, en <strong>Puerto Rico</strong> o en cualquier territorio estadounidense donde aplican los estándares federales de tránsito (<strong>MUTCD / AAMVA / DMV</strong>) para abrir su subpágina dedicada, agencia oficial y recursos de estudio en español.
       </p>
       <div class="cta-row">
-        <a class="btn btn-live" href="./utah/">✅ Abrir Utah 2026–2027 Completo (115 págs. + Examen)</a>
+        <a class="btn btn-live" href="./utah/">✅ Abrir Utah 2026–2027 (115 págs. + Examen)</a>
+        <a class="btn btn-live" href="./ohio/">✅ Abrir Ohio 2024 (55 págs. + Examen)</a>
         <a class="btn btn-primary" href="./puerto-rico/">Ver Puerto Rico (DTOP / CESCO)</a>
         <a class="btn btn-secondary" href="https://ramonrios.net/contactus" target="_blank" rel="noopener">Suscribirme a Nuevos Estados y Blogs</a>
       </div>
@@ -807,7 +836,7 @@ def build_national_map_html():
       <div id="mapa" class="map-shell">
         <div class="map-topbar">
           <div class="legend">
-            <span class="legend-item"><span class="swatch live"></span> Edición Completa 1-a-1 + Quiz (Utah)</span>
+            <span class="legend-item"><span class="swatch live"></span> Edición Completa 1-a-1 + Quiz (Utah, Ohio)</span>
             <span class="legend-item"><span class="swatch up"></span> Subpágina Oficial + Guía MUTCD + Solicitar Traducción</span>
           </div>
           <div id="mapReadout" class="map-readout">
@@ -845,7 +874,7 @@ def build_national_map_html():
         <div class="filter-bar">
           <input type="search" id="dirSearch" class="search-input" placeholder="Buscar estado o territorio (ej. Utah, Puerto Rico, Texas, Colorado, California, Guam)..." aria-label="Buscar estado o territorio" />
           <button type="button" class="f-btn active" data-filter="all">Todos (56)</button>
-          <button type="button" class="f-btn" data-filter="live">Disponible Ahora (1)</button>
+          <button type="button" class="f-btn" data-filter="live">Disponible Ahora (2)</button>
           <button type="button" class="f-btn" data-filter="terr">Puerto Rico, D.C. y Territorios (6)</button>
           <button type="button" class="f-btn" data-filter="state">50 Estados</button>
         </div>
@@ -1019,7 +1048,7 @@ def build_national_map_html():
 def build_subpages():
     count = 0
     for fips, usps, slug, name_es, name_en, cat, agency, agency_url, note_es in JURISDICTIONS:
-        if slug == "utah":
+        if slug in LIVE_STATES:
             continue
         sub_dir = os.path.join(DOCS_DIR, slug)
         os.makedirs(sub_dir, exist_ok=True)
@@ -1252,6 +1281,7 @@ def build_sitemap():
     urls = [
         f"{BASE_URL}/",
         f"{BASE_URL}/utah/",
+        f"{BASE_URL}/ohio/",
         f"{BASE_URL}/puerto-rico/",
     ]
     items = "\n".join(

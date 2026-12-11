@@ -17,6 +17,7 @@ states/
 | Estado / State | Edición | Estado / Status | Archivos |
 | --- | --- | --- | --- |
 | **Utah (DLD)** | 2026–2027 | Disponible (115 págs. 1-a-1) | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Ohio (BMV)** | 2024 (HSY 7607 10/24) | Disponible (55 págs. 1-a-1) | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/) · [PDF](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.pdf) · [Markdown](./ohio/2024/Manual_del_Conductor_Ohio_2024_ES.md) |
 | **Puerto Rico (DTOP/CESCO)** | Próximamente | Estándares MUTCD / Español | [Subpágina Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Solicitar](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Puerto+Rico) |
 | **Colorado (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Colorado) |
 | **Nevada (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Nevada) |
