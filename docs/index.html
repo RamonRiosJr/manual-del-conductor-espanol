@@ -482,6 +482,79 @@
     .disclaimer-box p { margin: 0 0 10px; font-size: 0.91rem; color: var(--muted); }
     .disclaimer-box p:last-child { margin-bottom: 0; }
 
+    /* Mastery Tabs, Bilingual Bridge & Pattern Cards */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      border-color: #60a5fa;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .term-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .term-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+    }
+    .term-card.hidden { display: none; }
+    .term-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    .term-es { font-weight: 800; color: #ffffff; font-size: 0.96rem; }
+    .term-en {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #fde68a;
+      background: rgba(226, 184, 87, 0.14);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .term-slang { font-size: 0.82rem; color: #93c5fd; margin-bottom: 5px; font-weight: 600; }
+    .term-desc { font-size: 0.86rem; color: var(--muted); margin: 0; }
+    .trap-box {
+      background: rgba(180, 83, 9, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-left: 5px solid var(--gold);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .trap-box h3 { margin: 0 0 8px; color: #fde68a; font-size: 1rem; }
+    .trap-box ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.9rem; }
+    .trap-box li { margin-bottom: 5px; }
+    .ladder-val {
+      display: inline-block;
+      font-weight: 800;
+      color: #fde68a;
+      margin-right: 4px;
+    }
+
     footer { padding: 34px 0 46px; color: var(--subtle); font-size: 0.9rem; }
     .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; align-items: center; }
 
@@ -500,6 +573,7 @@
       <a class="brand" href="#">Manual del Conductor <span>en Español</span></a>
       <div class="nav-links">
         <a href="#estados">Estados</a>
+        <a href="#metodologia">Tips, Traducción y Patrones</a>
         <a href="#quiz">Examen de Práctica</a>
         <a href="#contenido">Buscador del Manual</a>
         <a href="#comunidad">Blog y Suscripción</a>
@@ -561,6 +635,235 @@
   </header>
 
   <main>
+    <section id="metodologia">
+      <div class="container">
+        <h2>Tips, Patrones y Metodologías para Dominar la Traducción y el Examen</h2>
+        <p class="section-lead">
+          No memorices frases sueltas: aprende a traducir el español legal del examen a los letreros reales en inglés, reconoce los <strong>6 patrones lógicos</strong> detrás de casi todas las preguntas y repasa la <strong>escalera numérica exacta de Utah 2026–2027</strong>.
+        </p>
+
+        <div class="tab-bar" role="tablist" aria-label="Metodologías de estudio">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="tab-bridge">1. Puente de Traducción (EN ↔ ES)</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-patterns">2. Los 6 Patrones Maestros</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-ladder">3. Escalera Numérica de Utah</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-method">4. Metodología en 4 Fases</button>
+        </div>
+
+        <!-- TAB 1: BILINGUAL BRIDGE -->
+        <div id="tab-bridge" class="tab-panel active" role="tabpanel">
+          <div class="search-wrap">
+            <input type="search" id="termSearch" class="search-input" placeholder="Buscar término confuso (ej. hombrillo, banqueta, glorieta, shoulder, curb, gore, DPC)..." aria-label="Buscar término en el puente bilingüe" />
+            <span id="termCount" style="font-size: 0.88rem; color: var(--subtle);">Mostrando 16 términos clave</span>
+          </div>
+          <div id="termGrid" class="term-grid">
+            <div class="term-card" data-tags="acotamiento hombrillo espaldon paseo orilla shoulder soft">
+              <div class="term-top"><span class="term-es">Acotamiento</span><span class="term-en">Shoulder</span></div>
+              <div class="term-slang">Modismos: hombrillo, espaldón, paseo, orilla</div>
+              <p class="term-desc">Franja lateral fuera del carril. En interestatales solo se usa en avería o emergencia médica (<code>Soft Shoulder</code> = terreno blando).</p>
+            </div>
+            <div class="term-card" data-tags="bordillo banqueta cuneta cordon acera curb">
+              <div class="term-top"><span class="term-es">Bordillo</span><span class="term-en">Curb</span></div>
+              <div class="term-slang">Modismos: banqueta, cuneta, cordón, orilla de acera</div>
+              <p class="term-desc">Borde junto a la acera. Bordillo rojo = prohibido estacionar. Al estacionar, tu llanta trasera queda máx. a <code>12 pulgadas</code>.</p>
+            </div>
+            <div class="term-card" data-tags="ceder derecho paso dar via preferencia yield">
+              <div class="term-top"><span class="term-es">Ceder el derecho de paso</span><span class="term-en">Yield</span></div>
+              <div class="term-slang">Modismos: dar la vía, dar paso, dar preferencia</div>
+              <p class="term-desc">Bajar velocidad o detenerte para dejar pasar primero a quien tiene prioridad (triángulo invertido rojo/blanco).</p>
+            </div>
+            <div class="term-card" data-tags="rotonda glorieta redondel ovalo roundabout hb 128">
+              <div class="term-top"><span class="term-es">Rotonda</span><span class="term-en">Roundabout</span></div>
+              <div class="term-slang">Modismos: glorieta, redondel, óvalo</div>
+              <p class="term-desc">Cede al tráfico que ya está adentro. <strong>Ley 2026 (HB 128):</strong> en Utah ya no se exige señalizar giro al circular por una rotonda.</p>
+            </div>
+            <div class="term-card" data-tags="verificacion encima hombro punto ciego head check blind spot">
+              <div class="term-top"><span class="term-es">Verificación sobre el hombro</span><span class="term-en">Head Check</span></div>
+              <div class="term-slang">Modismos: mirar el punto ciego girando la cabeza</div>
+              <p class="term-desc">Girar físicamente la cabeza para ver el ángulo que no cubren los espejos antes de cambiar de carril o estacionar.</p>
+            </div>
+            <div class="term-card" data-tags="metodo cremallera uno y uno fusion zipper merge">
+              <div class="term-top"><span class="term-es">Método cremallera</span><span class="term-en">Zipper Merge</span></div>
+              <div class="term-slang">Modismos: uno y uno, cierre de cremallera</div>
+              <p class="term-desc">En zonas de obra donde 2 carriles se fusionan en 1, usa ambos carriles hasta el punto de fusión y altérnense uno a uno.</p>
+            </div>
+            <div class="term-card" data-tags="zona neutral isla triangular rampa gore area">
+              <div class="term-top"><span class="term-es">Zona neutral</span><span class="term-en">Gore Area</span></div>
+              <div class="term-slang">Modismos: isla triangular pintada, triángulo de salida</div>
+              <p class="term-desc">Área en forma de cuña entre la autopista y la rampa de salida. Es ilegal cruzarla o detenerse en ella.</p>
+            </div>
+            <div class="term-card" data-tags="carril flexible reversible flex lane">
+              <div class="term-top"><span class="term-es">Carril flexible</span><span class="term-en">Flex Lane</span></div>
+              <div class="term-slang">Modismos: carril reversible según horario</div>
+              <p class="term-desc">Guiado por luces arriba del carril (<code>X</code> roja = cerrado; flecha verde = abierto en tu sentido).</p>
+            </div>
+            <div class="term-card" data-tags="carril vehiculos compartidos carpool hov express pass linea blanca doble">
+              <div class="term-top"><span class="term-es">Carril compartido / Exprés</span><span class="term-en">HOV / Express</span></div>
+              <div class="term-slang">Modismos: carpool, carril rápido</div>
+              <p class="term-desc">Separado por <strong>línea blanca doble</strong> (ilegal cruzarla). Requiere 2+ ocupantes o pase exprés.</p>
+            </div>
+            <div class="term-card" data-tags="cruce peatonal paso cebra ped xing crosswalk">
+              <div class="term-top"><span class="term-es">Cruce peatonal</span><span class="term-en">PED XING</span></div>
+              <div class="term-slang">Modismos: paso de cebra, rayado peatonal</div>
+              <p class="term-desc"><code>XING</code> = Crossing. En intersecciones existe aunque no esté pintado en el piso; siempre cede al peatón.</p>
+            </div>
+            <div class="term-card" data-tags="dispositivo bloqueo encendido alcoholimetro iid dui">
+              <div class="term-top"><span class="term-es">Bloqueo de encendido</span><span class="term-en">Ignition Interlock</span></div>
+              <div class="term-slang">Modismos: alcoholímetro de arranque</div>
+              <p class="term-desc">Impide encender el vehículo si detecta alcohol. Obligatorio <code>3 años</code> en primer DUI para menores de 21.</p>
+            </div>
+            <div class="term-card" data-tags="tarjeta privilegio conducir dpc sin ssn licencia">
+              <div class="term-top"><span class="term-es">Tarjeta de Privilegio (DPC)</span><span class="term-en">Driving Privilege Card</span></div>
+              <div class="term-slang">Modismos: licencia de privilegio de Utah</div>
+              <p class="term-desc">Credencial estatal válida para manejar en Utah para residentes sin número de Seguro Social (no es REAL ID).</p>
+            </div>
+            <div class="term-card" data-tags="ralenti motor encendido sin avanzar idling 30 segundos">
+              <div class="term-top"><span class="term-es">Ralentí</span><span class="term-en">Idling</span></div>
+              <div class="term-slang">Modismos: carro prendido parado, marcha mínima</div>
+              <p class="term-desc">Apaga el motor si esperarás más de <code>30 segundos</code> (ahorra combustible y reduce contaminación).</p>
+            </div>
+            <div class="term-card" data-tags="persona interdicta hb 59 tribunal alcohol">
+              <div class="term-top"><span class="term-es">Persona interdicta</span><span class="term-en">Interdicted Person</span></div>
+              <div class="term-slang">Ley 2026 (HB 59)</div>
+              <p class="term-desc">Designación judicial por alcohol. El tribunal puede exigir entregar licencia/ID; solicitud voluntaria sin tarifa administrativa.</p>
+            </div>
+            <div class="term-card" data-tags="wrong way do not enter sentido contrario no entre">
+              <div class="term-top"><span class="term-es">Sentido contrario / No entre</span><span class="term-en">WRONG WAY / DO NOT ENTER</span></div>
+              <div class="term-slang">Letreros rojos críticos en rampas</div>
+              <p class="term-desc">Indican que entraste en contramano. Detente de inmediato de forma segura y da vuelta donde sea permitido.</p>
+            </div>
+            <div class="term-card" data-tags="inundacion repentina flash flood 2 pies agua">
+              <div class="term-top"><span class="term-es">Inundación repentina</span><span class="term-en">FLASH FLOOD AREA</span></div>
+              <div class="term-slang">Peligro en cañones y desierto de Utah</div>
+              <p class="term-desc">Nunca cruces agua corriente: <code>2 pies</code> de agua en movimiento arrastran la mayoría de autos y camionetas.</p>
+            </div>
+          </div>
+
+          <div class="trap-box">
+            <h3>Las 3 Trampas Clásicas al Estudiar con Videos Genéricos de Otros Estados</h3>
+            <ul>
+              <li><strong>Alcohol en Utah es <code>0.05% BAC</code>, NO <code>0.08%</code>:</strong> Adultos Clase D = <code>0.05%</code>; CDL = <code>0.04%</code>; menores de 21 = <code>0.00%</code> (cualquier cantidad medible).</li>
+              <li><strong>Direccional y seguimiento en Utah = <code>2 segundos</code>, NO "100 pies":</strong> Pon la direccional al menos <code>2 segundos</code> antes de girar o cambiar de carril y mantén mínimo <code>2 segundos</code> detrás de otro vehículo.</li>
+              <li><strong>DLD ≠ DMV en Utah:</strong> Licencias, permisos, DPC y exámenes están en <a href="https://dld.utah.gov" target="_blank" rel="noopener">dld.utah.gov</a>; placas, títulos y registro están en <a href="https://dmv.utah.gov" target="_blank" rel="noopener">dmv.utah.gov</a>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TAB 2: 6 MASTER PATTERNS -->
+        <div id="tab-patterns" class="tab-panel" role="tabpanel">
+          <div class="card-grid">
+            <article class="card">
+              <h3>Patrón 1 · Forma + Color de Señales</h3>
+              <p><strong>Forma única:</strong> Octágono = <code>STOP</code> · Triángulo invertido = <code>YIELD</code> · Círculo = <code>RR</code> (tren) · Cruz <code>X</code> = vías férreas · Bandera a la izquierda = <code>NO PASSING ZONE</code> · Pentágono = Zona escolar · Diamante = Advertencia.<br /><strong>Color:</strong> Rojo (alto/prohibido) · Amarillo (advertencia) · Naranja (obras) · Blanco (regla obligatoria) · Verde (destinos) · Azul (servicios) · Café (parques).</p>
+            </article>
+            <article class="card">
+              <h3>Patrón 2 · Código Binario del Pavimento</h3>
+              <p><strong>Color = Dirección:</strong> <code>Amarillo</code> separa sentidos opuestos; <code>Blanco</code> separa carriles en un mismo sentido.<br /><strong>Trazo = Permiso:</strong> <code>Discontinua</code> = permitido rebasar/cambiar; <code>Continua</code> = no cruzar (<code>Blanca doble</code> en carril HOV/Exprés = ilegal cruzarla); <code>Mixta</code> = manda la línea más cercana a tu carril.</p>
+            </article>
+            <article class="card">
+              <h3>Patrón 3 · Jerarquía de Derecho de Paso</h3>
+              <p><strong>1.</strong> Oficial de policía / banderero (anula semáforos).<br /><strong>2.</strong> Emergencias con sirena/luces y peatones en cruces (marcados o no).<br /><strong>3.</strong> Quien ya circula dentro de la intersección o rotonda.<br /><strong>4.</strong> 4-Way Stop: primero en llegar = primero en pasar; empate = pasa el de la <strong>derecha</strong>; vuelta izquierda cede al frente.<br /><strong>5.</strong> Pendiente estrecha: quien baja cede a quien sube.</p>
+            </article>
+            <article class="card">
+              <h3>Patrón 4 · Estacionamiento en Cuesta</h3>
+              <p><strong>Regla "Una Sola Vez a la Izquierda":</strong> De los 4 casos posibles, solo gira el volante a la <strong>IZQUIERDA</strong> cuando estacionas <strong>cuesta arriba CON bordillo</strong> (para que la llanta delantera tope contra el bordillo si rueda atrás).<br /><strong>Los otros 3 casos</strong> (cuesta arriba sin bordillo, cuesta abajo con o sin bordillo) = volante a la <strong>DERECHA</strong>.</p>
+            </article>
+            <article class="card">
+              <h3>Patrón 5 · Autobús Escolar</h3>
+              <p>Si un autobús escolar muestra luces rojas intermitentes, detente en ambos sentidos.<br /><strong>Únicas 2 excepciones (sentido opuesto):</strong> autopista dividida de <strong>4 o más carriles con mediana</strong> que separa el tráfico, o carretera de <strong>5 o más carriles con carril central compartido</strong>.</p>
+            </article>
+            <article class="card">
+              <h3>Patrón 6 · Algoritmo Anti-Trampas</h3>
+              <p>En preguntas de opción múltiple, descarta opciones agresivas (<em>"acelere para pasar"</em>, <em>"toque bocina y siga"</em>, <em>"frene de golpe sobre hielo"</em>). Elige el patrón de <strong>Conducción Defensiva</strong> (bajar velocidad, ceder, mirar punto ciego) y vigila palabras clave como <code>NO</code>, <code>EXCEPTO</code>, <code>MENOR DE 21</code> y <code>SIN BORDILLO</code>.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 3: UTAH NUMBER LADDER -->
+        <div id="tab-ladder" class="tab-panel" role="tabpanel">
+          <div class="card-grid">
+            <article class="card">
+              <h3>Alcohol y Tiempos Cortos</h3>
+              <p>
+                <span class="ladder-val">0.00%</span> Menores de 21 (denegación <code>6 meses</code>; 1.er DUI = bloqueo <code>3 años</code>)<br />
+                <span class="ladder-val">0.04% BAC</span> Límite legal CDL<br />
+                <span class="ladder-val">0.05% BAC</span> Límite legal adultos Clase D<br />
+                <span class="ladder-val">2 segundos</span> Direccional previa + distancia de seguimiento<br />
+                <span class="ladder-val">30 segundos</span> Apagar motor si esperas en ralentí
+              </p>
+            </article>
+            <article class="card">
+              <h3>Estacionamiento Prohibido</h3>
+              <p>
+                <span class="ladder-val">12 pulgadas</span> Distancia máx. al bordillo<br />
+                <span class="ladder-val">15 pies</span> De un hidrante<br />
+                <span class="ladder-val">20 pies</span> De cruce peatonal o estación de bomberos<br />
+                <span class="ladder-val">30 pies</span> De señal STOP, YIELD, semáforo o área peatonal<br />
+                <span class="ladder-val">50 pies</span> Del riel de un cruce de ferrocarril<br />
+                <span class="ladder-val">75 pies</span> Lado opuesto de bomberos (con letrero)
+              </p>
+            </article>
+            <article class="card">
+              <h3>Movimiento y Luces (Pies)</h3>
+              <p>
+                <span class="ladder-val">200 pies</span> Regresar a la derecha antes de tráfico de frente al rebasar<br />
+                <span class="ladder-val">300 pies</span> Bajar luces altas al seguir otro vehículo<br />
+                <span class="ladder-val">500 pies</span> Bajar luces altas de frente (y ante ciclistas); máx. carril central compartido; mín. detrás de bomberos; visibilidad para vuelta en U<br />
+                <span class="ladder-val">1,000 pies</span> Encender faros si no se distingue claramente
+              </p>
+            </article>
+            <article class="card">
+              <h3>Velocidades Sin Letrero</h3>
+              <p>
+                <span class="ladder-val">20 mph</span> Zona escolar (recreo, entrada/salida o luces)<br />
+                <span class="ladder-val">25 mph</span> Áreas residenciales o comerciales<br />
+                <span class="ladder-val">55 mph</span> Carreteras principales (según indicación)<br />
+                <span class="ladder-val">65–80 mph</span> Interestatales rurales según señalización
+              </p>
+            </article>
+            <article class="card">
+              <h3>Plazos y Sistema de Puntos</h3>
+              <p>
+                <span class="ladder-val">10 días</span> Notificar cambio de dirección Clase D (en línea)<br />
+                <span class="ladder-val">30 días</span> Cambio de dirección CDL (en persona)<br />
+                <span class="ladder-val">70 pts / 200 pts</span> Audiencia en 3 años (<code>&lt;21</code> vs. <code>21+</code>)<br />
+                <span class="ladder-val">1 / 2 / 3 años</span> Limpio: quita <code>50%</code> (1 año), <code>100%</code> (2 años), caduca condena (3 años). Curso defensivo resta <code>50 pts</code> cada 3 años.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 4: 4-PHASE STUDY METHODOLOGY -->
+        <div id="tab-method" class="tab-panel" role="tabpanel">
+          <div class="card-grid" style="margin-bottom: 18px;">
+            <article class="card">
+              <h3>Fase 1 · Mapa Visual Primero (20 min)</h3>
+              <p>Empieza por las <strong>Nuevas Leyes 2026</strong> (PDF p. 4), la <strong>Escalera Numérica</strong> y las señales (PDF pp. 53–59) antes de leer texto largo. Así tu cerebro crea anclas visuales.</p>
+            </article>
+            <article class="card">
+              <h3>Fase 2 · Bloques + Anclaje Bilingüe (3 × 40 min)</h3>
+              <p>Divide el manual en 3 bloques (Trámites pp. 11–36 · Reglas pp. 37–65 · Riesgos y convivencia pp. 66–111). Cuando veas un término formal, dilo en voz alta junto con su letrero en inglés.</p>
+            </article>
+            <article class="card">
+              <h3>Fase 3 · Técnica Feynman / Recuerdo Activo</h3>
+              <p>Cierra el PDF al terminar cada bloque y explícale a un familiar <strong>por qué</strong> existe la regla (ej. por qué cuesta arriba con bordillo va a la izquierda). Si te trabas, repasa solo esa página.</p>
+            </article>
+            <article class="card">
+              <h3>Fase 4 · Simulación y Día del Examen</h3>
+              <p>Logra <strong>13/13</strong> en el simulador de abajo, practica en <a href="https://dld.utah.gov" target="_blank" rel="noopener">dld.utah.gov</a>, agenda tu cita (tienen prioridad), llega <strong>30 minutos antes</strong> y lleva originales vigentes + 2 comprobantes de domicilio en Utah.</p>
+            </article>
+          </div>
+          <div class="cta-row" style="margin: 0;">
+            <a class="btn btn-primary" href="https://github.com/RamonRiosJr/manual-del-conductor-espanol/blob/main/GUIA_PATRONES_Y_METODOLOGIA_ES.md" target="_blank" rel="noopener">
+              Abrir Guía Completa e Imprimible en GitHub
+            </a>
+            <a class="btn btn-gold" href="#quiz">
+              Ir al Examen de Práctica (13 Preguntas)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="quiz">
       <div class="container">
         <h2>Examen de Práctica Interactivo (Utah 2026–2027)</h2>
@@ -839,6 +1142,33 @@
           if (match) shown++;
         });
         tocCount.textContent = `Mostrando ${shown} de ${tocItems.length} secciones`;
+      });
+
+      // Mastery Tabs
+      const tabBtns = Array.from(document.querySelectorAll("#metodologia .tab-btn"));
+      const tabPanels = Array.from(document.querySelectorAll("#metodologia .tab-panel"));
+      tabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.dataset.tab;
+          tabBtns.forEach((b) => b.setAttribute("aria-selected", b === btn ? "true" : "false"));
+          tabPanels.forEach((p) => p.classList.toggle("active", p.id === targetId));
+        });
+      });
+
+      // Instant Bilingual Term Filter
+      const termSearch = document.getElementById("termSearch");
+      const termCards = Array.from(document.querySelectorAll("#termGrid .term-card"));
+      const termCount = document.getElementById("termCount");
+      termSearch.addEventListener("input", () => {
+        const q = termSearch.value.trim().toLowerCase();
+        let shown = 0;
+        termCards.forEach((card) => {
+          const hay = (card.textContent + " " + (card.dataset.tags || "")).toLowerCase();
+          const match = !q || hay.includes(q);
+          card.classList.toggle("hidden", !match);
+          if (match) shown++;
+        });
+        termCount.textContent = `Mostrando ${shown} de ${termCards.length} términos clave`;
       });
     })();
   </script>
