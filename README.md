@@ -137,6 +137,9 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
 
 ## Comunidad, Blog y Proyectos de Ramon Rios Jr. (RamonRios.net)
 
+> **Dedicación:** *Dedicado a mi amigo handyman **Samuel**, quien me inspiró a crear esta idea. Aunque solo me pidió que le tradujera el libro de Utah, quise hacer esas 115 páginas verdaderamente accesibles y fáciles de entender — y así nació esta plataforma gratuita para toda nuestra comunidad.*  
+> *(Dedicated to my handyman friend **Samuel**, who sparked this entire platform by simply asking me to translate the 115-page Utah handbook into something truly accessible and easy to understand.)*
+
 Este proyecto comunitario nace como parte del trabajo abierto de **Ramon Rios Jr.** — arquitecto de sistemas y líder tecnológico latino radicado en Utah — para acercar la tecnología, la inteligencia artificial y herramientas prácticas gratuitas a nuestra comunidad hispanohablante.
 
 - **Suscríbete o Contáctame (Nuevos Estados, Manuales y Blogs):** [ramonrios.net/contactus](https://ramonrios.net/contactus) *(también puedes hacer clic en **Watch → Custom → Releases** en este repositorio para recibir aviso automático por correo cuando publiquemos otro estado)*
