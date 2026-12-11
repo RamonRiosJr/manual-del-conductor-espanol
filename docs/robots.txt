@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramonriosjr.github.io/utah-driver-handbook-spanish/sitemap.xml
+Sitemap: https://ramonriosjr.github.io/manual-del-conductor-espanol/sitemap.xml
