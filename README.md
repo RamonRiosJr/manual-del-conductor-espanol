@@ -30,7 +30,8 @@ Organizado bajo [`states/`](./states/README.md) (`states/<estado>/<edición>/`) 
 
 | Estado / State | Edición | Disponibilidad | Descargas y Enlaces |
 | --- | --- | --- | --- |
-| **Utah (DLD)** | 2026–2027 | **Disponible (115 págs. 1-a-1)** | [PDF Release](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Utah (DLD)** | 2026–2027 | **Disponible (115 págs. 1-a-1)** | [Subpágina Web + Examen](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) · [PDF Release](https://github.com/RamonRiosJr/manual-del-conductor-espanol/releases/latest/download/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [PDF Repo](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.pdf) · [Markdown](./states/utah/2026-2027/Manual_del_Conductor_Utah_2026-2027_ES.md) |
+| **Puerto Rico (DTOP/CESCO)** | Próximamente | Estándares MUTCD / Español | [Subpágina Puerto Rico](https://ramonriosjr.github.io/manual-del-conductor-espanol/puerto-rico/) · [Solicitar Edición](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Puerto+Rico) |
 | **Colorado (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Colorado) |
 | **Nevada (DMV)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Nevada) |
 | **Idaho (ITD)** | Próximamente | Solicitado / En espera | [Solicitar Estado](../../issues/new?template=request-state.md&title=%5BNuevo+Estado%5D+Idaho) |
@@ -128,7 +129,7 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
 **`manual-del-conductor-espanol`** is a **free, non-commercial, multi-state Spanish Driver Handbook hub** built so Spanish-speaking residents across the United States can easily find, read, and practice for written driving exams (`DMV` / `DLD` / `DPC` / `Learner Permit`) in one organized repository.
 
 - **Currently Live:** **Utah Driver Handbook 2026–2027** (`states/utah/2026-2027/`), 115 pages with exact 1-to-1 pagination and 125 original road signs/diagrams.
-- **Interactive Web App:** [`https://ramonriosjr.github.io/manual-del-conductor-espanol/`](https://ramonriosjr.github.io/manual-del-conductor-espanol/) includes a 13-question interactive Utah practice quiz, instant section search, multi-state request links, and WhatsApp sharing.
+- **Interactive National Map & State Subpages:** [`https://ramonriosjr.github.io/manual-del-conductor-espanol/`](https://ramonriosjr.github.io/manual-del-conductor-espanol/) features a clickable SVG map of all 50 U.S. states, Washington D.C., Puerto Rico, and U.S. territories (USVI, Guam, CNMI, American Samoa) where U.S. MUTCD / AAMVA standards apply, with each jurisdiction on its own dedicated subpage (starting with [Utah (`/utah/`)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/)).
 - **Utah DLD vs. DMV Note:** Driver licenses, permits, DPCs, and exams in Utah are managed by the **Driver License Division (DLD)** ([`dld.utah.gov`](https://dld.utah.gov)), while vehicle titles and license plates are managed by the **DMV** ([`dmv.utah.gov`](https://dmv.utah.gov)).
 
 ---

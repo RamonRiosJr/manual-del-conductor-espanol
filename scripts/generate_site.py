@@ -76,23 +76,37 @@ JURISDICTIONS = [
 BY_FIPS = {row[0]: row for row in JURISDICTIONS}
 
 LABEL_OVERRIDES = {
-    "RI": (918, 224),
-    "CT": (886, 222),
-    "MA": (894, 198),
-    "NJ": (848, 272),
-    "DE": (850, 314),
-    "MD": (814, 310),
-    "DC": (834, 344),
-    "VT": (856, 158),
-    "NH": (878, 168),
+    "VT": (871, 132),
+    "NH": (896, 144),
+    "NY": (836, 174),
+    "PA": (808, 226),
+    "WV": (768, 282),
+    "VA": (804, 304),
+    "NC": (804, 348),
+    "MA": (942, 164),
+    "RI": (942, 184),
+    "CT": (942, 204),
+    "NJ": (912, 232),
+    "DE": (912, 254),
+    "MD": (912, 276),
+    "DC": (912, 298),
     "HI": (315, 558),
     "AK": (118, 502),
-    "MI": (670, 212),
-    "FL": (792, 504),
-    "LA": (568, 456),
+    "MI": (652, 212),
+    "FL": (766, 496),
+    "LA": (562, 456),
     "CA": (78, 290),
     "ID": (196, 178),
-    "VA": (764, 352),
+}
+
+CALLOUT_ANCHORS = {
+    "MA": (900, 170),
+    "RI": (905, 185),
+    "CT": (887, 193),
+    "NJ": (862, 232),
+    "DE": (855, 257),
+    "MD": (832, 263),
+    "DC": (828, 268),
 }
 
 
@@ -288,7 +302,20 @@ def build_national_map_html():
                     best_area = area
                     lx, ly = cx, cy
         lcls = "map-label live-label" if is_live else "map-label"
-        state_labels_svg.append(f'<text x="{lx:.1f}" y="{ly:.1f}" class="{lcls}">{usps}</text>')
+        if usps in CALLOUT_ANCHORS:
+            ax, ay = CALLOUT_ANCHORS[usps]
+            state_labels_svg.append(
+                f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{lx - 13:.1f}" y2="{ly:.1f}" '
+                f'stroke="#60a5fa" stroke-opacity="0.55" stroke-width="0.9" pointer-events="none" />'
+            )
+            state_labels_svg.append(
+                f'<a href="./{slug}/" class="map-state" data-code="{usps}" data-name="{html.escape(name_es)}" '
+                f'data-agency="{html.escape(agency)}" data-status="{html.escape(status_label)}">'
+                f'<text x="{lx:.1f}" y="{ly:.1f}" class="{lcls}" style="pointer-events:auto;cursor:pointer;">{usps}</text>'
+                f'</a>'
+            )
+        else:
+            state_labels_svg.append(f'<text x="{lx:.1f}" y="{ly:.1f}" class="{lcls}">{usps}</text>')
 
     geo_by_fips = {g.get("id"): g for g in geo["objects"]["states"]["geometries"]}
     territory_cards = []
