@@ -343,18 +343,20 @@ def build_national_map_html():
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Manual del Conductor en Español — Plataforma Interactiva (56 Jurisdicciones de EE. UU.)</title>
-  <meta name="description" content="Plataforma gratuita y sin anuncios con flashcards de 32 señales MUTCD, simulador de examen, glosario bilingüe EN↔ES y enlaces .gov para los 50 estados de EE. UU., Puerto Rico, D.C. y territorios. Utah, Ohio y Colorado auditados 1-a-1." />
-  <meta name="keywords" content="Manual del Conductor en Español, Simulador DMV Estados Unidos Español, Flashcards Señales de Tránsito, Manual Colorado DR 2337SP, Manual Ohio BMV, Manual Utah DLD, Puerto Rico CESCO, Ramon Rios Jr" />
-  <meta name="author" content="Ramon Rios Jr. (RamonRios.net)" />
+  <meta name="description" content="Plataforma gratuita y sin anuncios: 32 flashcards de señales MUTCD, 100 preguntas de práctica, glosario bilingüe EN↔ES y enlaces .gov para 56 jurisdicciones (UT, OH, CO auditadas)." />
+  <meta name="keywords" content="Manual del Conductor en Español, Simulador DMV Estados Unidos Español, Flashcards Señales de Tránsito MUTCD, Manual Colorado DR 2337SP, Manual Ohio BMV, Manual Utah DLD, Puerto Rico CESCO, Ramon Rios Jr, Coqui Cloud Dev Co" />
+  <meta name="author" content="Ramon Rios Jr. (RamonRios.net) · Coqui Cloud Dev Co." />
+  <meta name="theme-color" content="#071426" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="{BASE_URL}/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Manual del Conductor en Español · RamonRios.net" />
-  <meta property="og:title" content="Plataforma del Manual del Conductor en Español — 50 Estados, PR y Territorios" />
-  <meta property="og:description" content="56 jurisdicciones activas con flashcards 3D de señales MUTCD, simulador interactivo, glosario bilingüe y auditoría 1-a-1 en marcha (UT, OH, CO)." />
+  <meta property="og:title" content="Plataforma del Manual del Conductor en Español — 56 Jurisdicciones de EE. UU." />
+  <meta property="og:description" content="56 jurisdicciones activas con flashcards 3D de señales MUTCD, simulador de examen, glosario bilingüe EN↔ES y auditoría 1-a-1 (UT, OH, CO)." />
   <meta property="og:url" content="{BASE_URL}/" />
   <meta property="og:image" content="{BASE_URL}/social-preview.png" />
+  <meta property="og:image:alt" content="Mapa interactivo de los 50 estados de EE. UU., Puerto Rico y territorios — Manual del Conductor en Español" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="640" />
   <meta property="og:locale" content="es_US" />
@@ -366,29 +368,75 @@ def build_national_map_html():
   <meta name="twitter:image" content="{BASE_URL}/social-preview.png" />
 
   <script type="application/ld+json">
-  {{
-    "@context": "https://schema.org",
-    "@graph": [
-      {{
-        "@type": "WebSite",
-        "name": "Manual del Conductor en Español (Plataforma Nacional de Estudio)",
-        "url": "{BASE_URL}/",
-        "inLanguage": ["es", "en"],
-        "publisher": {{
-          "@type": "Person",
-          "name": "Ramon Rios Jr.",
-          "url": "https://ramonrios.net",
-          "email": "info@ramonrios.net"
-        }}
-      }},
-      {{
-        "@type": "CollectionPage",
-        "name": "Mapa Interactivo y Simulador de Manejo en Español (56 Jurisdicciones)",
-        "url": "{BASE_URL}/",
-        "description": "Directorio interactivo con flashcards MUTCD, simuladores de examen y enlaces oficiales .gov para 50 estados, D.C., Puerto Rico y territorios."
-      }}
-    ]
-  }}
+  {json.dumps({
+      "@context": "https://schema.org",
+      "@graph": [
+          {
+              "@type": "WebSite",
+              "name": "Manual del Conductor en Español (Plataforma Nacional de Estudio)",
+              "url": f"{BASE_URL}/",
+              "inLanguage": ["es", "en"],
+              "dateModified": "2026-12-10",
+              "author": {
+                  "@type": "Person",
+                  "name": "Ramon Rios Jr.",
+                  "url": "https://ramonrios.net",
+                  "email": "info@ramonrios.net",
+                  "sameAs": [
+                      "https://ramonrios.net",
+                      "https://ramonrios.net/blog",
+                      "https://github.com/RamonRiosJr",
+                      "https://www.linkedin.com/in/ramon-rios-a8ba3035/"
+                  ]
+              },
+              "publisher": {
+                  "@type": "Organization",
+                  "name": "Coqui Cloud Dev Co.",
+                  "url": "https://ramonrios.net"
+              }
+          },
+          {
+              "@type": "CollectionPage",
+              "name": "Mapa Interactivo y Simulador de Manejo en Español (56 Jurisdicciones)",
+              "url": f"{BASE_URL}/",
+              "dateModified": "2026-12-10",
+              "description": "Directorio interactivo con 32 flashcards MUTCD, 100 preguntas de simulador, glosario bilingüe y enlaces oficiales .gov para los 50 estados, D.C., Puerto Rico y territorios."
+          },
+          {
+              "@type": "Dataset",
+              "name": "Base Estructurada y Chunks RAG de Reglas Viales y Señales MUTCD en Español (56 Jurisdicciones)",
+              "description": "Dataset JSON abierto y gratuito con metadatos de las 56 jurisdicciones de EE. UU., 32 señales FHWA MUTCD, 44 términos bilingües y 73 chunks RAG compactos.",
+              "url": f"{BASE_URL}/data/manifest.json",
+              "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+              "isAccessibleForFree": True,
+              "dateModified": "2026-12-10",
+              "distribution": [
+                  {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE_URL}/data/jurisdictions.json"},
+                  {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE_URL}/data/rag_chunks.json"}
+              ]
+          },
+          {
+              "@type": "FAQPage",
+              "mainEntity": [
+                  {
+                      "@type": "Question",
+                      "name": "¿Es esta una plataforma oficial de algún DMV, DLD o BMV?",
+                      "acceptedAnswer": {"@type": "Answer", "text": "No. Es un recurso educativo comunitario gratuito e independiente operado por Coqui Cloud Dev Co. y Ramon Rios Jr. (RamonRios.net). En caso de discrepancia siempre prevalecen el manual oficial .gov y los estatutos locales."}
+                  },
+                  {
+                      "@type": "Question",
+                      "name": "¿Qué estados ya están auditados 1-a-1 y cómo funcionan los demás?",
+                      "acceptedAnswer": {"@type": "Answer", "text": "Utah (UT), Ohio (OH) y Colorado (CO) están auditados 1-a-1 con bancos estatales propios. Las otras 53 jurisdicciones ya están activas con 32 flashcards MUTCD, 36 preguntas federales MUTCD/AAMVA y enlace directo a su portal oficial .gov."}
+                  },
+                  {
+                      "@type": "Question",
+                      "name": "¿La plataforma tiene algún costo o requiere registro?",
+                      "acceptedAnswer": {"@type": "Answer", "text": "Es 100% gratuita, sin anuncios y sin registro. El progreso de flashcards y puntajes se guarda localmente en tu navegador."}
+                  }
+              ]
+          }
+      ]
+  }, ensure_ascii=False)}
   </script>
 
   <style>
@@ -860,51 +908,94 @@ def build_subpages():
         sub_dir = os.path.join(DOCS_DIR, slug)
         os.makedirs(sub_dir, exist_ok=True)
 
-        robots = "index, follow" if (j["audit_status"] == "audited" or slug == "puerto-rico") else "noindex, follow"
+        is_audited = j["audit_status"] == "audited"
+        robots = "index, follow" if (is_audited or slug == "puerto-rico") else "noindex, follow"
         canon = f"{BASE_URL}/{slug}/"
-        desc = (
-            f"Simulador de examen, 32 flashcards de señales MUTCD en español/inglés, glosario bilingüe y guía para {name_es} ({usps} — {agency}). Gratis y sin anuncios. Por Ramon Rios Jr. (RamonRios.net)."
+        state_q_counts = {"utah": 20, "ohio": 20, "colorado": 24}
+        if is_audited:
+            sc = state_q_counts.get(slug, 20)
+            desc = (
+                f"Simulador verificado de {name_es} ({usps}) con {sc} preguntas estatales + 36 MUTCD, 32 flashcards de señales, escalera numérica ({j['edition']}) y guía {agency}. Gratis y sin anuncios."
+            )
+            title_txt = f"Manual del Conductor y Simulador de {name_es} ({usps}) en Español — Auditado"
+        else:
+            desc = (
+                f"Estudia para {name_es} ({usps} — {agency}) con 32 flashcards 3D de señales MUTCD (EN↔ES), simulador de 36 preguntas federales, glosario de 44 términos y enlace oficial .gov. Gratis."
+            )
+            title_txt = f"Manual del Conductor y Simulador de {name_es} ({usps}) en Español"
+        kw = (
+            f"Manual del Conductor {name_es} en Español, {name_en} Driver Handbook Spanish, examen de manejo {name_es}, "
+            f"{agency}, {usps} DMV español, flashcards señales tránsito MUTCD, Ramon Rios Jr"
         )
+        ld_graph = {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "LearningResource",
+                    "name": f"Simulador de Examen y Flashcards — {name_es} ({usps})",
+                    "description": desc,
+                    "educationalUse": "Practice Test & Flashcards",
+                    "inLanguage": "es",
+                    "isAccessibleForFree": True,
+                    "dateModified": j.get("last_verified") or "2026-12-10",
+                    "url": canon,
+                    "author": {"@type": "Person", "name": "Ramon Rios Jr.", "url": "https://ramonrios.net"},
+                    "publisher": {"@type": "Organization", "name": "Coqui Cloud Dev Co.", "url": "https://ramonrios.net"},
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Inicio (56 Jurisdicciones)", "item": f"{BASE_URL}/"},
+                        {"@type": "ListItem", "position": 2, "name": f"{name_es} ({usps})", "item": canon},
+                    ],
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": f"¿Cuál es la agencia oficial de licencias de conducir en {name_es} ({usps})?",
+                            "acceptedAnswer": {"@type": "Answer", "text": f"La agencia oficial es {agency} ({agency_url}). Esta plataforma es un recurso educativo comunitario no oficial; siempre prevalecen el manual oficial vigente y las leyes estatales."},
+                        },
+                        {
+                            "@type": "Question",
+                            "name": f"¿Cuál es el estado de auditoría actual de {name_es} en esta plataforma?",
+                            "acceptedAnswer": {"@type": "Answer", "text": j["exam"]["note"]},
+                        },
+                    ],
+                },
+            ],
+        }
 
         sub_html = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manual del Conductor y Simulador de {html.escape(name_es)} ({usps}) en Español | RamonRios.net</title>
+  <title>{html.escape(title_txt)} | RamonRios.net</title>
   <meta name="description" content="{html.escape(desc)}" />
-  <meta name="author" content="Ramon Rios Jr. (RamonRios.net)" />
+  <meta name="keywords" content="{html.escape(kw)}" />
+  <meta name="author" content="Ramon Rios Jr. (RamonRios.net) · Coqui Cloud Dev Co." />
+  <meta name="theme-color" content="#071426" />
   <meta name="robots" content="{robots}" />
   <link rel="canonical" href="{canon}" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Manual del Conductor en Español · RamonRios.net" />
-  <meta property="og:title" content="Simulador y Manual de {html.escape(name_es)} ({usps}) en Español" />
+  <meta property="og:title" content="{html.escape(title_txt)}" />
   <meta property="og:description" content="{html.escape(desc)}" />
   <meta property="og:url" content="{canon}" />
   <meta property="og:image" content="{BASE_URL}/social-preview.png" />
+  <meta property="og:image:alt" content="Manual del Conductor y Simulador de {html.escape(name_es)} ({usps}) en Español" />
+  <meta property="og:locale" content="es_US" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Simulador y Manual de {html.escape(name_es)} ({usps}) en Español" />
+  <meta name="twitter:title" content="{html.escape(title_txt)}" />
   <meta name="twitter:description" content="{html.escape(desc)}" />
   <meta name="twitter:image" content="{BASE_URL}/social-preview.png" />
 
   <script type="application/ld+json">
-  {{
-    "@context": "https://schema.org",
-    "@type": "LearningResource",
-    "name": "Simulador de Examen y Flashcards — {html.escape(name_es)} ({usps})",
-    "description": "{html.escape(desc)}",
-    "educationalUse": "Practice Test & Flashcards",
-    "inLanguage": "es",
-    "isAccessibleForFree": true,
-    "url": "{canon}",
-    "publisher": {{
-      "@type": "Person",
-      "name": "Ramon Rios Jr.",
-      "url": "https://ramonrios.net"
-    }}
-  }}
+  {json.dumps(ld_graph, ensure_ascii=False)}
   </script>
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
@@ -1061,8 +1152,20 @@ def build_legal_pages():
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(title)} | Manual del Conductor en Español</title>
   <meta name="description" content="{html.escape(desc)}" />
+  <meta name="author" content="Coqui Cloud Dev Co. · Ramon Rios Jr. (RamonRios.net)" />
+  <meta name="theme-color" content="#071426" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="{canon}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manual del Conductor en Español · RamonRios.net" />
+  <meta property="og:title" content="{html.escape(title)} | Manual del Conductor en Español" />
+  <meta property="og:description" content="{html.escape(desc)}" />
+  <meta property="og:url" content="{canon}" />
+  <meta property="og:image" content="{BASE_URL}/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{html.escape(title)}" />
+  <meta name="twitter:description" content="{html.escape(desc)}" />
+  <meta name="twitter:image" content="{BASE_URL}/social-preview.png" />
   <link rel="stylesheet" href="../assets/platform.css" />
 </head>
 <body>

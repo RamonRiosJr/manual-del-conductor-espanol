@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/social-preview.png" alt="Manual del Conductor en Español (EE. UU.) — Utah Driver Handbook Spanish Edition" width="100%" />
+<img src="assets/social-preview.png" alt="Plataforma Manual del Conductor en Español — Mapa Interactivo de 56 Jurisdicciones, Flashcards y Simulador" width="100%" />
 
 # Manual del Conductor en Español (EE. UU.)
 ### *Plataforma Gratuita de Estudio DMV / DLD / BMV — 56 Jurisdicciones Activas (UT, OH, CO Auditadas 1-a-1)*
@@ -115,21 +115,23 @@ Para aprobar más rápido **sin memorizar frases sueltas**, preparamos una guía
   4. **Escalera Numérica Exacta de Utah** (`0.00% / 0.04% / 0.05% BAC`, `2 seg`, `12" → 15 → 20 → 30 → 50 → 75 pies`, `200 → 300 → 500 → 1,000 pies`, `20/25/55/65–80 mph`, `10/30 días`, `70/200 puntos`).
   5. **Física del Estacionamiento en Cuesta:** solo gira a la **izquierda** cuesta arriba **con** bordillo; los otros 3 casos giran a la **derecha**.
   6. **Algoritmo Anti-Trampas:** descartar opciones agresivas, elegir conducción defensiva y detectar modificadores (`NO`, `EXCEPTO`, `MENOR DE 21`).
-- **Metodología en 4 Fases (Recuerdo Activo + Técnica Feynman):** Mapa visual primero → 3 bloques con anclaje bilingüe `1-a-1` → explicación en voz alta sin ver el texto → simulador de 13 preguntas.
+- **Metodología en 4 Fases (Recuerdo Activo + Técnica Feynman):** Mapa visual primero → bloques con anclaje bilingüe `EN ↔ ES` → explicación en voz alta sin ver el texto → práctica activa con **32 flashcards 3D de señales MUTCD** y **100 preguntas originales de simulador** (`36` MUTCD + `24` Colorado + `20` Ohio + `20` Utah).
 
-👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Usar la Versión Interactiva en la Web**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/#metodologia)
+👉 [**Leer la Guía Completa (`GUIA_PATRONES_Y_METODOLOGIA_ES.md`)**](./GUIA_PATRONES_Y_METODOLOGIA_ES.md) &nbsp;|&nbsp; [**Abrir Simulador y Flashcards de Utah**](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/) &nbsp;|&nbsp; [**Colorado**](https://ramonriosjr.github.io/manual-del-conductor-espanol/colorado/) &nbsp;|&nbsp; [**Ohio**](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/)
 
 ---
 
-## English Overview
+## English Overview & Architecture
 
-**`manual-del-conductor-espanol`** is a **free, non-commercial, multi-state Spanish Driver Handbook hub** built so Spanish-speaking residents across the United States can easily find, read, and practice for written driving exams (`DMV` / `DLD` / `DPC` / `Learner Permit`) in one organized repository.
+**`manual-del-conductor-espanol`** is a **free, ad-free, multi-jurisdiction Spanish DMV study platform** covering all **56 U.S. jurisdictions** (50 states, Washington D.C., Puerto Rico, USVI, Guam, CNMI, and American Samoa).
 
-- **Currently Live:**
-  - **Utah Driver Handbook 2026–2027** (`states/utah/2026-2027/`), 115 pages with exact 1-to-1 pagination and 125 original road signs/diagrams.
-  - **Ohio Driver Manual 2024 (HSY 7607 10/24)** (`states/ohio/2024/`), 55 pages with exact 1-to-1 pagination, road signs, school-bus diagrams, and 9×20 ft maneuverability visuals ([Ohio (`/ohio/`)](https://ramonriosjr.github.io/manual-del-conductor-espanol/ohio/)).
-- **Interactive National Map & State Subpages:** [`https://ramonriosjr.github.io/manual-del-conductor-espanol/`](https://ramonriosjr.github.io/manual-del-conductor-espanol/) features a clickable SVG map of all 50 U.S. states, Washington D.C., Puerto Rico, and U.S. territories (USVI, Guam, CNMI, American Samoa) where U.S. MUTCD / AAMVA standards apply, with each jurisdiction on its own dedicated subpage (starting with [Utah (`/utah/`)](https://ramonriosjr.github.io/manual-del-conductor-espanol/utah/)).
-- **Utah DLD vs. DMV Note:** Driver licenses, permits, DPCs, and exams in Utah are managed by the **Driver License Division (DLD)** ([`dld.utah.gov`](https://dld.utah.gov)), while vehicle titles and license plates are managed by the **DMV** ([`dmv.utah.gov`](https://dmv.utah.gov)).
+- **Live Across All 56 Jurisdictions:** Every state and territory page loads interactive **32-card 3D SVG MUTCD road-sign flashcards (`EN ↔ ES`)**, a **timed/practice Exam Simulator** with missed-question review, a **44-term bilingual glossary**, and direct links to official `.gov` portals.
+- **1-to-1 Audited States (3 / 56 Verified on `2026-12-10`):**
+  - **Utah (`UT`):** Utah Driver Handbook 2026–2027 (`dld.utah.gov`), 20 Utah questions + 36 federal MUTCD questions, `0.05%` BAC, 2-sec rule, `HB 128`/`HB 381`, DLD vs. DMV. Companion archive in `states/utah/2026-2027/`.
+  - **Ohio (`OH`):** Ohio Driver Manual `HSY 7607 10/24` (`bmv.ohio.gov`), 20 Ohio questions + 36 federal MUTCD questions, 40Q/75% exam, `TIPIC` 60-day window, `9×20` ft maneuverability course, `OVI`/`OVUAC`, `OAC 4501-15-01`. Companion archive in `states/ohio/2024/`.
+  - **Colorado (`CO`):** Colorado Driver Handbook `DR 2337SP` (Rev. 12/18/24 · Jan 2025, `dmv.colorado.gov`), 24 Colorado questions + 36 federal MUTCD questions, `DWAI 0.05%` / `DUI 0.08%`, `5 ng/ml THC`, cyclist `Safety Stop` (15+), `Dutch Reach`, motorcycle lane filtering (`<=15 mph`), Move Over (`-20 mph`), and I-70 traction rules.
+- **Structured JSON + Low-Token RAG Dataset (`docs/data/`):** Includes [`manifest.json`](./docs/data/manifest.json), [`jurisdictions.json`](./docs/data/jurisdictions.json), [`mutcd_signs.json`](./docs/data/mutcd_signs.json), [`bilingual_glossary.json`](./docs/data/bilingual_glossary.json), 4 original question banks (`100` questions total), and [`rag_chunks.json`](./docs/data/rag_chunks.json) (`73` compact knowledge cards ready for SQLite/Postgres or low-token AI RAG tutors).
+- **Legal & Compliance Suite:** Dedicated [`Terms`](./docs/terms/index.html), [`Privacy & SMS`](./docs/privacy/index.html), [`Editorial & Audit Policies`](./docs/service-policies/index.html), and [`Accessibility`](./docs/accessibility/index.html) pages.
 
 ---
 
@@ -151,9 +153,9 @@ Este proyecto comunitario nace como parte del trabajo abierto de **Ramon Rios Jr
 
 ## Aviso Legal y Derechos de Autor
 
-> **Aviso:** Traducción comunitaria no oficial, independiente y gratuita sin fines de lucro únicamente con fines educativos. Sin afiliación con el Estado de Utah, DPS, DLD, DMV ni AAMVA. En caso de discrepancia prevalecen la versión oficial en inglés ([`dld.utah.gov`](https://dld.utah.gov)) y la ley estatal vigente. **Prohibida su venta.**  
-> Consulte el aviso completo en [`DISCLAIMER.md`](./DISCLAIMER.md). Consultas o retiro inmediato por derechos de autor: `info@ramonrios.net`.
+> **Aviso:** Plataforma educativa comunitaria no oficial, independiente y gratuita sin fines de lucro operada por **Coqui Cloud Dev Co.** y **Ramon Rios Jr.** (`RamonRios.net`). Sin afiliación con ningún gobierno estatal, territorial ni federal (DMV, DLD, BMV, DPS, DOT, DTOP/CESCO ni AAMVA). En caso de discrepancia siempre prevalecen los estatutos vigentes y el manual oficial `.gov` de cada jurisdicción. **Prohibida su venta.**  
+> Consulte [`DISCLAIMER.md`](./DISCLAIMER.md), [Términos](https://ramonriosjr.github.io/manual-del-conductor-espanol/terms/), [Privacidad](https://ramonriosjr.github.io/manual-del-conductor-espanol/privacy/), [Políticas Editoriales](https://ramonriosjr.github.io/manual-del-conductor-espanol/service-policies/) y [Accesibilidad](https://ramonriosjr.github.io/manual-del-conductor-espanol/accessibility/). Consultas o retiro inmediato: `info@ramonrios.net`.
 
 ---
 
-**Traducido y mantenido por Ramon Rios Jr.** · [RamonRios.net](https://ramonrios.net) · `info@ramonrios.net` · `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
+**Powered by Coqui Cloud Dev Co. · Developed by [RamonRios.net](https://ramonrios.net)** · `info@ramonrios.net` · `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)

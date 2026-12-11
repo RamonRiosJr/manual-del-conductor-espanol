@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "last_updated": "2026-12-10",
+  "operator": "Coqui Cloud Dev Co.",
+  "author": "Ramon Rios Jr. (https://ramonrios.net)",
+  "contact": "info@ramonrios.net",
+  "license": "CC-BY-NC-SA-4.0",
+  "repository": "https://github.com/RamonRiosJr/manual-del-conductor-espanol",
+  "site_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+  "counts": {
+    "jurisdictions": 56,
+    "audited_jurisdictions": 3,
+    "pending_audit_jurisdictions": 53,
+    "mutcd_signs": 32,
+    "bilingual_glossary": 44,
+    "questions_mutcd": 36,
+    "questions_co": 24,
+    "questions_oh": 20,
+    "questions_ut": 20,
+    "questions_total": 100,
+    "rag_chunks": 73
+  },
+  "audited_codes": [
+    "CO",
+    "OH",
+    "UT"
+  ],
+  "files": [
+    {
+      "file": "jurisdictions.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/jurisdictions.json",
+      "bytes": 193963,
+      "sha256": "cca8c9131705e5961af8958caf5847975a6c2f9a1c95292375ed2eb9605d2467"
+    },
+    {
+      "file": "mutcd_signs.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/mutcd_signs.json",
+      "bytes": 18403,
+      "sha256": "b479236e42e5ed13ae2ee25f72fc308986bb1edaad2c6d8892632e6be6aef192"
+    },
+    {
+      "file": "bilingual_glossary.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/bilingual_glossary.json",
+      "bytes": 9929,
+      "sha256": "ddbb9bc9f03de257ae9ffac0de23454264027acce02207189b05518370a39ff4"
+    },
+    {
+      "file": "questions_mutcd.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/questions_mutcd.json",
+      "bytes": 19402,
+      "sha256": "823d855135145bb0a2eb212bc1513dc0fda27871662adbdda5428c1dd48b282f"
+    },
+    {
+      "file": "questions_co.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/questions_co.json",
+      "bytes": 16651,
+      "sha256": "20388805a81a375ef164cc704625e996e961be12b02592526b96ebe4ff039623"
+    },
+    {
+      "file": "questions_oh.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/questions_oh.json",
+      "bytes": 12612,
+      "sha256": "783c15caabcd66de22e1c421c643359be29795be7534aa4949e214f534fd8834"
+    },
+    {
+      "file": "questions_ut.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/questions_ut.json",
+      "bytes": 11975,
+      "sha256": "c1412bd313449702af20ca7ed0aa75413cab0c00f89745c5deae5251212e69aa"
+    },
+    {
+      "file": "rag_chunks.json",
+      "url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/data/rag_chunks.json",
+      "bytes": 52576,
+      "sha256": "a8b78074fc3a0928b3cd008c91355b8f2618c5918a510c25cb891d95f9ea6574"
+    }
+  ]
+}

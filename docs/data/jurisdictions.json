@@ -399,13 +399,13 @@
     "agency": "Colorado Division of Motor Vehicles (DMV)",
     "agency_url": "https://dmv.colorado.gov",
     "audit_status": "audited",
-    "edition": "DR 2337SP Ene 2025 (Auditado)",
+    "edition": "DR 2337SP (Rev. 12/18/24 · Ene 2025)",
     "last_verified": "2026-12-10",
     "official_spanish_note": "Colorado DMV publica el Manual Oficial en español (DR 2337SP) en dmv.colorado.gov. Esta plataforma ofrece 24 preguntas verificadas de Colorado + 36 MUTCD, flashcards y glosario.",
     "exam": {
       "questions": 25,
       "passing_pct": 80,
-      "note": "Examen escrito disponible en oficinas DMV y prueba de permiso en casa en línea para elegibles (ver dmv.colorado.gov)."
+      "note": "Examen escrito DMV: 25 preguntas de opción múltiple (mínimo 80% / 20 aciertos). Disponible en español en oficinas DMV y prueba de permiso en casa para elegibles (ver dmv.colorado.gov)."
     },
     "question_bank": "questions_co.json",
     "traps_es": [
@@ -3389,7 +3389,7 @@
     "exam": {
       "questions": 50,
       "passing_pct": 80,
-      "note": "Examen escrito DLD (25 o 50 preguntas según módulo, mínimo 80%). Disponible en español en oficinas DLD."
+      "note": "Examen escrito DLD: 50 preguntas de opción múltiple (mínimo 80% / 40 aciertos, sin límite estricto de tiempo). Disponible en español en oficinas DLD."
     },
     "question_bank": "questions_ut.json",
     "traps_es": [

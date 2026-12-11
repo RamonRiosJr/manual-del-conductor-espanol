@@ -2,27 +2,28 @@
 
 ## Español
 
-Este documento y los archivos contenidos en este repositorio constituyen una **traducción comunitaria no oficial, independiente y gratuita** al español del *Utah Driver Handbook 2026–2027*, preparada **sin fines de lucro** únicamente con fines educativos y de estudio comunitario.
+Este repositorio y la plataforma **Manual del Conductor en Español** (operada por **Coqui Cloud Dev Co.** y **Ramon Rios Jr.** / `RamonRios.net`) constituyen un **recurso educativo comunitario no oficial, independiente y gratuito** para residentes hispanohablantes en los 50 estados de EE. UU., Washington D.C., Puerto Rico y territorios estadounidenses.
 
-1. **Sin Afiliación Oficial:** Este proyecto **no está afiliado, patrocinado, autorizado ni respaldado** por el Estado de Utah, el Departamento de Seguridad Pública de Utah (DPS), la División de Licencias de Conducir de Utah (DLD), el Departamento de Vehículos Motorizados de Utah (DMV) ni la Asociación Estadounidense de Administradores de Vehículos Motorizados (AAMVA).
-2. **Fuente Oficial Prevaleciente:** En caso de cualquier duda, error tipográfico, diferencia interpretativa o actualización legislativa posterior, **siempre prevalecen la versión oficial en inglés publicada en [`dld.utah.gov`](https://dld.utah.gov) y el texto vigente del Código de Utah (*Utah Code*)**.
-3. **Uso Gratuito — Prohibida su Venta:** Se autoriza su lectura, descarga, impresión y distribución gratuita en hogares, bibliotecas, organizaciones comunitarias y grupos de estudio manteniendo este aviso legal intacto. **Está estrictamente prohibida su venta, reempaquetado comercial o uso publicitario.**
-4. **Sin Asesoría Legal:** El contenido de esta traducción es meramente informativo y educativo y no constituye asesoría legal.
-5. **Propiedad Intelectual y Retiro Inmediato:** La estructura del manual original y las señales viales oficiales de referencia pertenecen a sus respectivas autoridades públicas / AAMVA. La portada gráfica original, el diseño HTML/PDF y el texto de la traducción al español fueron elaborados de forma independiente por **Ramon Rios Jr.** (`RamonRios.net`). Si usted representa a una agencia titular de derechos y solicita una corrección o el retiro de este material, comuníquese con `info@ramonrios.net` y será atendido de inmediato.
+1. **Sin Afiliación Oficial:** Este proyecto **no está afiliado, patrocinado, autorizado ni respaldado** por ningún gobierno estatal, territorial o federal, ni por agencias de tránsito o licencias (DMV, DLD, BMV, DPS, DOT, DTOP/CESCO, FHWA) ni por la American Association of Motor Vehicle Administrators (**AAMVA**).
+2. **Fuente Oficial Prevaleciente:** En caso de cualquier duda, error, diferencia interpretativa o reforma legislativa reciente, **siempre prevalecen el manual oficial publicado en el portal `.gov` de la agencia correspondiente y las leyes/estatutos vigentes de cada jurisdicción**.
+3. **Respeto a Derechos de Autor y Contenido Original:** Las flashcards vectoriales MUTCD, el glosario bilingüe, los resúmenes numéricos y los bancos de preguntas de la plataforma interactiva (`docs/data/`) son redacción original sobre leyes públicas y señalización federal MUTCD de dominio público, enlazando directamente a los portales oficiales `.gov` sin re-publicar manuales cerrados de terceros.
+4. **Uso Gratuito — Prohibida su Venta:** Se autoriza su lectura y uso educativo gratuito en hogares, escuelas, bibliotecas y organizaciones comunitarias bajo licencia **CC BY-NC-SA 4.0** manteniendo este aviso intacto. **Está estrictamente prohibida su venta, reempaquetado comercial o uso publicitario.**
+5. **Sin Asesoría Legal ni Garantía de Examen:** El contenido es meramente educativo y no constituye asesoría legal ni garantía de aprobación en exámenes estatales.
+6. **Contacto y Retiro Inmediato:** Si usted representa a una agencia oficial o es titular de derechos y solicita actualización, corrección o retiro inmediato, escriba a `info@ramonrios.net`.
 
 ---
 
 ## English
 
-This repository and its files provide an **unofficial, independent, free Spanish community translation** of the *Utah Driver Handbook 2026–2027*, prepared **strictly non-commercially** for educational and study purposes only.
+This repository and the **Manual del Conductor en Español** study platform (operated by **Coqui Cloud Dev Co.** and **Ramon Rios Jr.** / `RamonRios.net`) provide an **unofficial, independent, free non-commercial educational resource** for Spanish-speaking residents across all 50 U.S. states, Washington D.C., Puerto Rico, and U.S. territories.
 
-1. **No Official Affiliation:** This project is **not affiliated with, sponsored by, authorized by, or endorsed by** the State of Utah, the Utah Department of Public Safety (DPS), the Utah Driver License Division (DLD), the Utah Division of Motor Vehicles (DMV), or the American Association of Motor Vehicle Administrators (AAMVA).
-2. **Governing Official Authority:** In the event of any discrepancy, translation ambiguity, or statutory update, **the official English handbook at [`dld.utah.gov`](https://dld.utah.gov) and the Utah Code always govern**.
-3. **Free Community Distribution — Not For Sale:** Free personal, library, classroom, and community sharing is welcome with this notice preserved. **Commercial sale, paid redistribution, or commercial bundling is strictly prohibited.**
-4. **No Legal Advice:** Provided as an informational study aid only; does not constitute legal advice.
-5. **Copyright & Immediate Takedown Contact:** Original Utah DLD / AAMVA source structure and statutory references belong to their respective authorities. The original cover artwork, layout, and Spanish translation text are independently prepared by **Ramon Rios Jr.** (`RamonRios.net`). For copyright inquiries, official agency requests, or immediate takedown/correction requests, please contact `info@ramonrios.net`.
+1. **No Official Affiliation:** This project is **not affiliated with, sponsored by, authorized by, or endorsed by** any U.S. state, territorial, or federal government agency (DMV, DLD, BMV, DPS, DOT, DTOP/CESCO, FHWA) or the American Association of Motor Vehicle Administrators (**AAMVA**).
+2. **Governing Official Authority:** In the event of any discrepancy, ambiguity, or statutory update, **the official agency handbook on the applicable `.gov` portal and current state/territorial statutes always govern**.
+3. **Copyright & Original Study Tools:** The interactive MUTCD SVG flashcards, bilingual glossary, numerical summaries, and practice question banks (`docs/data/`) are originally authored around public traffic laws and federal MUTCD sign standards, linking directly to official `.gov` portals rather than redistributing third-party copyrighted manuals.
+4. **Free Community Distribution — Not For Sale:** Free personal, classroom, library, and community study use is welcome under **CC BY-NC-SA 4.0** with this notice preserved. **Commercial sale or paid redistribution is strictly prohibited.**
+5. **No Legal Advice:** Provided strictly for educational study; does not constitute legal advice.
+6. **Copyright & Immediate Takedown Contact:** Agency representatives or copyright holders requesting corrections or immediate removal may contact `info@ramonrios.net`.
 
 ---
 
-**Contacto del Traductor / Translator Contact:**  
-Ramon Rios Jr. · [RamonRios.net](https://ramonrios.net) · `info@ramonrios.net` · `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)
+**Operado por / Operated by:** **Coqui Cloud Dev Co.** · Developed by **Ramon Rios Jr.** ([RamonRios.net](https://ramonrios.net)) · `info@ramonrios.net` · `385-630-3100` · [GitHub](https://github.com/RamonRiosJr) · [LinkedIn](https://www.linkedin.com/in/ramon-rios-a8ba3035/)

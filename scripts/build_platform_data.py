@@ -70,7 +70,7 @@ AUDITED_SPECS = {
         "edition": "Edición 2026–2027 (Auditado)",
         "last_verified": "2026-12-10",
         "question_bank": "questions_ut.json",
-        "exam": {"questions": 50, "passing_pct": 80, "note": "Examen escrito DLD (25 o 50 preguntas según módulo, mínimo 80%). Disponible en español en oficinas DLD."},
+        "exam": {"questions": 50, "passing_pct": 80, "note": "Examen escrito DLD: 50 preguntas de opción múltiple (mínimo 80% / 40 aciertos, sin límite estricto de tiempo). Disponible en español en oficinas DLD."},
         "official_spanish_note": "Utah DLD publica el manual en inglés en dld.utah.gov; aquí tienes nuestras guías originales, 20 preguntas de Utah + 36 MUTCD y referencia comunitaria.",
         "traps_es": [
             "Límite BAC de 0.05% para adultos 21+ (el más bajo de EE. UU.; 0.04% CDL y 0.00% medible para menores de 21).",
@@ -131,10 +131,10 @@ AUDITED_SPECS = {
         ]
     },
     "colorado": {
-        "edition": "DR 2337SP Ene 2025 (Auditado)",
+        "edition": "DR 2337SP (Rev. 12/18/24 · Ene 2025)",
         "last_verified": "2026-12-10",
         "question_bank": "questions_co.json",
-        "exam": {"questions": 25, "passing_pct": 80, "note": "Examen escrito disponible en oficinas DMV y prueba de permiso en casa en línea para elegibles (ver dmv.colorado.gov)."},
+        "exam": {"questions": 25, "passing_pct": 80, "note": "Examen escrito DMV: 25 preguntas de opción múltiple (mínimo 80% / 20 aciertos). Disponible en español en oficinas DMV y prueba de permiso en casa para elegibles (ver dmv.colorado.gov)."},
         "official_spanish_note": "Colorado DMV publica el Manual Oficial en español (DR 2337SP) en dmv.colorado.gov. Esta plataforma ofrece 24 preguntas verificadas de Colorado + 36 MUTCD, flashcards y glosario.",
         "traps_es": [
             "DWAI (0.05% BAC = 8 puntos) vs. DUI (0.08% BAC) y THC: inferencia permisible de DUI a 5 ng/ml de delta-9-THC; prohibido envase abierto de alcohol O marihuana.",

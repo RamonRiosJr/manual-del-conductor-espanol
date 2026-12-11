@@ -1,8 +1,10 @@
+import hashlib
 import json
 import os
 
 REPO_DIR = r"C:\Users\localadmin\OneDrive - Coqui Cloud\Documents\GitHub\manual-del-conductor-espanol"
 DATA_DIR = os.path.join(REPO_DIR, "docs", "data")
+BASE_URL = "https://ramonriosjr.github.io/manual-del-conductor-espanol"
 
 
 def load_json(name):
@@ -10,14 +12,28 @@ def load_json(name):
         return json.load(f)
 
 
+def file_meta(name):
+    path = os.path.join(DATA_DIR, name)
+    raw = open(path, "rb").read()
+    return {
+        "file": name,
+        "url": f"{BASE_URL}/data/{name}",
+        "bytes": len(raw),
+        "sha256": hashlib.sha256(raw).hexdigest(),
+    }
+
+
 def main():
     jurs = load_json("jurisdictions.json")
     signs = load_json("mutcd_signs.json")
     glossary = load_json("bilingual_glossary.json")
+    q_mutcd = load_json("questions_mutcd.json")
+    q_co = load_json("questions_co.json")
+    q_oh = load_json("questions_oh.json")
+    q_ut = load_json("questions_ut.json")
 
     chunks = []
 
-    # 1. Compact state knowledge cards (1 per audited state summary + traps + ladder, and 1 stub per pending jurisdiction)
     for j in jurs:
         code = j["code"]
         if j["audit_status"] == "audited":
@@ -59,7 +75,6 @@ def main():
                 ),
             })
 
-    # 2. Grouped compact MUTCD sign cards (low-token retrieval by category)
     by_cat = {}
     for s in signs:
         by_cat.setdefault(s["category"], []).append(s)
@@ -78,7 +93,6 @@ def main():
             "content_es": summary,
         })
 
-    # 3. Grouped bilingual glossary chunks (10 terms per chunk)
     for i in range(0, len(glossary), 10):
         batch = glossary[i:i + 10]
         txt = " | ".join(f"{g['en']} = {g['es']} ({g['scope']}): {g['tip']}" for g in batch)
@@ -88,14 +102,55 @@ def main():
             "topic": "Glosario Bilingüe EN-ES",
             "audit_status": "audited",
             "last_verified": "2026-12-10",
-            "source_url": "https://ramonriosjr.github.io/manual-del-conductor-espanol/",
+            "source_url": f"{BASE_URL}/",
             "content_es": txt,
         })
 
-    out_path = os.path.join(DATA_DIR, "rag_chunks.json")
-    with open(out_path, "w", encoding="utf-8") as f:
+    rag_path = os.path.join(DATA_DIR, "rag_chunks.json")
+    with open(rag_path, "w", encoding="utf-8") as f:
         json.dump(chunks, f, indent=2, ensure_ascii=False)
-    print(f"Wrote {out_path}: {len(chunks)} compact RAG chunks ready for low-token retrieval / SQLite ingestion.")
+
+    audited_codes = sorted(j["code"] for j in jurs if j["audit_status"] == "audited")
+    data_files = [
+        "jurisdictions.json",
+        "mutcd_signs.json",
+        "bilingual_glossary.json",
+        "questions_mutcd.json",
+        "questions_co.json",
+        "questions_oh.json",
+        "questions_ut.json",
+        "rag_chunks.json",
+    ]
+    manifest = {
+        "schema_version": "2.0.0",
+        "last_updated": "2026-12-10",
+        "operator": "Coqui Cloud Dev Co.",
+        "author": "Ramon Rios Jr. (https://ramonrios.net)",
+        "contact": "info@ramonrios.net",
+        "license": "CC-BY-NC-SA-4.0",
+        "repository": "https://github.com/RamonRiosJr/manual-del-conductor-espanol",
+        "site_url": f"{BASE_URL}/",
+        "counts": {
+            "jurisdictions": len(jurs),
+            "audited_jurisdictions": len(audited_codes),
+            "pending_audit_jurisdictions": len(jurs) - len(audited_codes),
+            "mutcd_signs": len(signs),
+            "bilingual_glossary": len(glossary),
+            "questions_mutcd": len(q_mutcd),
+            "questions_co": len(q_co),
+            "questions_oh": len(q_oh),
+            "questions_ut": len(q_ut),
+            "questions_total": len(q_mutcd) + len(q_co) + len(q_oh) + len(q_ut),
+            "rag_chunks": len(chunks),
+        },
+        "audited_codes": audited_codes,
+        "files": [file_meta(name) for name in data_files],
+    }
+    manifest_path = os.path.join(DATA_DIR, "manifest.json")
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=2, ensure_ascii=False)
+
+    print(f"Wrote {rag_path} ({len(chunks)} chunks) and {manifest_path} ({manifest['counts']['questions_total']} total questions).")
 
 
 if __name__ == "__main__":
